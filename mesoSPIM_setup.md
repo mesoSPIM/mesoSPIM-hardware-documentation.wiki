@@ -21,4 +21,4 @@ Design decisions
 * [[Preparing the galvo drivers|mesoSPIM_preparing_galvo_drivers]]
 
 ## Setting up the microscope hardware
-* [[Modifying the 50 mm excitation lenses|50mm_lens_modification.md]]
+* [[Modifying the 50 mm excitation lenses|50mm_lens_modification]]
