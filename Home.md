@@ -4,7 +4,7 @@ how to set up, align and operate a mesoSPIM.
 ## Quick navigation
 * [Getting started](getting_started)
 * [Parts list](parts_list)
-* [Setting up a mesoSPIM](mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_setup)
+* [Setting up a mesoSPIM](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_setup)
 
 ## What is the mesoSPIM project?
 The mesoSPIM (mesoscale selective plane illumination microscopy) project
