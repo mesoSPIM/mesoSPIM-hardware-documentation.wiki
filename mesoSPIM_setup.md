@@ -12,7 +12,8 @@ Design decisions
 ## First steps
 * [mesoSPIM configuration & hardware requirements](mesoSPIM_configuration.md)
 * [Schedule and lead times](mesoSPIM_schedule.md)
-* [Preparing the room](mesoSPIM_room_preparations.md)
+* [[Preparing the room|mesoSPIM_room_preparations]]
+* [Preparing the room](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_room_preparations)
 
 ## Preparing the software and electronics
 * [Preparing the imaging computer](mesoSPIM_preparing_imaging_pc.md)
