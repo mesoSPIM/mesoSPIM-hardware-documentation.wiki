@@ -7,7 +7,7 @@ Design decisions
 ## Preliminary / First steps
 
 ## mesoSPIM hardware requirements and decisions
-* []()
+
 
 ## First steps
 * [mesoSPIM configuration & hardware requirements](mesoSPIM_configuration.md)
