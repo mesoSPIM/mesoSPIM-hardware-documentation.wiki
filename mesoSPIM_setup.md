@@ -10,15 +10,15 @@ Design decisions
 
 
 ## First steps
-* [mesoSPIM configuration & hardware requirements](mesoSPIM_configuration.md)
-* [Schedule and lead times](mesoSPIM_schedule.md)
+* [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
+* [[Schedule and lead times|mesoSPIM_schedule]]
 * [[Preparing the room|mesoSPIM_room_preparations]]
-* [Preparing the room](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_room_preparations)
+* [[Preparing the room|mesoSPIM_room_preparations]]
 
 ## Preparing the software and electronics
-* [Preparing the imaging computer](mesoSPIM_preparing_imaging_pc.md)
-* [Preparing the ETL drivers](mesoSPIM_preparing_ETL_drivers.md)
-* [Preparing the galvo drivers](mesoSPIM_preparing_galvo_drivers.md)
+* [[Preparing the imaging computer|mesoSPIM_preparing_imaging_pc]]
+* [[Preparing the ETL drivers|mesoSPIM_preparing_ETL_drivers]]
+* [[Preparing the galvo drivers|mesoSPIM_preparing_galvo_drivers]]
 
 ## Setting up the microscope hardware
-* [Modifying the 50 mm excitation lenses](50mm_lens_modification.md)
+* [[Modifying the 50 mm excitation lenses|50mm_lens_modification.md]]
