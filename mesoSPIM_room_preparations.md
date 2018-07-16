@@ -1,3 +1,4 @@
+# mesoSPIM room preparations
 * Currently, all mesoSPIM setups have a dedicated optical table. The total setup footprint is 70x90 cm, but usually, the optical tables are larger (e.g.
 1,2 x 2,4 m or 1,5m x 1,2 m) to have space for placing lasers etc. or to
 have room to grow in the future
