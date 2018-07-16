@@ -16,7 +16,7 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 ## Modification of the Lens Driver 4i
 
 ### Overview of the openend lens drivers:
-![All necessary components](images/etl-driver-opened.jpg)
+![All necessary components](images/etl_driver/etl-driver-opened.jpg)
 
 1. Open the Lens Driver housing at the Hirose connectors and remove the cover (see part 2.5. of the [Optotune documentation](https://www.optotune.com/images/products/Optotune%20Lens%20Driver%204%20manual.pdf))
 2. Push the wires through the opening at the bottom near the Hirose connector
@@ -25,7 +25,7 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 5. Close the housing
 
 ### Lens driver with input
-![Soldered driver](images/etl-driver-soldered.jpg)
+![Soldered driver](images/etl_driver/etl-driver-soldered.jpg)
 
 ## Software control
 6. Connect the lens driver to a PC via a USB port
