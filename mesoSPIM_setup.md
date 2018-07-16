@@ -21,6 +21,6 @@ Design decisions
 
 ## Preparing the microscope optics 
 * [[Modifying the 50 mm excitation lenses|50mm_lens_modification]]
-* [[Gluing the 45 degree mirrors|glueing_mirrors]]
+* [[Gluing the 45 degree mirrors|gluing_mirrors]]
 
 ## Setting the microscope up
