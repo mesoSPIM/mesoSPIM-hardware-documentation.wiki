@@ -19,8 +19,8 @@ Design decisions
 * [[Preparing the ETL drivers|mesoSPIM_preparing_ETL_drivers]]
 * [[Preparing the galvo drivers|mesoSPIM_preparing_galvo_drivers]]
 
-## Preparing the microscope optics 
+## Preparing the microscope optics
 * [[Modifying the 50 mm excitation lenses|50mm_lens_modification]]
-* [[Gluing the 45 degree mirrors|gluing_mirrors]]
+* [[Gluing the 45 degree mirrors|gluing_45deg_mirrors]]
 
 ## Setting the microscope up
