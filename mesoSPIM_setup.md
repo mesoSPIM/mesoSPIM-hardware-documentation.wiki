@@ -28,3 +28,4 @@ Design decisions
 * [[Setting up the detection path|mesoSPIM_detection_path]]
 * [[Setup of the sample XYZ stages|mesoSPIM_sample_xyz_stages]]
 * [[Setup of the excitation path|mesoSPIM_excitation_path]]
+* [[Light-sheet co-alignment|mesoSPIM_coalignment]]

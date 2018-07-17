@@ -1,0 +1,22 @@
+
+
+* [[Getting started|getting_started]]
+* [[Parts list|parts_list]]
+* [[Setting up a mesoSPIM|mesoSPIM_setup]]
+  * **First steps**
+    * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
+    * [[Schedule and lead times|mesoSPIM_schedule]]
+    * [[Preparing the room|mesoSPIM_room_preparations]]
+  * **Preparing the software and electronics**
+  * [[Preparing the imaging computer|mesoSPIM_preparing_imaging_pc]]
+  * [[Preparing the ETL drivers|mesoSPIM_preparing_ETL_drivers]]
+  * [[Preparing the galvo drivers|mesoSPIM_preparing_galvo_drivers]]
+  * **Preparing the microscope optics**
+    * [[Modifying the 50 mm excitation lenses|50mm_lens_modification]]
+    * [[Gluing the 45 degree mirrors|gluing_45deg_mirrors]]
+  * **Setting the microscope up**
+  * [[General alignment tips and tricks|general_alignment]]
+  * [[Setting up the detection path|mesoSPIM_detection_path]]
+  * [[Setup of the sample XYZ stages|mesoSPIM_sample_xyz_stages]]
+  * [[Setup of the excitation path|mesoSPIM_excitation_path]]
+  * [[Light-sheet co-alignment|mesoSPIM_coalignment]]

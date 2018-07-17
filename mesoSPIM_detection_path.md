@@ -18,6 +18,8 @@ to be taped down to avoid damage by the FLS95-rail moving over it:
 The rail can be coarsely centered using magnetic beam blocks as guides.
 ![Detection path](images/detection_path/P_20180425_172108_scaled.jpg)
 
+### Mount the MVX-10 Zoom body on a X95-carrier
+
 ### Assemble the camera & tube lens
 ![Detection path](images/detection_path/IMG_6286_cropped_scaled.jpg)
 

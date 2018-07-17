@@ -1,10 +1,21 @@
+# Setting up the mesoSPIM excitation path
 
-### Testing the scanned beam
-![Excitation path](images/excitation_path/IMG_6234_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_6235_scaled.jpg)
+## Overview
 
-### Test of the coalignment of both sides by pushing rods through
-![Excitation path](images/excitation_path/IMG_6246_cropped_scaled.jpg)
+## Step-by-step guide
+
+### Mount the moveable breadboard on the posts
+Use the digital indicator to make the breadboard parallel to the
+central FLS-40 rail.
+
+### Mount the scanner mounts on the moveable breadboards
+
+### Add the raised FLS-40-rail
+
+### Mount the manual linear stage
+
+### Mount the excitation lenses in their 60 mm cage plates
+
 
 ### Making the excitation lens mounts parallel to the main rail
 ![Excitation path](images/excitation_path/IMG_6650_cropped_scaled.jpg)
@@ -70,35 +81,99 @@ Overview of the alignment laser attached to the raised FLS-40 rail.
 ![Excitation path](images/excitation_path/IMG_7442_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7446_scaled.jpg)
 
-### Putting L5 in
+### Putting L4 in and adjusting the L4-M6 distance
+![Excitation path](images/excitation_path/IMG_7532_cropped_scaled.jpg)
 Direction matters:
 ![Excitation path](images/excitation_path/IMG_7449_scaled.jpg)
 
-Move L5 in the cube back and forth till the spot on the scanner is minimal in size.
+Move L4 in the cube back and forth till the spot on the scanner (M6) is minimal in size.
 ![Excitation path](images/excitation_path/IMG_7451_cropped_scaled.jpg)
+
+L4 insertion
+![Excitation path](images/excitation_path/IMG_7536_cropped_scaled.jpg)
+
+L4 to M6 adjustment
+![Excitation path](images/excitation_path/IMG_7543_scaled.jpg)
 
 ### Collimating the 1:1 relay between galvo and ETL
 
-Take M5 out again and put the alignment collimator up so that the beam enters L3 and 
+Take M5 out again and put the alignment collimator up so that the beam enters L3 and gets reflected by M4 along the raised FLS-40 rail.
 ![Excitation path](images/excitation_path/IMG_7453_scaled.jpg)
+
+Then, put in the lens mount carrying L3 and attach / place a
+shearing interferometer in the beam path.
 ![Excitation path](images/excitation_path/IMG_7455_cropped_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7457_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7462_cropped.jpg)
-![Excitation path](images/excitation_path/IMG_7465_cropped.jpg)
+
+Another way of adding a collimator to set the L4 to L3 distance:
+![Excitation path](images/excitation_path/IMG_7549_cropped_scaled.jpg)
+
+
+### Assembling the ETL path
+Both the ETL and the laser collimator path are based on
+Thorlabs [CPVM](https://www.thorlabs.de/thorproduct.cfm?partnumber=CPVM)
+vertical cage system mounting plates. To be able to have independent
+cage systems to the top and bottom of this plate, each side has two cage rods. First, put 2 4-inch 6-mm rods in the bottom 30 mm cage holes, fix them and ensure they are flush with the top surface.
+
 ![Excitation path](images/excitation_path/IMG_7467_cropped.jpg)
 ![Excitation path](images/excitation_path/IMG_7469_cropped.jpg)
+
+Then, center the XY mount for the ETL and insert two 1-inch cage rods in the bottom threads:
+
 ![Excitation path](images/excitation_path/IMG_7471_cropped_scaled.jpg)
+
+You can attach the ETL via a C-Mount to SM1-adapter. The two inpendent rod systems now allow independent movement of the axial ETL-position without affecting the position of the folding mirrors M1 and M2.
 ![Excitation path](images/excitation_path/IMG_7475_cropped_scaled.jpg)
+
+### Adding the ETL path
+The ETL path can then be inserted. You can use an additional carrier on the FLS-40 rail to allow removal of L3 without changing its position.
+![Excitation path](images/excitation_path/IMG_7462_cropped.jpg)
+
+![Excitation path](images/excitation_path/IMG_7586_mirrored_cropped_scaled.jpg)
+
+
+Make sure that the fold mirror (M3) is on top of the ETL aperture and directs the beam downwards. One way of accomplishing this is to remove L3 from the 35 mm cage plate (which means L3 needs to be collimated again).
+
+![Excitation path](images/excitation_path/IMG_7465_cropped.jpg)
+
+### Setting the distance from L3 to the ETL
+By sending a collimated laser beam through L3, the ETL can be positioned in the back focal plane of L3. When sending a focused laser beam into the ETL, you can see a series of reflection off the top coverglass, tunable membrane, and bottom cover glass. Adjust the height of the XY stage unit by moving the cage rods in the CPVM plate so that the reflection off the membrane is small / coincides with the focus. This places the ETL in the back focal plane.
 ![Excitation path](images/excitation_path/IMG_7479_scaled.jpg)
+As soon as the laser collimator is placed right next to the ETL
+path, the tightening screw for the cage rods is not accessible anymore. Therefore, it is best to pre-tighten the rods so that they require some force to be moved and only tighten the outer rod after the distance has been set.
+![Excitation path](images/excitation_path/IMG_7589_mirrored_cropped_scaled.jpg)
+
+### Adding the laser collimator and L1.
+Use another CPVM plate to set up the laser collimator. Add two 4-inch cage rods to the bottom, and screw in the 75 mm collimation lens on the bottom side.
+
+Add the laser shutter with its cageplate and a standard SM1 cage plate with the SM1FCA fiber adapter. Fixate the SM1FCA and the shutter inside their respective cageplates so that their distance is minimal.
+
+A SM1L10 tube and a SM1V10 adjustable lens tube can be used to move the entire stack of the two cage plates axially for collimation under control of a shearing interferometer.
+
 ![Excitation path](images/excitation_path/IMG_7485_scaled.jpg)
+
+### Adding M1 and M2
+M1 and M2 can then be added to the bottom cage rods suspended below both CPVM plates. Their height above the optical table does not matter. Adjust the position and rotation of M1 so that the laser beam footprint is centered on M2, then align the beam through the ETL so that it propagates along the axis of the raised FLS-40 rail.
+An iris with a SM1 cageplate on a FLS40 carrier might help with that.
+
 ![Excitation path](images/excitation_path/IMG_7519_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7532_cropped_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7536_cropped_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7543_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7549_cropped_scaled.jpg)
+
+### Testing the scanned beam
+![Excitation path](images/excitation_path/IMG_6234_scaled.jpg)
+![Excitation path](images/excitation_path/IMG_6235_scaled.jpg)
+
+### Second path
+After the second path has been set up and aligned in the same way,
+
+
+### Test of the coalignment of both sides by pushing rods through
+![Excitation path](images/excitation_path/IMG_6246_cropped_scaled.jpg)
+
+### Additional images
+
 ![Excitation path](images/excitation_path/IMG_7551_mirrored_cropped_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7560_mirrored_cropped_scaled.jpg)
+
+
 ![Excitation path](images/excitation_path/IMG_7568_mirror_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7586_mirrored_cropped_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7587_mirrored_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7589_mirrored_cropped_scaled.jpg)
