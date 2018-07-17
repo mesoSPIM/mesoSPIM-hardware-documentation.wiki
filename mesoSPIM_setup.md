@@ -24,3 +24,7 @@ Design decisions
 * [[Gluing the 45 degree mirrors|gluing_45deg_mirrors]]
 
 ## Setting the microscope up
+* [[General alignment tips and tricks|general_alignment]]
+* [[Setting up the detection path]]
+* [[Setup of the sample XYZ stages]]
+* [[Setup of the excitation path]]
