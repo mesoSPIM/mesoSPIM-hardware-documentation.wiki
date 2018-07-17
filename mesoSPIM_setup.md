@@ -25,6 +25,6 @@ Design decisions
 
 ## Setting the microscope up
 * [[General alignment tips and tricks|general_alignment]]
-* [[Setting up the detection path]]
-* [[Setup of the sample XYZ stages]]
-* [[Setup of the excitation path]]
+* [[Setting up the detection path|mesoSPIM_detection_path]]
+* [[Setup of the sample XYZ stages|mesoSPIM_sample_xyz_stages]]
+* [[Setup of the excitation path|mesoSPIM_excitation_path]]
