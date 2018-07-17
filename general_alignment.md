@@ -40,3 +40,22 @@ Example of a collimated beam (similar spatial frequencies on both sides):
 
 ### Autocollimators
 For some alignment tasks, autocollimation telescopes (autocollimators) are the ideal tool. You can find a guide to using autocollimators [here](https://www.opticaltest.com/down/application.pdf)
+
+### Using position indicators
+Typical mechanical adjustment tasks involve checking that two edges are parallel (e.g. a rail relative to another rail or a breadboard) can be
+made much simpler by using a position indicator. Here, we use a digital indicator manufactured by Mitotoyo and sold by [Thorlabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05).
+The indicator is placed on a movable arm ([by Fisso](http://www.baitella.com/en/produkte.html)) and can be used to indicate against any flat surface.
+
+Using a position indicator to check whether a FLS95 rail is parallel to the motion axis of a linear stage. The slider of the stage is moved back and forth and the runout on the indicator checked.
+![Position Indicators](images/general_alignment/IMG_6196_scaled.jpg)
+
+Another view of the same experiment, this time, the indicator has been moved to the other side of the FLS95 rail:
+![Position Indicators](images/general_alignment/IMG_6195_scaled.jpg)
+
+The digital indicator is used at various places throughout the setup and alignment procedure of a mesoSPIM, for example to check whether the excitation objective mounts are orthogonal to the central rail of the setup:
+
+![Position Indicators](images/excitation_path/IMG_6650_cropped_scaled.jpg)
+![Position Indicators](images/excitation_path/IMG_6649_cropped_scaled.jpg)
+![Position Indicators](images/excitation_path/IMG_6651_cropped_scaled.jpg)
+
+In this case, the runout is <10 µm -- which is enough (by far).
