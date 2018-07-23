@@ -177,3 +177,8 @@ After the second path has been set up and aligned in the same way,
 
 ![Excitation path](images/excitation_path/IMG_7568_mirror_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7587_mirrored_scaled.jpg)
+
+
+
+
+![BILDNICHTDA](images/excitation_path/IMG_7359_crop_scaled_testphilipp.jpg)
