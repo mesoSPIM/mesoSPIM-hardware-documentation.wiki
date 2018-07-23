@@ -181,4 +181,4 @@ After the second path has been set up and aligned in the same way,
 
 
 
-![BILDNICHTDA](images/excitation_path/IMG_7359_crop_scaled_testphilipp.jpg)
+![BILDNICHTDA](images/gluing_45deg_mirrors/IMG_7359_crop_scaled_testphilipp.jpg)
