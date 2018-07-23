@@ -8,3 +8,4 @@ the Science Desks Series from Thorlabs are suitable. Minimum table thickness is 
 * Fast network & storage access are beneficial, even though a mesoSPIM is usually producing data at a far slower rate than other light-sheet microscopes
 * For imaging in organic solvents such as DBE for iDISCO, good ventilation is necessary. Most setups have a movable ventilation duct suspended from the ceiling that can be placed close to the imaging cuvette.
 * For sample preparation, a wet lab bench / a hood and a sink in the vicinity of the microscope are recommended.
+* Order the Mesospim.org neon signs from (www.neonsigns.de)
