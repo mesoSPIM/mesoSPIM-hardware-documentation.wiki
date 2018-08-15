@@ -3,7 +3,7 @@
 The mesoSPIM uses two electrically tunable lenses by Optotune to control the waist position of the excitation light-sheet (one in each excitation arm).
 The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog input cable to allow control of the lenses via the National Instruments DAQmx analog outputs.
 
-[Documentation](https://www.optotune.com/images/products/Optotune%20Lens%20Driver%204%20manual.pdf) and [Software (needs registration)](https://www.optotune.com/software) for the lens drivers are available.
+[Documentation](https://www.optotune.com/images/products/Optotune%20Lens%20Driver%204%20manual.pdf) and [Software](https://www.optotune.com/software-center) for the lens drivers are available.
 
 ## Necessary parts and tools
 * 2x Lens Driver 4i
