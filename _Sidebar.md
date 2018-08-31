@@ -20,4 +20,8 @@
     * [[Setup of the sample XYZ stages|mesoSPIM_sample_xyz_stages]]
     * [[Setup of the excitation path|mesoSPIM_excitation_path]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
-* [[Sample Handling|sample_handling]]
+* **Sample Handling**
+  * [[Overview|mesoSPIM_sample_handling]]
+  * [[Preparing 3D-printed cuvette holders|mesoSPIM_preparing_10x20_cuvette_holders]]
+  * [[Preparing iDISCO samples|mesoSPIM_preparing_iDISCO_samples]]
+  * [[Preparing CLARITY samples|mesoSPIM_preparing_CLARITY_samples]]
