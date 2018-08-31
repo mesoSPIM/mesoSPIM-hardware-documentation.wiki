@@ -20,3 +20,4 @@
     * [[Setup of the sample XYZ stages|mesoSPIM_sample_xyz_stages]]
     * [[Setup of the excitation path|mesoSPIM_excitation_path]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
+* [[Sample Handling|sample_handling]]
