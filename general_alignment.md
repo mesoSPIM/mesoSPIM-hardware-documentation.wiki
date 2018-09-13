@@ -25,7 +25,9 @@ This collimator is build from the following parts:
 
 
 **When building fiber collimators, please be aware of the difference
-between FC/PC and FC/APC connectors** -- if an angled (APC) fiber is inserted into a straight (FC/PC) connector, the beam will exit at an angle. In this case, use a FC/APC fiber connector such as the Thorlabs  [SM1FCA](https://www.thorlabs.de/thorproduct.cfm?partnumber=SM1FCA).
+between FC/PC and FC/APC connectors** -- if an angled (APC) fiber is inserted into a straight (FC/PC) connector, the beam will exit at an angle. In this case, use a FC/APC fiber connector such as the Thorlabs  [SM1FCA](https://www.thorlabs.de/thorproduct.cfm?partnumber=SM1FCA). 
+The achromat should be oriented as shown above (arrow in the direction of the beam). 
+The interference pattern on the shear plate will behave in unexpected ways if the lens is used back to front. 
 
 ### Shear plates / shearing interferometers
 To collimate a monochromatic laser beam without sending it across the room and measuring its diameter on the wall, a shearing interferometer is extremely helpful. Using it, the collimation state of a beam can be inferred form the rotation of a fringe pattern or offset of two fringe patterns against each other. They are produced by various manufacturers, including [Thorlabs](https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=2970) and are very compact, thus allowing collimation checks in part of the setup that would be hard to reach otherwise.
