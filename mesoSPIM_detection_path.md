@@ -4,13 +4,25 @@
 
 ### Mount the the PI M-406 on a FLS-95 carrier
 
-Depending on the stage, 2 M4 screws (in M6 holes with thread adapters)
-might be enough.
+If you are building a mesoSPIM detection path without adapter plates to go between the PI stage and the X95 carriage then 2x M4 screws (in M6 holes with thread adapters) might be enough:
 ![Detection path](images/detection_path/IMG_7727_cropped_scaled.jpg)
 
 The M-406 stage has a cable looping over the stage mount that needs
 to be taped down to avoid damage by the FLS95-rail moving over it:
 ![Detection path](images/detection_path/P_20180425_171954_scaled.jpg)
+
+If you are are using the two adapter plates, you can connect the "X95 carrier to M-605" adapter mounts to the X95 carrier with three 16 mm M6 cap screws (screwing into the adapter plate).
+The M406 can the be mounted to the adapter plate using using 4x 12 mm M4 cap screws.
+Screw the M4 screws about 3 turns, hook on the stage, then tighten. 
+You will need to move the motorized PI carriage back and forth using PIs software in order to access the screws. 
+Then use 4x M6 10 mm cap screws to mount the other adapter plate to the motorized PI carriage. 
+The MVX10 bracket (the dovetail mount for the Olympus body) mounts to a CLX95-120 carriage with 3x 20 mm cap screws.
+
+
+
+
+
+Mount top X95 rail with M6 16 mm cap screws and washers
 
 ### Mount a 500 mm FLS-95 rail on the linear stage
 ![Detection path](images/detection_path/IMG_7733_scaled.jpg)
