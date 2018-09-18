@@ -9,6 +9,8 @@ Use the digital indicator to make the breadboard parallel to the
 central FLS-40 rail.
 
 ### Mount the scanner mounts on the moveable breadboards
+Shown below is an image of a ThorLabs scanner mount screwed onto the left excitation path. 
+Also attached is the base for the translation stage. 
 ![Excitation path](images/excitation_path/ThorScannerAndTranslatorMount_only.jpg)
 
 ### Add the raised FLS-40-rail
