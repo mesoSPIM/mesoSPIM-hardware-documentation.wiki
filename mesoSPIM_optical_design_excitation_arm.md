@@ -5,9 +5,10 @@ The optical path of the mesoSPIM was designed with the following parameters in m
 * excitation wavelengths from 400-650 nm, ideally up to 750 nm
   - NIR wavelengths are a recent addition to allow using secondary antibodies conjugated to near-infrared fluorophores.
 * a light-sheet that is up to 21 mm wide
-  - this allows to fill the whole field-of-view of the MVPLAPO 1x objective in combination with a MVX-10 zoom body and a 
-*
+  - this allows to fill the whole field-of-view of the MVPLAPO 1x objective in combination with a MVX-10 zoom body
 * tunable-lens based refocusing with a tuning range of at least 21 mm (corresponding to the maximum FOV of the detection arm at zoom 0.63x)
+* reduction of shadowing by using a scanned light-sheet approach
+* to aid in shadow reduction, the 
 
 ## Overview
 
