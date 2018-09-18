@@ -9,6 +9,7 @@ Use the digital indicator to make the breadboard parallel to the
 central FLS-40 rail.
 
 ### Mount the scanner mounts on the moveable breadboards
+![Excitation path](images/excitation_path/ThorScannerAndTranslatorMount_only.jpg)
 
 ### Add the raised FLS-40-rail
 
