@@ -17,8 +17,9 @@ Also attached is the base for the translation stage.
 
 ### Mount the manual linear stage
 
-### Mount the excitation lenses in their 60 mm cage plates
-
+### Mount the Nikon excitation lenses in their 60 mm cage plates
+Attach the cage plate to the scanner mount using two ER posts (each composed of an ER2 and an ER05). 
+The posts are secured to the scanner mount using set-screws.
 
 ### Making the excitation lens mounts parallel to the main rail
 ![Excitation path](images/excitation_path/IMG_6650_cropped_scaled.jpg)
