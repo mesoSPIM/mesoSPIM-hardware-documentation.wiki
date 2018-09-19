@@ -29,9 +29,12 @@ The posts are secured to the scanner mount using set-screws.
 
 ### Setting up the alignment collimator on the main rail
 ![Excitation path](images/excitation_path/IMG_7344_scaled.jpg)
+Ensure the exiting beam is collimated.
 ![Excitation path](images/excitation_path/IMG_7348_scaled.jpg)
 
 ### Using the alignment collimator to set the distance between the 50 mm lenses and the scanners
+To achieve this you will need to move the focus ring, which is the inner plastic ring next to the external lens body. 
+As you turn it, you will see the numbers move on the window in the lens body. 
 ![Excitation path](images/excitation_path/IMG_7354_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7358_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7352_scaled.jpg)
