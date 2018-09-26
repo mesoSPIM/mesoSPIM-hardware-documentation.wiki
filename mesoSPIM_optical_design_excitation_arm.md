@@ -32,6 +32,16 @@ a light-sheet is created using a f=50 mm DSLR objective.
 
 ## Design rationale and decisions
 
+### Using the MVX-10 in combination with the MVPLAPO 1x objective
+Early tests showed that typical CLARITY-cleared mouse brains can expand up
+to 20 mm in length.
+
+*TODO: Show distortion comparison figure of the 1x and 2x*
+
+*TODO: Mention distortion correcting dipping caps of the newer Lavision*
+
+Therefore, the decision was taken to utilize the MVPLAPO 1x objective.
+
 ### Digitally scanned light-sheets vs. light-sheets generated using cylindrical lenses
 
 The first [SPIM](http://science.sciencemag.org/content/305/5686/1007) used
@@ -56,6 +66,9 @@ DSLM in terms of photobleaching and phototoxicity as the peak power of the
 illumination is much lower. For imaging, fixed samples as in a mesoSPIM, this
 is less critical.
 
+### Shadow reduction in a DSLM
+*Show what Shadows look like*
+
 ### Making light-sheet co-alignment easy
 Co-alignment of two counter-propagating light-sheets is a classical problem
 in light-sheet microscopy. In a DSLM, the tilt of
@@ -69,4 +82,23 @@ highly beneficial.
 By putting the last mirror on a linear stage and translating it along the
 direction of the input beam, a varying the tilt of the light-sheet becomes possible.
 In the ideal case, the tilt is clean (i.e. the pivot point of the light-sheet inside
-  the sample does not move depending on the pivot angle.)
+  the sample does not move depending on the pivot angle.) In reality, the pivot
+  point moves - one reason being that the high-index medium inside the sample
+chamber induces refraction of the excitation light-sheet which shifts the pivot point.
+
+
+### Achromatism and imaging in cleared tissue
+*In a mesoSPIM, only a single wavelength is on at a time*
+
+### ETL-based focusing needs a relay
+
+
+### Basic layout of the excitation path
+![Excitation arm overview](images/optical_design/excitation_path_simple_overview.jpg)
+
+### Selecting a scan lens
+
+*Show how to make a DSLR lens telecentric*
+
+*What is the advantage of telecentricity here: ETL focusing and shadow direction,
+different immersion media and illumination brightness*
