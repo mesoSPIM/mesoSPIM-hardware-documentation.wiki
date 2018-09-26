@@ -12,7 +12,7 @@ Lavision Ultramicroscopes (Ultramicroscope I)
 * to aid in shadow reduction, the excitation NA should be at least 0.1, better: 0.15
 * coalignment of both light-sheets should be easy
 
-## Overview
+## Overview of the final system
 
 ![Excitation arm in 3D](images/optical_design/excitation_path-zemax-3D.jpg)
 
@@ -67,7 +67,11 @@ illumination is much lower. For imaging, fixed samples as in a mesoSPIM, this
 is less critical.
 
 ### Shadow reduction in a DSLM
-*Show what Shadows look like*
+*TODO: Show what Shadows look like*
+
+*TODO: mesoSPIM users should not know how severe shadows can be*
+
+*TODO: cite scientific reports*
 
 ### Making light-sheet co-alignment easy
 Co-alignment of two counter-propagating light-sheets is a classical problem
@@ -90,7 +94,14 @@ chamber induces refraction of the excitation light-sheet which shifts the pivot 
 ### Achromatism and imaging in cleared tissue
 *In a mesoSPIM, only a single wavelength is on at a time*
 
+*multi-wavelength imaging needs refocusing of the detection arm*
+
+*multi-wavelength imaging needs multiple cameras*
+
+*multi-wavelength imaging needs different ETL parameters*
+
 ### ETL-based focusing needs a relay
+
 
 
 ### Basic layout of the excitation path
@@ -101,4 +112,4 @@ chamber induces refraction of the excitation light-sheet which shifts the pivot 
 *Show how to make a DSLR lens telecentric*
 
 *What is the advantage of telecentricity here: ETL focusing and shadow direction,
-different immersion media and illumination brightness*
+different immersion media and illumination brightness, varying NA of the exctiation beam*
