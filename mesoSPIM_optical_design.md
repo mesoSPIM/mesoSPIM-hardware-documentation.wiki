@@ -11,7 +11,10 @@ are missing here).
 The excitation arms each contain an electrically tunable lens (ETL) and a galvo scanner - the tunable lens allows repositioning of the waist location of the light-sheet within the sample. The galvo scanner is used to generated the light-sheet my scanning a Gaussian beam up and down. A 1:1 relay is used in between ETL and galvos - this ensures telecentric imaging conditions while moving the waist location. For further information regarding the
 use of such a relay, see the [Optotune white paper on ETLs in microscopy](https://www.optotune.com/images/products/Optotune-focus-tunable-lenses-for-widefield-confocal-2-photon-and-light-sheet-microscopy.pdf) and a [BioPhotonics article](https://www.photonics.com/Article.aspx?AID=57323).
 
-A detailed description of the mesoSPIM excitation arm can be found [here]()
+A detailed description of the mesoSPIM excitation arm can be found [[here|mesoSPIM_optical_design_excitation_arm]]
 
 ### Detection arm
-A detailed description of the mesoSPIM detection arm can be found [here]()
+The detection arm consists of a Olympus MVX-10 zoom macroscope equipped with
+a Ludl filterwheel and a Hamamatsu Orca Flash 4.0 camera.
+
+A detailed description can be found [[here|mesoSPIM_optical_design_detection_arm]].
