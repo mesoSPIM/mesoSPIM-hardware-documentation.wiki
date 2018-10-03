@@ -4,8 +4,8 @@
 The optical path of the mesoSPIM was designed with the following parameters in mind:
 * excitation wavelengths from 400-650 nm, ideally up to 750 nm
   - NIR wavelengths are a recent addition to allow using secondary antibodies conjugated to near-infrared fluorophores.
-* a light-sheet that is up to 21 mm wide
-  - this allows to fill the whole field-of-view of the MVPLAPO 1x objective in combination with a MVX-10 zoom body
+* a light-sheet that fills a 21 mm field-of-view (FOV)
+  - this allows to fill the whole FOV of the MVPLAPO 1x objective in combination with a MVX-10 zoom body and a Hamamatsu Orca Flash 4.0 V3 sCMOS camera
 * tunable-lens based refocusing with a tuning range of at least 21 mm (corresponding to the maximum FOV of the detection arm at zoom 0.63x)
 * reduction of shadowing by using a scanned light-sheet approach similar to early-generation
 Lavision Ultramicroscopes (Ultramicroscope I)
@@ -17,15 +17,16 @@ Lavision Ultramicroscopes (Ultramicroscope I)
 ![Excitation arm in 3D](images/optical_design/excitation_path-zemax-3D.jpg)
 
 After passing through the shutter aperture, light from the fiber output is
-collimated by L1 and then redirected to the ETL. A 1:1 relay than reimages the
-ETL onto a galvo mirror (M6). By scanning the Gaussian beam in a single axis,
-a light-sheet is created using a f=50 mm DSLR objective.
+collimated by L1 and then redirected to the electrically tunable lens (ETL). A 1:1 relay than reimages the ETL onto a galvo mirror (M6). By scanning the Gaussian beam in a single axis, a light-sheet is created using a f=50 mm DSLR objective (L5). For simplicity, L5
+is drawn as a single paraxial lens instead of showing the internal structure of the
+objective. The fold mirrors M1 to M5 render the system more compact. The colors indicate
+the ray path at different positions of the scan mirror.
 
 | Component        | Order Number           | Description  |
 | ---------------- |:----------------------| :-----------|
 | L1               | Thorlabs AC254-075-A-ML | f=75 mm, Ø1" Achromatic Doublet, SM1-Threaded Mount, ARC: 400-700 nm |
 | L2   | Optotune EL-16-40-TC-VIS-5D-1-C  |  Tunable lens with focal power range: -2/+3 diopters |
-| L3 & L4   | QOptiq G063200000   | Achromatic doublet VIS ARB2; D=31.5; F=80; mounted  |
+| L3 & L4   | Qoptiq G063200000   | Achromatic doublet VIS ARB2; D=31.5; F=80; mounted  |
 | L5   | Nikon AF-S 50 mm f/1.4 G   | DSLR objective used as a scanlens. The galvo mirror M6 is mounted in its back focal plane. |
 | M1-M5     | Thorlabs BB1-E02      |   1" Broadband Dielectric Elliptical Mirror, 400 - 750 nm |
 | M6 | Galvo mirror: Either Thorlabs GVS211/M (10 mm) aperture or Scanlab dynAXIS 3M (14 mm)    |     |
@@ -34,13 +35,41 @@ a light-sheet is created using a f=50 mm DSLR objective.
 
 ### Using the MVX-10 in combination with the MVPLAPO 1x objective
 Early tests showed that typical CLARITY-cleared mouse brains can expand up
-to 20 mm in length.
+to 20 mm in length. While most samples are much smaller than that, it is highly
+beneficial to have a large FOV for sample positioning.
 
-*TODO: Show distortion comparison figure of the 1x and 2x*
+Initially, we used the MVPLAPO2x for light-sheet imaging, however, the
+distortion at the edges was very noticable. We therefore compared the 1x and 2x
+objectives and found the 1x to be better. While this limits the zoom range to
+a minimum FOV of 2.1 mm, it has better overall image quality. In addition,
+ we found that due to the significantly higher spherical
+aberration at higher magnifications, very little imaging is actually done from 6.4x
+12,6x with the 2x.
 
-*TODO: Mention distortion correcting dipping caps of the newer Lavision*
+We compared the distortion properties using a test grid with 0.25 mm spacing
+(Thorlabs R2L2S3P2 Grid Distortion Target, 1.5" x 1.5", 250 µm Grid Spacing).
+The grid was immersed in 10 mm of immersion oil (Cargille Code 50350 nD=1.4587 fused silica matching oil) to simulate effects in the imaging cuvette. As the optical
+system is not telecentric over the whole zoom range, the refraction at the cuvette
+introduces additional distortion even if the objective is distortion-corrected.
 
-Therefore, the decision was taken to utilize the MVPLAPO 1x objective.
+![Distortion measurements with a MVPLAPO1x](images/optical_design/MVPLAPO1X_grid.jpg)
+Distortion measurements with the 1x Objective. At 2.5x, slight pincushion distortion
+is visible.
+
+![Distortion measurements with a MVPLAPO2x](images/optical_design/MVPLAPO2X_grid.jpg)
+Distortion measurements with the 2x Objective.
+Especially between zoom 1x and 2x (corresponding to FOVs of ), massive distortion
+and field curvature can be seen. This causes severe problems for tiled acquisitions.
+
+**We therefore decided to use the MVPLAPO1x** and designed the excitation path
+for the corresponding parameters. This has the additional advantage of
+allowing easy exchange of imaging cuvettes as there is air all around the
+sample chamber and due to the long working distance 1x (65 mm in air), exchanging
+sample cuvettes to switch between clearing media is straightforward.
+
+To reduce the impact of distortion, the current generation of Lavision Ultramicroscopes
+is sold with special dipping caps for the MVPLAPO 2x containing lenses for field-flattening and distortion reduction (if a MVX-10 zoom body is used).
+A similar approach would be possible with a mesoSPIM - due to the horizontal geometry, however, the dipping cap would need to be part of the sample chamber.
 
 ### Digitally scanned light-sheets vs. light-sheets generated using cylindrical lenses
 
