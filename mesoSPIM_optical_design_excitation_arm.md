@@ -95,12 +95,36 @@ DSLM in terms of photobleaching and phototoxicity as the peak power of the
 illumination is much lower. For imaging, fixed samples as in a mesoSPIM, this
 is less critical.
 
-### Shadow reduction in a DSLM
-*TODO: Show what Shadows look like*
+### Shadow reduction in light-sheet microscopes
+A classical artifact in light-sheet microscopy are shadows caused by
+partial absorption or refraction of the light-sheet as it penetrates
+through the sample. One way to reduce the impact of shadows during
+acquisition is to pivot the light-sheet in the excitation plane.
+In this way, the shadows are "filled in" by illumination from different
+angles. This method was first published by [Huisken & Stanier in 2009](https://www.osapublishing.org/ol/abstract.cfm?uri=ol-32-17-2608))
+and is termed multidirectional SPIM or "mSPIM".
+Other approaches use post-processing of the datasets. Depending on the
+quality of the desired reduction in shadows, such methods range from
+Fourier filtering of the images to variational stationary noise removal.
+Especially when both very fine and coarse structures are supposed to be visualized,
+proper removal of stripe artifacts without introducing
+other artifacts can be computationally very intensive.
 
-*TODO: mesoSPIM users should not know how severe shadows can be*
+![Shadow reduction: Comparison](images/optical_design/shadow_reduction.jpg)
+Comparison of images of a Thy-1 YFP mouse brain cleared with the CLARTIY
+method in a standard light-sheet microscope using a cylindrical lens (left)
+to a multidirectional SPIM (right). In the case on the left, shadows (for
+  example caused by bubbles) are visible throughout the plane. With mSPIM,
+  the illumination is very homogeneous. In both cases, the intensity
+  gradient (left-to-right) is caused by bulk absorption in the sample
+  (the light-sheet is entering from the left).
 
-*TODO: cite scientific reports*
+**We therefore decided that a mesoSPIM should provide raw data of the best
+possible quality, so we opted for a excitation path with build-in shadow
+reduction.** This way, users do not have to worry about shadowing
+(unless very large structures obstruct the light-sheet on its way.) and
+data does not need to undergo lengthy processing before it can be visually
+inspected.
 
 ### Making light-sheet co-alignment easy
 Co-alignment of two counter-propagating light-sheets is a classical problem
@@ -119,8 +143,10 @@ In the ideal case, the tilt is clean (i.e. the pivot point of the light-sheet in
   point moves - one reason being that the high-index medium inside the sample
 chamber induces refraction of the excitation light-sheet which shifts the pivot point.
 
-
 ### Achromatism and imaging in cleared tissue
+
+However, the 
+
 *In a mesoSPIM, only a single wavelength is on at a time*
 
 *multi-wavelength imaging needs refocusing of the detection arm*
