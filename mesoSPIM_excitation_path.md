@@ -82,6 +82,7 @@ You can tweak the beam path by nudging the SM1 tubes holding the collimator.
 ![Excitation path](images/excitation_path/IMG_7419_scaled.jpg)
 Now you can replace the second iris with mounted mirror M3.
 Add two ER4 rods and align the beam with them using M3.
+Use the middle fine adjuster to translate the beam at the near position and the other two adjusters to tilt the beam at the far position. 
 ![Excitation path](images/excitation_path/IMG_7400_cropped_scaled.jpg)
 
 
