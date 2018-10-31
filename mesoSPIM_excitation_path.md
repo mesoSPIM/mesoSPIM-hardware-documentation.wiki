@@ -71,9 +71,13 @@ By pressing the cage onto the flat optical table and against a spare 30 mm cage 
 
 ### Adding the M3 mirror
 Add the 150 mm rail supported on each end by an RS2P/M post and PS5/M spacer. 
-![Excitation path](images/excitation_path/IMG_7400_cropped_scaled.jpg)
+Add to the rail two irises mounted in 30 mm cage plates and the alignment beam, as shown below.
+Ensure beam is travelling straight down the rail
 ![Excitation path](images/excitation_path/IMG_7415_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7419_scaled.jpg)
+Now you can replace the second iris with mounted mirror M3.
+![Excitation path](images/excitation_path/IMG_7400_cropped_scaled.jpg)
+
 
 ### Setting the cube up relative to the scanner mount
 As the scanner mount is also 40 mm wide, a cage plate can be used as a reference to set up the 40 mm cube correctly on the raised FLS-40 rail:
