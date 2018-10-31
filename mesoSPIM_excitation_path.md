@@ -72,7 +72,8 @@ By pressing the cage onto the flat optical table and against a spare 30 mm cage 
 ### Adding the M3 mirror
 Add the 150 mm rail supported on each end by an RS2P/M post and PS5/M spacer. 
 Add to the rail two irises mounted in 30 mm cage plates and the alignment beam, as shown below.
-Ensure beam is travelling straight down the rail
+Ensure beam is travelling straight down the rail.
+Mounting the irises to the cage plates requires you to have modified cage plates threaded for ThorLabs SM1 components.
 ![Excitation path](images/excitation_path/IMG_7415_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7419_scaled.jpg)
 Now you can replace the second iris with mounted mirror M3.
