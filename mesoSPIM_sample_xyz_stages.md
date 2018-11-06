@@ -45,6 +45,7 @@ Mount the adapter plate to the M-116 rotation stage:
 ![XYZ Stages](images/xyz_stages/IMG_7656_cropped_scaled.jpg)
 
 ### Mount the M-116 adapter to the M-116 stage and attach it to the Z-Stage (M-112K033)
+Use 3x M2.5 6 mm cap screws. 
 
 ![XYZ Stages](images/xyz_stages/IMG_7659_cropped_scaled.jpg)
 
