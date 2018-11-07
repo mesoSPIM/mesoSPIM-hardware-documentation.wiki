@@ -1,7 +1,7 @@
 # mesoSPIM room preparations
-* Currently, all mesoSPIM setups have a dedicated optical table. The total setup footprint is 70x90 cm, but usually, the optical tables are larger (e.g.
-1,2 x 2,4 m or 1,5m x 1,2 m) to have space for placing lasers etc. or to
-have room to grow in the future
+* Currently, all mesoSPIM setups have a dedicated optical table. 
+The total setup footprint is 70x90 cm, but usually, the optical tables are larger (e.g. 1,2 x 2,4 m or 1,5m x 1,2 m) to have space for placing lasers etc. or to have room to grow in the future.
+* Smaller tables (1,35 m x 1,20 m) can also be used if the lasers are kept under the table (see image below)
 * Standard optical tables such as the RS-2000 series from Newport or
 the Science Desks Series from Thorlabs are suitable. Minimum table thickness is 100 mm, table size is usually
 * Foresee enough space for a desk with a large (40inch+) screen for the imaging computer
@@ -9,3 +9,8 @@ the Science Desks Series from Thorlabs are suitable. Minimum table thickness is 
 * For imaging in organic solvents such as DBE for iDISCO, good ventilation is necessary. Most setups have a movable ventilation duct suspended from the ceiling that can be placed close to the imaging cuvette.
 * For sample preparation, a wet lab bench / a hood and a sink in the vicinity of the microscope are recommended.
 * Order the Mesospim.org neon signs from (www.neonsigns.de)
+
+
+Two Toptica laser mounted in a small rack under the table along with a BNC breakout box for the analog controls of laser power
+
+![Detection path](images/room_layout/toptica_lasers_under_table.jpg)

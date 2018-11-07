@@ -30,6 +30,15 @@ Mount top X95 rail with M6 16 mm cap screws and washers
 The rail can be coarsely centered using magnetic beam blocks as guides.
 ![Detection path](images/detection_path/P_20180425_172108_scaled.jpg)
 
+
+### Prepare the MVX-10 Zoom body
+Remove the zoom knob without markings using a 1.5 mm hex key. 
+There are two set screws to remove and they might be quite tight: you can use a post for leverage. 
+Once the set screws are loosened the knob will spin freely and can now be pulled off. 
+![Detection path](images/detection_path/remove_MVX10_zoom_knob.jpg)
+![Detection path](images/detection_path/MVX10_minus_zoom_knob.jpg)
+
+
 ### Mount the MVX-10 Zoom body on a X95-carrier
 
 ### Assemble the camera & tube lens
