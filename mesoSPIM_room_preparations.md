@@ -11,6 +11,6 @@ the Science Desks Series from Thorlabs are suitable. Minimum table thickness is 
 * Order the Mesospim.org neon signs from (www.neonsigns.de)
 
 
-Two Toptica laser mounted in a small rack under the table along with a BNC breakout box for the analog controls of laser power
+Two Toptica lasers mounted in a small rack under the table along with a BNC breakout box for the analog controls of laser power
 
 ![Detection path](images/room_layout/toptica_lasers_under_table.jpg)
