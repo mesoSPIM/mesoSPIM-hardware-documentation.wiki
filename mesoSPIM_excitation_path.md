@@ -63,13 +63,13 @@ As you turn it, you will see the numbers move on the window in the lens body.
 ![Excitation path](images/excitation_path/IMG_7362_scaled.jpg)
 
 
-### Mounting the M3 mirror in the 30 mm cage
+### Mounting the M4 mirror in the 30 mm cage
 ![Excitation path](images/excitation_path/IMG_7420_cropped_scaled.jpg)
 By pressing the cage onto the flat optical table and against a spare 30 mm cage plate / microbench plate, the 40 mm FLS-40 carrier can be mounted without an offset.
 ![Excitation path](images/excitation_path/IMG_7421_cropped_scaled.jpg)
 
 
-### Adding the M3 mirror
+### Adding the M4 mirror to the rail
 Add the 150 mm rail supported on each end by an RS2P/M post and PS5/M spacer. 
 Add to the rail two irises mounted in 30 mm cage plates and the alignment beam, as shown below.
 Note that mounting the irises to the cage plates requires you to have modified cage plates threaded for ThorLabs SM1 components.
@@ -80,8 +80,8 @@ You can tweak the beam path by nudging the SM1 tubes holding the collimator.
 
 ![Excitation path](images/excitation_path/IMG_7415_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7419_scaled.jpg)
-Now you can replace the second iris with mounted mirror M3.
-Add two ER4 rods and align the beam with them using M3.
+Now you can replace the second iris with mounted mirror M4.
+Add two ER4 rods and align the beam with them using M4.
 Use the middle fine adjuster to translate the beam at the near position and the other two adjusters to tilt the beam at the far position. 
 ![Excitation path](images/excitation_path/IMG_7400_cropped_scaled.jpg)
 
