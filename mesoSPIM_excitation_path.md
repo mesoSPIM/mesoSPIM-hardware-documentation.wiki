@@ -118,6 +118,8 @@ L4 to M6 adjustment
 ![Excitation path](images/excitation_path/IMG_7543_scaled.jpg)
 
 ### Collimating the 1:1 relay between galvo and ETL
+L3 and L4 form a 1:1 pupil relay between the tunable lens and galvo scanner.
+The flint (negative) elements should face each other.
 
 Take M5 out again and put the alignment collimator up so that the beam enters L3 and gets reflected by M4 along the raised FLS-40 rail.
 ![Excitation path](images/excitation_path/IMG_7453_scaled.jpg)
