@@ -2,7 +2,8 @@
 
 ## Overview
 Before starting on the excitation path it's a good idea to read the [general alignment notes](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/general_alignment).
-
+It's helpful to place a piece of packing foam on the air table on which to rest delicate parts for short periods
+![Excitation path](images/room_layout/foam_on_airtable.jpg)
 
 ## Step-by-step guide
 
