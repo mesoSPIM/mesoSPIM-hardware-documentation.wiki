@@ -29,6 +29,18 @@ between FC/PC and FC/APC connectors** -- if an angled (APC) fiber is inserted in
 The achromat should be oriented as shown above (arrow in the direction of the beam). 
 The interference pattern on the shear plate will behave in unexpected ways if the lens is used back to front. 
 
+#### Simple collimator using a ThorLabs compact diode laser
+If you don't have a separate fibre alignment laser and don't want to risk using your system's fibres you can build a simple collimator using a ThorLabs compact laser diode as shown below. 
+
+![simple collimator](images/general_alignment/simple_collimator.jpg)
+
+This unit uses a ThorLabs CPS532 4.5 mW laser but the dimmer 0.9 mW unit would also work. 
+The beam is expanded by 4x using a LC1054-A f=-25 mm and a AC254-100-A-ML f=100 mm. 
+The collimator is built out of SM1 lens tubes (SM1L20, SM1V10, SM1T1, SM1T2) with an AD11F adapter for holding the laser. 
+
+
+
+
 ### Shear plates / shearing interferometers
 To collimate a monochromatic laser beam without sending it across the room and measuring its diameter on the wall, a shearing interferometer is extremely helpful. Using it, the collimation state of a beam can be inferred form the rotation of a fringe pattern or offset of two fringe patterns against each other. They are produced by various manufacturers, including [Thorlabs](https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=2970) and are very compact, thus allowing collimation checks in part of the setup that would be hard to reach otherwise.
 
