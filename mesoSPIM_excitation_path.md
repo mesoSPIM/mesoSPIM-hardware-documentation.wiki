@@ -1,6 +1,8 @@
 # Setting up the mesoSPIM excitation path
 
 ## Overview
+Before starting on the excitation path it's a good idea to read the [general alignment notes](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/general_alignment).
+
 
 ## Step-by-step guide
 
