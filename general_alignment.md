@@ -36,8 +36,7 @@ If you don't have a separate fibre alignment laser and don't want to risk using 
 
 This unit uses a ThorLabs CPS532 4.5 mW laser but the dimmer 0.9 mW unit would also work. 
 The beam is expanded by 4x using a LC1054-A f=-25 mm and a AC254-100-A-ML f=100 mm. 
-The collimator is built out of SM1 lens tubes (SM1L20, SM1V10, SM1T1, SM1T2) with an AD11F adapter for holding the laser. 
-
+The collimator is built out of SM1 lens tubes (SM1L20, SM1V10, SM1T1, SM1T2) with a KAD11F in an SM1 lens tube to allow the laser to be aligned with the beam expander. 
 
 
 
