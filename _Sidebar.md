@@ -29,5 +29,5 @@
   * [[Preparing iDISCO samples|mesoSPIM_preparing_iDISCO_samples]]
   * [[Preparing CLARITY samples|mesoSPIM_preparing_CLARITY_samples]]
 * **Test Samples**
-  * [[CLARITY test samples|mesoSPIM_preparing_test_samples]]
+  * [[Preparing test samples|mesoSPIM_preparing_test_samples]]
 
