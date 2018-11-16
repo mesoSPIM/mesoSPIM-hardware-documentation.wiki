@@ -38,7 +38,7 @@ This unit uses a ThorLabs CPS532 4.5 mW laser but the dimmer 0.9 mW unit would a
 The beam is expanded by 4x using a LC1054-A f=-25 mm and a AC254-100-A-ML f=100 mm. 
 The collimator is built out of SM1 lens tubes (SM1L20, SM1V10, SM1T1, SM1T2) with a KAD11F in an SM1 lens tube to allow the laser to be aligned with the beam expander. 
 
-
+**Be aware** that not all laser diodes / modules can be used for this application. Most diodes have insufficient beam quality. In addition, laser diodes can [mode-hop](https://www.rp-photonics.com/mode_hopping.html) - a phenomenon caused by temperature changes in the resonator. With a shear plate, mode-hops are visible as sudden shifts in the fringe pattern in a stable mechanical setup.
 
 ### Shear plates / shearing interferometers
 To collimate a monochromatic laser beam without sending it across the room and measuring its diameter on the wall, a shearing interferometer is extremely helpful. Using it, the collimation state of a beam can be inferred form the rotation of a fringe pattern or offset of two fringe patterns against each other. They are produced by various manufacturers, including [Thorlabs](https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=2970) and are very compact, thus allowing collimation checks in part of the setup that would be hard to reach otherwise.
