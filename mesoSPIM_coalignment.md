@@ -17,3 +17,4 @@ the need to put this linear stage in.
 
 ### Tips and tricks
 * even the smallest index variations and slight cuvette rotation (<1 degree) can lead to misalignment of two very thin light-sheets
+* when changing immersion media or clearing methods, realignment of both light-sheets relative to each other is likely to be necessary
