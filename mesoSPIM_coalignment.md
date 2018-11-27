@@ -7,7 +7,7 @@ the need to put this linear stage in.
 
 ### Coalignment of both light-sheets
 * use a test sample that is very transparent and very homogenous in index
-  - e.g. beads in agarose
+  - e.g. [beads in agarose](mesoSPIM_preparing_test_samples)
 * pick one side as master and align the other side relative to it
   - in the mesoSPIM-control software, go to the alignment tab and click "Run lightsheet switching mode"
   - the microscope will now switch the shutter between images
