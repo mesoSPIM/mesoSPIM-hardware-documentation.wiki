@@ -13,7 +13,7 @@
   * **Preparing the software and electronics**
     * [[Preparing the imaging computer|mesoSPIM_preparing_imaging_pc]]
     * [[Preparing the ETL drivers|mesoSPIM_preparing_ETL_drivers]]
-    * [[Preparing the Zoom servo|mesoSPIM_preparing_zoom_servo]]
+    * [[Preparing the zoom servo|mesoSPIM_preparing_zoom_servo]]
     * [[Preparing the galvo drivers|mesoSPIM_preparing_galvo_drivers]]
   * **Preparing the microscope optics**
     * [[Modifying the 50 mm excitation lenses|50mm_lens_modification]]
