@@ -14,6 +14,12 @@ It's needed to change the default Setting; to "multi-turn-mode".
 * Powersupply connected to Servo (12V, 1 or 2A)
 
 ## Connection
+
+### Overview
+![All necessary components](images/robotis_servo/conn.jpg)
+Check polarity of Power twice! No Ground needed on data wires. D+ / D- can be also B / A depending on your adaptor.
+
+
 ####  1. USB-COM Adaptor
 ![All necessary components](images/robotis_servo/IMG_20180425_155622_1024.jpg)
 #### 2. Servo Cable      
