@@ -10,47 +10,35 @@ It's needed to change the default Setting; to "multi-turn-mode".
 * 1x Robotis Dynamixel MX-28R Robot Servo
 * RoboPlus Software -> dynamixel wizard
 * USB to RS485 Adaptor [e.g.YF USB  RS485 Adapter](https://www.play-zone.ch/de/yf-usb-zu-rs485-adapter.html)
-* Cable from Aaptor to Servo
+* Cable from Adaptor to Servo
 * Powersupply connected to Servo (12V, 1 or 2A)
 
 ## Connection
-1. USB-COM Adaptor       
-2. ![All necessary components](images/robotis_servo/IMG_20180425_155622_1024.jpg)
-2. Servo Cable      
-3. ![All necessary components](images/robotis_servo/IMG_20180425_102746_1024.jpg)
-3. Mounting       
-4. ![All necessary components](images/robotis_servo/IMG_20180424_164633_1024.jpg)
+####  1. USB-COM Adaptor
+![All necessary components](images/robotis_servo/IMG_20180425_155622_1024.jpg)
+#### 2. Servo Cable      
+![All necessary components](images/robotis_servo/IMG_20180425_102746_1024.jpg)
+#### 3. Mounting
+Here, a Robotis FR07-S101K Side Bracket is attached to the servo and
+mounted to a Thorlabs TR100/M post via a custom adaptor plate. This
+adaptor plate is not strictly necessary and can be replace with a
+M6 washer and a M6 flathead screw. If the zoom servo is mounted upwards as in the picture, the default values from the config file templates can be used. 
 
-## Configuration 
+![All necessary components](images/robotis_servo/IMG_20180424_164633_1024.jpg)
 
-1. Choose the right USB-COM Port           
- ![All necessary components](images/robotis_servo/1_comport.jpg)
+## Configuration
+#### 1. Choose the right USB-COM Port           
+If necessary, use the Windows Device Manager while plugging/unplugging the USB to RS485 Adaptor to detect the COM port.       
+![All necessary components](images/robotis_servo/1_comport.jpg)
 
-2. Open Port and do a Search             
- ![All necessary components](images/robotis_servo/2_comport.jpg)
+#### 2. Open Port and do a Search             
+![All necessary components](images/robotis_servo/2_comport.jpg)
 
-3. Choose the right Servo ID:001 MX-28             
- ![All necessary components](images/robotis_servo/3_device.jpg)
+#### 3. Choose the right Servo ID:001 MX-28             
+![All necessary components](images/robotis_servo/3_device.jpg)
 
-4. Set to Multi Turn              
- ![All necessary components](images/robotis_servo/4_multiturn.jpg)
+#### 4. Set to Multi Turn              
+![All necessary components](images/robotis_servo/4_multiturn.jpg)
 
-5. Test:Type in a new Value and confirm, the Servo should move
- ![All necessary components](images/robotis_servo/6_test.jpg)
-
-
-
-
-
- 
-
-
- 
-
-
-
-
-
- 
-
-
+#### 5. Test:Type in a new Value and confirm, the Servo should move
+![All necessary components](images/robotis_servo/6_test.jpg)
