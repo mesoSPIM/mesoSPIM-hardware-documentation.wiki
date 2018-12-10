@@ -5,6 +5,7 @@
 * [[Optical Design|mesoSPIM_optical_design]]
   * [[Excitation arm|mesoSPIM_optical_design_excitation_arm]]
   * [[Detection arm|mesoSPIM_optical_design_detection_arm]]
+* [[Waveforms (hardware synchronization)|mesoSPIM_waveforms]]
 * [[Setting up a mesoSPIM|mesoSPIM_setup]]
   * **First steps**
     * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
