@@ -32,3 +32,5 @@
   * [[Preparing CLARITY samples|mesoSPIM_preparing_CLARITY_samples]]
 * **Test Samples**
   * [[Preparing test samples|mesoSPIM_preparing_test_samples]]
+* **Troubleshooting**
+  - [[Polishing fibers|mesoSPIM_polishing_fibers]]
