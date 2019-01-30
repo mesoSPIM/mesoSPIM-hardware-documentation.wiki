@@ -7,3 +7,8 @@
 * use 10 ml syringes with cut-off tips to pour the agarose. Use the plunger to remove the agarose cylinders after curing
 * put the agarose cylinders in RIMS and equilibrate them in an imaging cuvette for at least 24h 
 * bead samples can be kept for a long time at 4°C
+
+
+## Preparation for first light
+* Install [MesoSPIM control software](https://github.com/mesoSPIM/mesoSPIM-control) and set up config file.
+* Set the ETL offsets to roughly the correct position: Run a live acquisition with the scanners turned off. In the ETL tab set the amplitude of the motion to zero with the button. Change the offset value until the focus is mid way between the two objectives. Repeat for the other objective.
