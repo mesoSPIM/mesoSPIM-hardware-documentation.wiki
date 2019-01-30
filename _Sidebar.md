@@ -1,5 +1,5 @@
 
-
+* [[mesoSPIM history|mesoSPIM_history]]
 * [[Getting started|getting_started]]
 * [[Parts list|parts_list]]
 * [[Optical Design|mesoSPIM_optical_design]]
