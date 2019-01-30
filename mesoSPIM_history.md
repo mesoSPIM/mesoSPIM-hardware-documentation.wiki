@@ -34,7 +34,8 @@ In early 2016, the mesoSPIM prototype was moved to a different lab and onto a bi
 optical table. There, enough space was available to add a second excitation path
 for dual-sided illumination. Other improvements included:
 * 2x objective replaced by MVPLAPO 1x which lead to larger FOV and less distortion
-* Lasers replaced by an Omicron Sole 6 laser engine with 405, 488, 561, 640 nm lines
+* lasers replaced by an Omicron Sole 6 laser engine with 405, 488, 561, 640 nm lines
+* added a Ludl filter wheel (acquired on Ebay) for motorized filter exchange
 * controlled via Labview, Micromanager, Image acquisition via HC Image
 * a stereomicroscope could be added for visual inspection of the sample
 
@@ -49,14 +50,15 @@ shutter of the Hamamatsu Orca Flash 4.0 with the moving waist, only the axially 
 confined part of the light-sheet is used to create an image. This leads to an optical
 section of uniform thickness across the FOV. This mesoSPIM version saw first light in
 April 2017 and had the following improvements:
-* increased FOV of the microscope by redesigned excitation path
-* better shadow reduction by higher excitation NA (0.15 instead of 0.1)  
-* used 50 mm DSLR lenses to create a light-sheet waist without image curvature
-* this necessitated 15 mm galvos for generating the light-sheet
-* added a Thorlabs rotation stage for sample rotation
-* controlled via Labview, Image acquisition via HC Image
 
-This mesoSPIM version was the first one to be copied: In July 2017, a second mesoSPIM V3
+* increased FOV (to 20 mm) of the microscope by redesigned excitation path
+* better shadow reduction by higher excitation NA (0.15 instead of 0.1)  
+* this necessitated 15 mm galvos for generating the light-sheet
+* used 50 mm DSLR lenses as scan lenses to create a light-sheet waist without image curvature
+* added a Thorlabs rotation stage for sample rotation
+* controlled via Labview, Micromanager, camera control via HCImage
+
+This mesoSPIM version was the first one to be copied to a different institution: In July 2017, a second mesoSPIM V3
 was set up in the Aguzzi lab in the University Hospital Zurich. From mid-2017 on, mesoSPIM development turned from a side-project into a full-time project.
 
 ![V3](images/history/mesoSPIM_V3_1.jpg)
@@ -68,7 +70,7 @@ of cleared samples. We took this opportunity to unify the mechanical stages (at 
 mesoSPIM V4 saw first light in March 2018 in Geneva. The other existing mesoSPIM V3 (HIFO & USZ) were upgraded to this configuration in May 2018.
 
 ![V4](images/history/mesoSPIM_V4_1.jpg)
-The USZ mesoSPIM after the upgrade to Version 4 in May 2018
+The USZ mesoSPIM after the upgrade to Version 4 in May 2018.
 
 ## mesoSPIM Version 5
 Several mesoSPIM V4 suffer from mechanical artifacts in z-stacks due to the
