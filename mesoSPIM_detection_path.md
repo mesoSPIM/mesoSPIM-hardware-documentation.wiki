@@ -58,8 +58,3 @@ Once the set screws are loosened the knob will spin freely and can now be pulled
 If the camera unit is moved back on the 500 mm rail, the filter wheel can be opened to access the filters:
 ![Detection path](images/detection_path/IMG_7505_scaled.jpg)
 
-### Centration of the zoom system
-
-Depending on the tip/tilt of the camera & tube lens unit
-
-![Detection path](images/detection_path/IMG_7604_scaled.jpg)
