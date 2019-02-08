@@ -46,6 +46,7 @@ Once the set screws are loosened the knob will spin freely and can now be pulled
 
 ### Attach the zoom servo
 ![Detection path](images/detection_path/IMG_6640_cropped_scaled.jpg)
+The zoom servo should be [wired up like this](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_preparing_zoom_servo).
 
 ### Prepare the filter wheel
 * attach the Ludl adapters to interface with the MVX-10 zoom system and mount the filter wheel on the rear port of the MXV-10
