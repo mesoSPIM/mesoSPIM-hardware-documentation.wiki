@@ -14,4 +14,4 @@
 * Constantly move the zoom position back and forth to check the alignment. In the final steps of the alignment process, it might be advisable to tighten the locking screws a bit and move the camera using "percussive alignment" - by gently hitting the baseplate with a lightweight rubber hammer or comparable items.
 * A lateral shift of 50 - 100 µm (approximately the size of a single dot on the grid pattern) is usually the optimum. Some MVX-10 zoom bodies show a "spiraling" movement of the optical axis when the zoom is changed -- if this becomes apparent, it cannot be compensated with this alignment procedure. 
 
-# Alignment of the imaging cuvette
+## Alignment of the imaging cuvette
