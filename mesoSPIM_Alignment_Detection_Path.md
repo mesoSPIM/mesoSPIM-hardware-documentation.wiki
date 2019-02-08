@@ -5,7 +5,7 @@ The detection path might require two types of alignment:
 * Tip & tilt & rotation alignment of the immersion cuvette.
 
 ## Alignment of the zoom system
-* Disconnect the zoom servo from the MVX-10 Zoom axis - you can use the mesoSPIM zoom controls, but changing the zoom manually is much faster
+* Disconnect the zoom servo from the MVX-10 Zoom axis - you can use the mesoSPIM zoom controls, but changing the zoom manually is much faster.
 * Use the camera software (HCImage for Hamamatsu cameras) in live mode. If necessary, change the trigger settings so that no external trigger is required. You can use the mesoSPIM software, but then the frame rate is limited to typical mesoSPIM acquisition rates.
 * **When using HCImage: Be aware that the camera is rotated by 90 degrees!** The mesoSPIM-control software rotates the image back, HCImage does not.
 * If necessary, dismount the tube lens from the filter wheel. Depending on the results of the alignment steps described down below, it might be better to leave it permanently disconnected. The camera mount is stable enough to keep the camera & tube lens position relative to the zoom body over time.
