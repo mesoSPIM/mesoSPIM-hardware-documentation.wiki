@@ -42,6 +42,12 @@ Once the set screws are loosened the knob will spin freely and can now be pulled
 ### Mount the MVX-10 Zoom body on a X95-carrier
 
 ### Assemble the camera & tube lens
+The camera and tube lens are shown below. 
+The tube lens is mounted in a holder which will attach to the back of the filter wheel. 
+The tube lens should be positioned at 1f from the camera sensor using the fine adjuster located near the camera. 
+Set the camera/tube lens distance by imaging a distant object through a window and focusing with the adjuster.
+Lock the adjuster when done. 
+You can run the camera over USB and use a laptop if your room has no windows. 
 ![Detection path](images/detection_path/IMG_6286_cropped_scaled.jpg)
 
 ### Attach the zoom servo
