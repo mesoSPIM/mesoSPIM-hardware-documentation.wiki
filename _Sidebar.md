@@ -22,6 +22,7 @@
   * **Setting the microscope up**
     * [[General alignment tips and tricks|general_alignment]]
     * [[Setting up the detection path|mesoSPIM_detection_path]]
+    * [[Alignment of the detection path|mesoSPIM_Alignment_Detection_Path]]
     * [[Setup of the sample XYZ stages|mesoSPIM_sample_xyz_stages]]
     * [[Setup of the excitation path|mesoSPIM_excitation_path]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
