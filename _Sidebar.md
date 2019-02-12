@@ -1,12 +1,13 @@
-
-* [[mesoSPIM history|mesoSPIM_history]]
+* **Background**
+    * [[mesoSPIM history|mesoSPIM_history]]
 * [[Getting started|getting_started]]
 * [[Parts list|parts_list]]
 * [[Optical Design|mesoSPIM_optical_design]]
   * [[Excitation arm|mesoSPIM_optical_design_excitation_arm]]
   * [[Detection arm|mesoSPIM_optical_design_detection_arm]]
 * [[Waveforms (hardware synchronization)|mesoSPIM_waveforms]]
-* [[Setting up a mesoSPIM|mesoSPIM_setup]]
+* **Setting up a mesoSPIM**
+  * [[Overview|mesoSPIM_setup]]
   * **First steps**
     * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
     * [[Schedule and lead times|mesoSPIM_schedule]]
