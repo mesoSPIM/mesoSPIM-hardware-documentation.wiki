@@ -35,5 +35,5 @@
   * [[Preparing test samples|mesoSPIM_preparing_test_samples]]
 * **Troubleshooting**
   - [[Overview|mesoSPIM_troubleshooting]]
-  - [[Stage wobble in mesoSPIM V4 setups|mesoSPIM_V4_stage_wobble.md]]
+  - [[Stage wobble in mesoSPIM V4 setups|mesoSPIM_V4_stage_wobble]]
   - [[Polishing fibers|mesoSPIM_polishing_fibers]]
