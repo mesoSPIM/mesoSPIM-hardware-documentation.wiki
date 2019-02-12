@@ -9,6 +9,7 @@
 * **Setting up a mesoSPIM**
   * [[Overview|mesoSPIM_setup]]
   * **First steps**
+    * [[Choose a mesoSPIM version|mesoSPIM_versions]]
     * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
     * [[Schedule and lead times|mesoSPIM_schedule]]
     * [[Preparing the room|mesoSPIM_room_preparations]]
