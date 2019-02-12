@@ -1,6 +1,7 @@
 * **Background**
     * [[mesoSPIM history|mesoSPIM_history]]
-    * [[Optical Design|mesoSPIM_optical_design]]
+    * **Optical design**
+        * [[Overview|mesoSPIM_optical_design]]
         * [[Excitation arm|mesoSPIM_optical_design_excitation_arm]]
         * [[Detection arm|mesoSPIM_optical_design_detection_arm]]
     * **Electronics**
