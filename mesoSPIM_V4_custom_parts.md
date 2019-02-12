@@ -7,7 +7,7 @@ A mesoSPIM Version 4 requires at least 14 custom parts to be made.
 For the mesoSPIM, 1 left + 1 right galvo mount is required. Currently, there are two options: To use Thorlabs scanners or Scanlab scanners - choose the galvo mounts accordingly.
 
 | Image        | Description    | Quantity | Link to drawing |
-| ------------- |:-------------| |:-------------| |:-------------|
+| ------------- |:-------------| :------------:|:------------:|
 |  ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Thorlabs-Left_crop.jpg) | **Galvomount-22mm-diameter-Thorlabs-Left**  |  1 | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/Galvomount-22mm-diameter-Thorlabs-Left.pdf) |
 |  ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Thorlabs-right_crop.jpg) | **Galvomount-22mm-diameter-Thorlabs-right**  |  1 | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/Galvomount-22mm-diameter-Thorlabs-right.pdf) |
 | ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Left-Scanlab-V4_crop.jpg)  | **Galvomount-22mm-diameter-Left-Scanlab-V4**  | 1  | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/Galvomount-22mm-diameter-Left-Scanlab-V4.pdf)  |   
