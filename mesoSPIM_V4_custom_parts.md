@@ -28,7 +28,7 @@ For the mesoSPIM, 1 left + 1 right galvo mount is required. Currently, there are
 ## Sample stages
 | Image        | Description    | Quantity | Link to drawing |
 | ------------- |:-------------|:-------------|:-------------|
-| ![](images/cad/v4/custom_parts/mesoSPIM_V4_Sample-Stage-Gate-Safety-Volume.jpg)  | **Sample-Stage-Gate-Safety-Volume**, also called the "birdhouse". This is a massive block of aluminium the stages are mounted onto.   | 1  | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/Sample-Stage-Gate-Safety-Volume.pdf)  |   
+| ![](images/cad/v4/custom_parts/mesoSPIM_V4_Sample-Stage-Gate-Safety-Volume.jpg)  | **Sample-Stage-Gate-Safety-Volume**, also called the "birdhouse". This is a massive block of aluminium carries the sample stages.   | 1  | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/Sample-Stage-Gate-Safety-Volume.pdf)  |   
 | ![](images/cad/v4/custom_parts/mesoSPIM_V4_M-116-Adapter_crop.jpg)  |    **M-116-Adapter:** Allows to attach posts with M6 set screws to the M-116.DG rotatio stage |  1 |  [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/M-116-Adapter.pdf) |
 
 ## Custom parts for mounting and handling samples
