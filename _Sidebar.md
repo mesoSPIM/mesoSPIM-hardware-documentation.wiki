@@ -11,6 +11,9 @@
   * **First steps**
     * [[Choose a mesoSPIM version|mesoSPIM_versions]]
     * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
+    * [[Parts lists|mesoSPIM_parts_lists]]
+    * **Custom parts**
+      * [[V4 custom parts|]]
     * [[Schedule and lead times|mesoSPIM_schedule]]
     * [[Preparing the room|mesoSPIM_room_preparations]]
   * **Preparing the software and electronics**
