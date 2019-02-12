@@ -73,7 +73,7 @@ mesoSPIM V4 saw first light in March 2018 in Geneva. The other existing mesoSPIM
 The USZ mesoSPIM after the upgrade to Version 4 in May 2018.
 
 ## mesoSPIM Version 5
-Several mesoSPIM V4 suffer from [[mechanical artifacts in z-stacks|mesoSPIM_V4_stage_wobble.md]] due to the
+Several mesoSPIM V4 suffer from [[mechanical artifacts in z-stacks|mesoSPIM_V4_stage_wobble]] due to the
 z-stage exhibiting large rolling motion (due to manufacturing tolerances). Therefore, the mesoSPIM V5 was designed to
 incorporate better stages. In addition, by mounting the stages on a gantry build from
 X95 aluminium extrusions, the stage configuration is easier to modify and less custom parts have to be made. Currently (Early 2019), the first two mesoSPIM V5 are under construction.
