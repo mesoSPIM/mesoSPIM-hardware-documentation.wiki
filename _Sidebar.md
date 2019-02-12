@@ -33,6 +33,7 @@
   * [[Preparing CLARITY samples|mesoSPIM_preparing_CLARITY_samples]]
 * **Test Samples**
   * [[Preparing test samples|mesoSPIM_preparing_test_samples]]
-* **[[Troubleshooting|mesoSPIM_troubleshooting]]**
+* **Troubleshooting**
+  - [[Overview|mesoSPIM_troubleshooting]]
   - [[Stage wobble in mesoSPIM V4 setups|mesoSPIM_V4_stage_wobble.md]]
   - [[Polishing fibers|mesoSPIM_polishing_fibers]]
