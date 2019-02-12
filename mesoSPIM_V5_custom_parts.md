@@ -9,7 +9,7 @@ For the mesoSPIM, 1 left + 1 right galvo mount is required. Currently, there are
 | Image        | Description    | Quantity | Link to drawing |
 | ------------- |:-------------|:-------------|:-------------|
 |  ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Thorlabs-Left_crop.jpg) | **Galvomount-22mm-diameter-Thorlabs-Left**  |  1 | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/Galvomount-22mm-diameter-Thorlabs-Left.pdf) |
-|  ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Thorlabs-right_crop.jpg) | **Galvomount-22mm-diameter-Thorlabs-right**  |  1 | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/Galvomount-22mm-diameter-Thorlabs-Right.pdf) |
+|  ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Thorlabs-Right_crop.jpg) | **Galvomount-22mm-diameter-Thorlabs-right**  |  1 | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/Galvomount-22mm-diameter-Thorlabs-Right.pdf) |
 | ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Left-Scanlab-V4_crop.jpg)  | **Galvomount-22mm-diameter-Left-Scanlab-V4**  | 1  | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/Galvomount-22mm-diameter-Left-Scanlab-V4.pdf)  |   
 | ![](images/cad/v4/custom_parts/mesoSPIM_V4_Galvomount-22mm-diameter-Right-Scanlab-V4_crop.jpg)  | **Galvomount-22mm-diameter-Right-Scanlab-V4**  | 1  | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/Galvomount-22mm-diameter-Right-Scanlab-V4.pdf)  |
 | ![mesoSPIM V5](images/cad/v4/custom_parts/mesoSPIM_V4_Cube_30_with_35mm_hole_crop.jpg)     |**Cube_30_with_35mm_hole:** [Qioptiq 30 mm cube](http://www.qioptiq-shop.com/Optomechanik/LINOS-Mikrobank/Wuerfel/Wuerfel.html), one hole has to be widened to 35 mm.|  2 | [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/Cube_30_with_35mm_hole.pdf) |
@@ -28,7 +28,7 @@ For the mesoSPIM, 1 left + 1 right galvo mount is required. Currently, there are
 ## Sample stages
 | Image        | Description    | Quantity | Link to drawing |
 | ------------- |:-------------|:-------------|:-------------|
-| ![](images/cad/v5/custom_parts/mesoSPIM_V5_M060_adapter_crop.jpg)  |    **M-116-Adapter:** Allows to attach posts with M6 set screws to the M-116.DG rotatio stage |  1 |  [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/M-060-Adapter.pdf) |
+| ![](images/cad/v5/custom_parts/mesoSPIM_V5_M060_adapter_crop.jpg)  |    **M-060-Adapter:** Allows to attach posts with M6 set screws to the M-060.DG rotation stage. |  1 |  [Link](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/M-060-Adapter.pdf) |
 
 ## Custom parts for mounting and handling samples
 | Image        | Description    | Quantity | Link to drawing |
