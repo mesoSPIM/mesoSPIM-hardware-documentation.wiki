@@ -5,7 +5,9 @@ The Physik Instrumente M-112K033 stages suffer from high roll tolerances which c
 
 ## Diagnosis
 XZ reslices of datasets exhibit a "wobble" which is visible in features which are elongated in the z-direction.
+
 ![Stage wobble example](images/troubleshooting/mesoSPIM_V4_stage_wobble/wobble_reslice_crop.jpg)
+
 The spatial period is 500 µm - exactly the pitch of the lead screw.
 
 The thinner the light-sheet (the better the ETL parameters were set), the harder it is to spot this artifact. Usually, badly cleared samples with lots of bubbles (which appear in many z-planes) make it easy to spot.
