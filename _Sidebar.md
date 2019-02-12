@@ -13,7 +13,8 @@
     * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
     * [[Parts lists|mesoSPIM_parts_lists]]
     * **Custom parts**
-      * [[V4 custom parts|]]
+      * [[V4 overview|mesoSPIM_V4_custom_parts]]
+      * [[V5 overview|mesoSPIM_V5_custom_parts]]
     * [[Schedule and lead times|mesoSPIM_schedule]]
     * [[Preparing the room|mesoSPIM_room_preparations]]
   * **Preparing the software and electronics**
