@@ -30,7 +30,7 @@
     * [[General alignment tips and tricks|general_alignment]]
     * [[Installing the microscope base|mesoSPIM_base_setup]]
     * [[Setting up the detection path|mesoSPIM_detection_path]]
-    * [[Alignment of the detection path|mesoSPIM_Alignment_Detection_Path]]
+    * [[Alignment of the detection path|mesoSPIM_alignment_detection_path]]
     * [[Setup of the sample XYZ stages|mesoSPIM_sample_xyz_stages]]
     * [[Setup of the excitation path|mesoSPIM_excitation_path]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
