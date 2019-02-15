@@ -25,18 +25,18 @@ This collimator is build from the following parts:
 
 
 **When building fiber collimators, please be aware of the difference
-between FC/PC and FC/APC connectors** -- if an angled (APC) fiber is inserted into a straight (FC/PC) connector, the beam will exit at an angle. In this case, use a FC/APC fiber connector such as the Thorlabs  [SM1FCA](https://www.thorlabs.de/thorproduct.cfm?partnumber=SM1FCA). 
-The achromat should be oriented as shown above (arrow in the direction of the beam). 
-The interference pattern on the shear plate will behave in unexpected ways if the lens is used back to front. 
+between FC/PC and FC/APC connectors** -- if an angled (APC) fiber is inserted into a straight (FC/PC) connector, the beam will exit at an angle. In this case, use a FC/APC fiber connector such as the Thorlabs  [SM1FCA](https://www.thorlabs.de/thorproduct.cfm?partnumber=SM1FCA).
+The achromat should be oriented as shown above (arrow in the direction of the beam).
+The interference pattern on the shear plate will behave in unexpected ways if the lens is used back to front.
 
 #### Simple collimator using a ThorLabs compact diode laser
-If you don't have a separate fibre alignment laser and don't want to risk using your system's fibres you can build a simple collimator using a ThorLabs compact laser diode as shown below. 
+If you don't have a separate fibre alignment laser and don't want to risk using your system's fibres you can build a simple collimator using a ThorLabs compact laser diode as shown below.
 
 ![simple collimator](images/general_alignment/simple_collimator.jpg)
 
-This unit uses a ThorLabs CPS532 4.5 mW laser but the dimmer 0.9 mW unit would also work. 
-The beam is expanded by 4x using a LC1054-A f=-25 mm and a AC254-100-A-ML f=100 mm. 
-The collimator is built out of SM1 lens tubes (SM1L20, SM1V10, SM1T1, SM1T2) with a KAD11F in an SM1 lens tube to allow the laser to be aligned with the beam expander. 
+This unit uses a ThorLabs CPS532 4.5 mW laser but the dimmer 0.9 mW unit would also work.
+The beam is expanded by 4x using a LC1054-A f=-25 mm and a AC254-100-A-ML f=100 mm.
+The collimator is built out of SM1 lens tubes (SM1L20, SM1V10, SM1T1, SM1T2) with a KAD11F in an SM1 lens tube to allow the laser to be aligned with the beam expander.
 
 **Be aware** that not all laser diodes / modules can be used for this application. Most diodes have insufficient beam quality. In addition, laser diodes can [mode-hop](https://www.rp-photonics.com/mode_hopping.html) - a phenomenon caused by temperature changes in the resonator. With a shear plate, mode-hops are visible as sudden shifts in the fringe pattern in a stable mechanical setup.
 
@@ -72,3 +72,7 @@ The digital indicator is used at various places throughout the setup and alignme
 ![Position Indicators](images/excitation_path/IMG_6651_cropped_scaled.jpg)
 
 In this case, the runout is <10 µm -- which is enough (by far).
+
+### Using foam
+It's helpful to place a piece of packing foam on the air table on which to rest delicate parts for short periods
+![Excitation path](images/room_layout/foam_on_airtable.jpg)

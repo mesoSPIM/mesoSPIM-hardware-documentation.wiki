@@ -1,23 +1,32 @@
 # Setting up the mesoSPIM excitation path
 
 ## Overview
-Before starting on the excitation path it's a good idea to read the [general alignment notes](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/general_alignment).
+![Excitation path overview](images/excitation_path/mesoSPIM_both_excitation_paths.jpg)
+The exctation path consists of two symmetric units, each placed on a movable 15 x 15 cm breadboard ([Thorlabs TBB1515/M](https://www.thorlabs.com/thorproduct.cfm?partnumber=TBB1515/M)). The excitation
+paths are identical for mesoSPIM Version 4 and 5, therefore, most images are from Version 4 and some renderings are for Version 5.
+
+Before starting on the excitation path it's a good idea to read the [general alignment notes](general_alignment).
 It's helpful to place a piece of packing foam on the air table on which to rest delicate parts for short periods
 ![Excitation path](images/room_layout/foam_on_airtable.jpg)
 
 ## Step-by-step guide
+### Overview images (mesoSPIM V5)
+![mesoSPIM_V5_excitation_path_overview](images/excitation_path/mesoSPIM_V5_excitation_path_overview.jpg)
+
+![mesoSPIM_V5_excitation_path_top.jpg](images/excitation_path/mesoSPIM_V5_excitation_path_top.jpg)
 
 ### Mount the moveable breadboard on the posts
 Use the digital indicator to make the breadboard parallel to the
-central FLS-40 rail.
+central FLS-40 rail (see [[General alignment tips and tricks|general_alignment]]).
 
 ### Mount the scanner mounts on the moveable breadboards
 Insert set-screws into the scanner mount (it's easier to do this now) until they just protrude into the ER post holes.
-Shown below is an image of a ThorLabs scanner mount screwed onto the left excitation path. 
-Also attached is the base for the translation stage. 
+Shown below is an image of a ThorLabs scanner mount screwed onto the left excitation path.
+Also attached is the base for the translation stage.
 ![Excitation path](images/excitation_path/ThorScannerAndTranslatorMount_only.jpg)
 
 ### Add the raised FLS-40-rail
+The raised FLS40-rail is placed on a 55 mm post composed of 1x
 
 ### Mount the manual linear stage
 
@@ -40,7 +49,7 @@ Depending on how you set up the system, do the same for the other excitation pat
 ![Excitation path](images/excitation_path/IMG_7385_scaled.jpg)
 
 ### Mount the Nikon excitation lenses in their 60 mm cage plates
-Attach the cage plate to the scanner mount using two ER posts (each composed of an ER2 and an ER05). 
+Attach the cage plate to the scanner mount using two ER posts (each composed of an ER2 and an ER05).
 The posts are secured to the scanner mount using set-screws.
 
 ### Making the excitation lens mounts parallel to the main rail
@@ -54,8 +63,8 @@ Ensure the exiting beam is collimated.
 ![Excitation path](images/excitation_path/IMG_7348_scaled.jpg)
 
 ### Using the alignment collimator to set the distance between the 50 mm lenses and the scanners
-To achieve this you will need to move the focus ring, which is the inner plastic ring next to the external lens body. 
-As you turn it, you will see the numbers move on the window in the lens body. 
+To achieve this you will need to move the focus ring, which is the inner plastic ring next to the external lens body.
+As you turn it, you will see the numbers move on the window in the lens body.
 ![Excitation path](images/excitation_path/IMG_7354_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7358_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7352_scaled.jpg)
@@ -73,11 +82,11 @@ By pressing the cage onto the flat optical table and against a spare 30 mm cage 
 
 
 ### Adding the M4 mirror to the rail
-Add the 150 mm rail supported on each end by an RS2P/M post and PS5/M spacer. 
+Add the 150 mm rail supported on each end by an RS2P/M post and PS5/M spacer.
 Add to the rail two irises mounted in 30 mm cage plates and the alignment beam, as shown below.
 Note that mounting the irises to the cage plates requires you to have modified cage plates threaded for ThorLabs SM1 components.
-Tighten the carriages and ensure beam is travelling straight down the rail. 
-Do this by closing down the first iris to about 10 mm and then checking this is centred on the second iris. 
+Tighten the carriages and ensure beam is travelling straight down the rail.
+Do this by closing down the first iris to about 10 mm and then checking this is centred on the second iris.
 It ought to be very close.
 You can tweak the beam path by nudging the SM1 tubes holding the collimator.
 
@@ -85,7 +94,7 @@ You can tweak the beam path by nudging the SM1 tubes holding the collimator.
 ![Excitation path](images/excitation_path/IMG_7419_scaled.jpg)
 Now you can replace the second iris with mounted mirror M4.
 Add two ER4 rods and align the beam with them using M4.
-Use the middle fine adjuster to translate the beam at the near position and the other two adjusters to tilt the beam at the far position. 
+Use the middle fine adjuster to translate the beam at the near position and the other two adjusters to tilt the beam at the far position.
 ![Excitation path](images/excitation_path/IMG_7400_cropped_scaled.jpg)
 
 
