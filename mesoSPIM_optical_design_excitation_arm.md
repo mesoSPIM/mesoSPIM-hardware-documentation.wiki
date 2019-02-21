@@ -43,8 +43,8 @@ distortion at the edges was very noticable. We therefore compared the 1x and 2x
 objectives and found the 1x to be better. While this limits the zoom range to
 a minimum FOV of 2.1 mm, it has better overall image quality. In addition,
  we found that due to the significantly higher spherical
-aberration at higher magnifications, very little imaging is actually done from 6.4x
-12,6x with the 2x.
+aberration at higher magnifications, very little imaging is actually done between 6.4x - 
+12,6x using the 2x objective.
 
 We compared the distortion properties using a test grid with 0.25 mm spacing
 (Thorlabs R2L2S3P2 Grid Distortion Target, 1.5" x 1.5", 250 µm Grid Spacing).
