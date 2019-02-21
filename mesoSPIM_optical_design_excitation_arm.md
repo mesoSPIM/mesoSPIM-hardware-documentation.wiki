@@ -52,19 +52,19 @@ The grid was immersed in 10 mm of immersion oil (Cargille Code 50350 nD=1.4587 f
 system is not telecentric over the whole zoom range, the refraction at the cuvette
 introduces additional distortion even if the objective is distortion-corrected.
 
-![Distortion measurements with a MVPLAPO1x](images/optical_design/MVPLAPO1X_grid.jpg)
+![Above: Distortion measurements with a MVPLAPO1x](images/optical_design/MVPLAPO1X_grid.jpg)
 Distortion measurements with the 1x Objective. At 2.5x, slight pincushion distortion
 is visible.
 
-![Distortion measurements with a MVPLAPO2x](images/optical_design/MVPLAPO2X_grid.jpg)
+![Above: Distortion measurements with a MVPLAPO2x](images/optical_design/MVPLAPO2X_grid.jpg)
 Distortion measurements with the 2x Objective.
-Especially between zoom 1x and 2x (corresponding to FOVs of ), massive distortion
+Especially between zoom 1x and 2x (corresponding to FOVs of 7 mm and 3.5 mm, respectively), massive distortion
 and field curvature can be seen. This causes severe problems for tiled acquisitions.
 
 **We therefore decided to use the MVPLAPO1x** and designed the excitation path
 for the corresponding parameters. This has the additional advantage of
 allowing easy exchange of imaging cuvettes as there is air all around the
-sample chamber and due to the long working distance 1x (65 mm in air), exchanging
+sample chamber and due to the long working distance of the 1x objective (65 mm in air), exchanging
 sample cuvettes to switch between clearing media is straightforward.
 
 To reduce the impact of distortion, the current generation of Lavision Ultramicroscopes
