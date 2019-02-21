@@ -52,12 +52,12 @@ The grid was immersed in 10 mm of immersion oil (Cargille Code 50350 nD=1.4587 f
 system is not telecentric over the whole zoom range, the refraction at the cuvette
 introduces additional distortion even if the objective is distortion-corrected.
 
-![Above: Distortion measurements with a MVPLAPO1x](images/optical_design/MVPLAPO1X_grid.jpg)
-Distortion measurements with the 1x Objective. At 2.5x, slight pincushion distortion
+![Distortion measurements with a MVPLAPO1x](images/optical_design/MVPLAPO1X_grid.jpg)
+Above: Distortion measurements with the 1x Objective. At 2.5x, slight pincushion distortion
 is visible.
 
-![Above: Distortion measurements with a MVPLAPO2x](images/optical_design/MVPLAPO2X_grid.jpg)
-Distortion measurements with the 2x Objective.
+![Distortion measurements with a MVPLAPO2x](images/optical_design/MVPLAPO2X_grid.jpg)
+Above: Distortion measurements with the 2x Objective.
 Especially between zoom 1x and 2x (corresponding to FOVs of 7 mm and 3.5 mm, respectively), massive distortion
 and field curvature can be seen. This causes severe problems for tiled acquisitions.
 
@@ -137,7 +137,7 @@ highly beneficial.
 
 ![Excitation arm in 3D](images/optical_design/adjusting_light-sheet_tilt.jpg)
 By putting the last mirror on a linear stage and translating it along the
-direction of the input beam, a varying the tilt of the light-sheet becomes possible.
+direction of the input beam, we can adjust the tilt of the light-sheet.
 In the ideal case, the tilt is clean (i.e. the pivot point of the light-sheet inside
   the sample does not move depending on the pivot angle.) In reality, the pivot
   point moves - one reason being that the high-index medium inside the sample
