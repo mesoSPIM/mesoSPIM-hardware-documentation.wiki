@@ -36,10 +36,12 @@ M6 washer and a M6 flathead screw. If the zoom servo is mounted upwards as in th
 
 ## Configuration
 #### 1. Choose the right USB-COM Port           
-If necessary, use the Windows Device Manager while plugging/unplugging the USB to RS485 Adaptor to detect the COM port.       
+If necessary, use the Windows Device Manager while plugging/unplugging the USB to RS485 Adaptor to identify the COM port.       
+Set this COM port in the Dynamixel Wizard program ("find it in the "Expert Tab").
 ![All necessary components](images/robotis_servo/1_comport.jpg)
 
-#### 2. Open Port and do a Search             
+#### 2. Open Port and do a Search
+Probably your servo will connect with Baud 57142
 ![All necessary components](images/robotis_servo/2_comport.jpg)
 
 #### 3. Choose the right Servo ID:001 MX-28             
