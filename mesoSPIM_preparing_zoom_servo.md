@@ -52,3 +52,7 @@ Probably your servo will connect with Baud 57142
 
 #### 5. Test:Type in a new Value and confirm, the Servo should move
 ![All necessary components](images/robotis_servo/6_test.jpg)
+
+#### 6. Set baud rate to 1000000. 
+Then hit Apply. Disconnect and try reconnecting to confirm it works. 
+Disconnect again. You're done!
