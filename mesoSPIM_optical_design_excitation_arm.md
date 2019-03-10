@@ -43,7 +43,7 @@ distortion at the edges was very noticable. We therefore compared the 1x and 2x
 objectives and found the 1x to be better. While this limits the zoom range to
 a minimum FOV of 2.1 mm, it has better overall image quality. In addition,
  we found that due to the significantly higher spherical
-aberration at higher magnifications, very little imaging is actually done between 6.4x - 
+aberration at higher magnifications, very little imaging is actually done between 6.4x -
 12,6x using the 2x objective.
 
 We compared the distortion properties using a test grid with 0.25 mm spacing
@@ -143,28 +143,52 @@ In the ideal case, the tilt is clean (i.e. the pivot point of the light-sheet in
   point moves - one reason being that the high-index medium inside the sample
 chamber induces refraction of the excitation light-sheet which shifts the pivot point.
 
-### Achromatism and imaging in cleared tissue
-
-However, the 
-
-*In a mesoSPIM, only a single wavelength is on at a time*
-
-*multi-wavelength imaging needs refocusing of the detection arm*
-
-*multi-wavelength imaging needs multiple cameras*
-
-*multi-wavelength imaging needs different ETL parameters*
-
-### ETL-based focusing needs a relay
-
-
-
-### Basic layout of the excitation path
-![Excitation arm overview](images/optical_design/excitation_path_simple_overview.jpg)
-
 ### Selecting a scan lens
+Initial tests with mesoSPIM prototypes showed that a scanned Gaussian beam with an
+excitation NA of 0.14 - 0.15 yielded acceptable reduction of shadow artifacts over the FOV. The scan lens path has to be telecentric, otherwise the height of the light-sheet (in the Y direction) does not stay constant during remote focusing as required for ASLM. Any change in height will also be a nuisance as the light-sheet intensity will vary across the FOV: If the light-sheet height is not constant, the available laser power will be more concentrated in certain parts
+of the FOV. In typical DSLM instruments, the excitation path
+is similar to typical confocal excitation paths with a combination of scanners, a scan and tube lens and a microscope objective. As we needed more than 20-mm FOV due to our large detection FOV, we deemed standard microscope optics as inadequate as there are no low-magnification objectives with sufficient working distance (> 25 mm) and NA (>0.1). One of the closest approximations to the mesoSPIM requirements, the Olympus XLFLUOR 4x NA 0.28 with a working distance of 29.5 mm is designed for a field number of 22, corresponding only to a 5.5 mm FOV. However, the design of the scan path can be simplified by removing the tube lens and objective altogether: By combining a single-axis galvo scanner with a scan lens
+of sufficient NA and working distance, creating a light-sheet of more than 20-mm height after the scan lens should be feasible.
+![Scan lens design](images/optical_design/scan_lens.jpg)
+**Challenges and solutions in the optical design of the mesoSPIM
+excitation scan lens.** a) List of scan lens requirements. b) The scan system has to be telecentric to avoid a varying height of the light-sheet and the associated intensity gradient. c) Field curvature has to be corrected allow for the ASLM mode to work properly for large FOVs. d) Example design of a 50 mm f/1.8 objective (from Laikin 54 ) showing the original design conditions for this camera lens.
+e) Conversion of the lens into a scan lens. Please note this design is close to the Nikon 50 mm f/1.4 G objectives used in the mesoSPIM to show the concept of shifting a stop, but currently, the design of the lenses used in the mesoSPIM is unavailable to the mesoSPIM team.
 
-*Show how to make a DSLR lens telecentric*
+Therefore, we were faced with the challenge of requiring a scan lens with the following parameters:
+* NA 0.15
+* Focal length in the range from 40 mm to 80 mm (larger focal lengths lead to overly
+large galvo scanners).
+* Telecentric (on the finite conjugate side) to generate a light-sheet with uniform height for ASLM.
+* Achromatic from 405 to 650 nm
+* Corrected for field curvature to have a straight waist for ASLM.
+* Ideally, diffraction limited across a 22-mm FOV / image circle.
+* Sufficient working distance
+For comparison, standard scan lenses for confocal microscopy have specifications close to the Thorlabs SL50-CLS2:
+* f = 50 mm
+* NA 0.04 (4-mm input beam)
+* Telecentric
+* Field flattened
+* Correction from 450 to 1100 nm
+* 26.4 mm working distance
+* 15.5 mm image circle at 587.6 nm
 
-*What is the advantage of telecentricity here: ETL focusing and shadow direction,
-different immersion media and illumination brightness, varying NA of the exctiation beam*
+In optical design, scaling up such a field-flattened telecentric scan lens (to obtain 3x the NA and 25% larger FOV) is a formidable challenge that will result in a costly custom design. Apart from the upscaled NA, a key factor in the cost of such a design is the achromaticity requirement. Moreover, such a scan lens design cannot be carried out in a fully achromatic fashion without movable elements if it is supposed to work with varying immersion media: As the dispersion of clearing media and immersion oils varies significantly between different clearing media, the scan lens would have to contain a correction collar which in turn leads to cost increases. Upon
+closer inspection, however, we noted that in fixed and cleared tissue, it is unlikely that simultaneous illumination with multiple laser lines is required: We were planning to use only a single detection camera and in fixed tissue, different color channels can be acquired by successive z-stacks if the sample does not drift or change over time. In addition, we were planning to have a tunable lens in the path to allow for ASLM, which is basically a remote focusing arrangement. Hence, if there has to be a tunable lens anyway and if we plan to use only one excitation wavelength between 405-650 nm at a time, the axial chromatic aberration
+of the scan lens can be corrected by simply applying an offset to the ETL driving signal. This drastically simplifies the optical design.
+
+In light of these modified requirements, the opportunity for an optics “hack” opened up: In optical design, custom designs tend to be costly and take long to manufacture, but things are much easier when mass-produced optical systems can be creatively repurposed for the required application. We noted that the requirement for working distance, field flattening, and FOV are basically covered by camera lenses: Typical consumer DSLR (digital single-lens reflex camera) lenses have long image-side working distances (to make space for the moving mirror, typically 44-46 mm) and a flattened 24x36 mm field to cover full-format CMOS detectors.
+
+In addition, there is a massive selection of focal lengths in the
+40-70 mm range available as these are considered “standard” or “portrait” lenses. Typical 50-mm DSLR lenses have an f-Number (f/#) of 1.4 (or NA 0.35, f/# = 1 ⁄ (2NA) ) but are not diffraction-limited under such conditions. However, such a lens can be “stopped down” to NA 0.15 (corresponding to approx. 15-mm beam diameter), which yields a reasonable size for a galvo mirror when using this lens as a scan lens. Therefore, such DSLR lenses were promising candidates for the mesoSPIM excitation path. The missing requirement from our initial list is telecentricity – DSLR lenses are usually not single- or double-telecentric and have an inaccessible aperture stop inside the lens. However, a lens can be forced to perform as a telecentric system by placing the aperture stop at a particular position. In the case of a laser scanning system, the galvo scanner creates a stop location (where ray
+bundles directed at different image locations originate). If the position of the scanner coincides with the front or back focal plane of the optical system, the system will perform telecentrically
+(see Figure above). Importantly, forcing an optical system to accept a different stop
+location will result in introducing additional off-axis aberrations such as coma or astigmatism, the degree of which can be calculated using stop-shift formulae. We deemed this risk acceptable as NA 0.15 is much lower than the original design NA of DSLR lenses. From this point on, the challenge was to find a 50-mm DSLR lens, which had an external front focal plane (FFP) and a sufficient distance between FFP and front lens (at least 7.5 mm to place a 15-mm scan mirror there). We therefore screened a series of consumer DSLR lenses for accessible FFPs using an autocollimator and found a lens with approximately 12 mm distance between the
+FFP and the vertex of the front lens in the Nikon AF-S 50 mm f/1.4 G. In this lens, however, the FFP is located within the lens hood which means that several plastic parts have to be removed before a scan mirror can be placed close enough. The modification process is documented [here](5050mm_lens_modification).
+
+Be aware that this modification is likely to void the warranty of the lenses and will render their autofocus unusable in a standard DSLR as the focus encoder has to be removed. Nonetheless, we consider this acceptable as each objective / scan lens costs only around 0.2% (or approx. 500 USD) of the total cost of a mesoSPIM with 6 laser lines.
+
+### Summary
+![Excitation arm in 3D](images/optical_design/excitation_path.jpg)
+**Optical design of the mesoSPIM excitation path.** a) Simplified optical
+path: Laser light from a single-mode fiber is collimated and then sent to an electrically tunable lens (ETL). The ETL is placed in the conjugate pupil of the galvo scan mirror via a 1:1 relay system (4f system) composed of two achromats (L3 and L4). The galvo scanner creates the light-sheet in combination with a f = 50 mm scan lens. The location of the light-sheet waist along the excitation
+direction can be changed by changing the ETL focus. b) Full design of the left excitation path showing additional fold mirrors which were required to place the ETL in a vertical section of the optical path to avoid gravity-induced sag and to allow for adjustment of the light-sheet tilt using the translation of mirror 5 (M5). c) & d) CAD renderings showing how the left and right optical paths are placed inside the mechanical design.
