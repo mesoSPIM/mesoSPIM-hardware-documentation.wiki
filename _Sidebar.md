@@ -13,7 +13,8 @@
     * [[Choose a mesoSPIM version|mesoSPIM_versions]]
     * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
     * [[Parts lists|mesoSPIM_parts_lists]]
-    * [[Laser selecton|mesoSPIM_laser_selection]]
+    * [[Laser selection|mesoSPIM_laser_selection]]
+    * [[Galvo selection|mesoSPIM_galvo_selection]]
     * **Custom parts**
       * [[V4 overview|mesoSPIM_V4_custom_parts]]
       * [[V5 overview|mesoSPIM_V5_custom_parts]]
