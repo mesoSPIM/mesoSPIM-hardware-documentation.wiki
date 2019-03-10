@@ -3,6 +3,11 @@
 ## Overview.
 A mesoSPIM is comprised of two (left & right) excitation arms and a detection arm.
 
+### Axially scanned light-sheet microscopy
+The key capability of the current generation of mesoSPIM instrument is
+axially scanned light-sheet microscopy (ASLM). Learn more about ASLM on
+the [mesoSPIM webpage](http://mesospim.org/aslm/).
+
 ### Excitation arm
 ![Excitation arm overview](images/optical_design/excitation_path_simple_overview.jpg)
 Simplified overview of the mesoSPIM excitation arm (several additional fold mirrors
