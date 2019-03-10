@@ -17,4 +17,7 @@ A detailed description of the mesoSPIM excitation arm can be found [[here|mesoSP
 The detection arm consists of a Olympus MVX-10 zoom macroscope equipped with
 a Ludl filterwheel and a Hamamatsu Orca Flash 4.0 camera.
 
+![Detection arm overview](images/cad/v5/mesoSPIM-V5-detection-path-1600.jpg)
+Overview of the mesoSPIM detection arm.
+
 A detailed description can be found [[here|mesoSPIM_optical_design_detection_arm]].
