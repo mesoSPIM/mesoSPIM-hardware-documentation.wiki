@@ -198,7 +198,9 @@ Overview of the alignment laser attached to the raised FLS-40 rail.
 
 As noted above, the distance between L4 and M6 (the galvo)
 needs to be the focal length of a L4. This allows the L3-L4 relay to reimage the focusing action of the tunable lens into the back focal plane of the
-scan lens.
+scan lens. For this, an alignment collimator is placed on the raised
+FLS-40 rail and used at full beam size. By directing the beam via M4
+to L4 and onto M6, the spot size on M6 can be used to set this distance.
 
 ### Putting L4 in and adjusting the L4-M6 distance
 ![Excitation path](images/excitation_path/IMG_7532_cropped_scaled.jpg)
@@ -213,6 +215,11 @@ L4 insertion
 
 L4 to M6 adjustment
 ![Excitation path](images/excitation_path/IMG_7543_scaled.jpg)
+
+### Overview: Collimating the 1:1 relay between galvo and ETL
+![Excitation path](images/excitation_path/L3_alignment-1024.jpg)
+The next step is to set the distance between L3 and L4 correctly.
+For this, an alignment collimator and a shear plate can be used.
 
 ### Collimating the 1:1 relay between galvo and ETL
 L3 and L4 form a 1:1 pupil relay between the tunable lens and galvo scanner.
@@ -252,10 +259,15 @@ The ETL path can then be inserted. You can use an additional carrier on the FLS-
 
 ![Excitation path](images/excitation_path/IMG_7586_mirrored_cropped_scaled.jpg)
 
-
-Make sure that the fold mirror (M3) is on top of the ETL aperture and directs the beam downwards. One way of accomplishing this is to remove L3 from the 35 mm cage plate (which means L3 needs to be collimated again).
+Make sure that the fold mirror (M3) is on top of the ETL aperture and directs the beam downwards. One way of accomplishing this is to remove L3 from the 35 mm cage plate (which means L3 needs to be collimated again). You can also "mark"
+the position of L3 by clamping an additional FLS40 carrier to the rail.
 
 ![Excitation path](images/excitation_path/IMG_7465_cropped.jpg)
+
+### Overview: Setting the distance from L3 to the ETL
+![Excitation path](images/excitation_path/L3_to_ETL_distance_alignment-1024.jpg)
+To adjust the distance between L3 and the ETL, direct a collimated beam through
+L3 (in the "backwards"-direction) and move the ETL up and down.
 
 ### Setting the distance from L3 to the ETL
 By sending a collimated laser beam through L3, the ETL can be positioned in the back focal plane of L3. When sending a focused laser beam into the ETL, you can see a series of reflection off the top coverglass, tunable membrane, and bottom cover glass. Adjust the height of the XY stage unit by moving the cage rods in the CPVM plate so that the reflection off the membrane is small / coincides with the focus. This places the ETL in the back focal plane.
