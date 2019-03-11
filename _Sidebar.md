@@ -37,7 +37,7 @@
       * [[V4 sample stage setup|mesoSPIM_V4_sample_xyz_stages]]
       * [[V5 sample stage setup|mesoSPIM_V5_sample_xyz_stages]]
     * [[Setup of the excitation path|mesoSPIM_excitation_path]]
-      * [[First steps]](mesoSPIM_excitation_path_first_steps]]
+      * [[First steps|mesoSPIM_excitation_path_first_steps]]
       * [[Galvo and scan lens installation|mesoSPIM_excitation_path_galvo_rotation]]
       * [[M6-L5 distance|mesoSPIM_excitation_path_M6_L5_distance]]
       * [[M4 alignment|mesoSPIM_excitation_path_M4_alignment]]
