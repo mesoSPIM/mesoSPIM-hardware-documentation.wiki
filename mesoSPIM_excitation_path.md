@@ -53,8 +53,14 @@ system with 405, 488, 515, 561, 594, and 640 nm excitation lines, 515 or
 561 are good options.
 
 * :warning: **Make sure that the selected laser line produces a stable high-contrast fringe pattern on the shear plate.** If the fringe pattern drifts and jumps without any mechanical movement, the laser is **mode-hopping** and might need more time to warm up. If this does not stop after a warm-up period, another laser line might be better suited.
-* :warning: **Some laser lines do not produce high contrast fringe patterns** For example, high-power (>100 mW) 488 nm laser lines tend to be
-multi-mode instead of single-mode which leads to washed-out fringes. Select a different laser line instead.
+* :warning: **Some laser lines do not produce high contrast fringe patterns** For example, high-power (>100 mW) 488 nm lasers tend to be
+multi-mode instead of single-mode which leads to washed-out fringes. Select a different laser line instead. DPSS lines, on the other hand, usually produce
+very nice fringes.
+* :warning: **The mesoSPIM excitation path has chromatic aberrations.** While the used components (Achromats, scan lens) are all chromatically corrected in
+the visible part of the spectrum, the mesoSPIM excitation path as a whole has
+axial chromatic aberration (in the language of optical design, the path is not apochromatic as in a modern confocal microscope). This is not critical, as the
+electrically tunable lenses (ETLs) can be used to correct for this by applying
+an offset voltage.
 
 
 ### Mount the moveable breadboard on the posts
