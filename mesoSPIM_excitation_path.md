@@ -120,6 +120,15 @@ The posts are secured to the scanner mount using set-screws.
 ![Excitation path](images/excitation_path/IMG_6650_cropped_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_6649_cropped_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_6651_cropped_scaled.jpg)
+This is done using the digital indicator by indicating against the
+surface of the cage plate. Here, there is only 0.007 mm difference across
+the length of the cageplate - usually everything below 0.02 mm is ok.
+
+### Setting the distance of M6 and L5 (Galvo to Scan lens)
+![Excitation path](images/excitation_path/scan_lens_to_galvo_distance_alignment-1024.jpg)
+**To align the distance between M6 and L5**, a parallel (collimated) beam is sent through L5. By focusing it on M6, the distance is set such that
+telecentric scanning conditions can be reached. This is an example
+of **backward alignment**
 
 ### Setting up the alignment collimator on the main rail
 ![Excitation path](images/excitation_path/IMG_7344_scaled.jpg)
