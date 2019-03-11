@@ -17,8 +17,10 @@ It's needed to change the default Setting; to "multi-turn-mode".
 
 ### Overview
 ![All necessary components](images/robotis_servo/conn.jpg)
-Check polarity of Power twice! No Ground needed on data wires. D+ / D- can be also B / A depending on your adaptor.
-
+Before proceeding, double-check polarity of the power with a multi-meter! 
+Double-check the cable orientation with respect to the socket's position on the servo: the socket on the far side of that shown in the image has ground on the shaft side!
+Even if you have the adaptor shown  in the image, you may need to reverse D+ / D- (which go to B / A) in order to get a connection. 
+No Ground needed on data wires. 
 
 ####  1. USB-COM Adaptor
 ![All necessary components](images/robotis_servo/IMG_20180425_155622_1024.jpg)
@@ -34,10 +36,12 @@ M6 washer and a M6 flathead screw. If the zoom servo is mounted upwards as in th
 
 ## Configuration
 #### 1. Choose the right USB-COM Port           
-If necessary, use the Windows Device Manager while plugging/unplugging the USB to RS485 Adaptor to detect the COM port.       
+If necessary, use the Windows Device Manager while plugging/unplugging the USB to RS485 Adaptor to identify the COM port.       
+Set this COM port in the Dynamixel Wizard program ("find it in the "Expert Tab").
 ![All necessary components](images/robotis_servo/1_comport.jpg)
 
-#### 2. Open Port and do a Search             
+#### 2. Open Port and do a Search
+Probably your servo will connect with Baud 57142
 ![All necessary components](images/robotis_servo/2_comport.jpg)
 
 #### 3. Choose the right Servo ID:001 MX-28             
@@ -48,3 +52,7 @@ If necessary, use the Windows Device Manager while plugging/unplugging the USB t
 
 #### 5. Test:Type in a new Value and confirm, the Servo should move
 ![All necessary components](images/robotis_servo/6_test.jpg)
+
+#### 6. Set baud rate to 1000000. 
+Then hit Apply. Disconnect and try reconnecting to confirm it works. 
+Disconnect again. You're done!

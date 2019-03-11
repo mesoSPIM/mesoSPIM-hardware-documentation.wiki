@@ -3,6 +3,11 @@
 ## Overview.
 A mesoSPIM is comprised of two (left & right) excitation arms and a detection arm.
 
+### Axially scanned light-sheet microscopy
+The key capability of the current generation of mesoSPIM instrument is
+axially scanned light-sheet microscopy (ASLM). Learn more about ASLM on
+the [mesoSPIM webpage](http://mesospim.org/aslm/).
+
 ### Excitation arm
 ![Excitation arm overview](images/optical_design/excitation_path_simple_overview.jpg)
 Simplified overview of the mesoSPIM excitation arm (several additional fold mirrors
@@ -16,5 +21,8 @@ A detailed description of the mesoSPIM excitation arm can be found [[here|mesoSP
 ### Detection arm
 The detection arm consists of a Olympus MVX-10 zoom macroscope equipped with
 a Ludl filterwheel and a Hamamatsu Orca Flash 4.0 camera.
+
+![Detection arm overview](images/cad/v5/mesoSPIM-V5-detection-path-1600.jpg)
+Overview of the mesoSPIM detection arm.
 
 A detailed description can be found [[here|mesoSPIM_optical_design_detection_arm]].
