@@ -48,6 +48,7 @@
       * [[M1-M2 alignment|mesoSPIM_excitation_path_M1_M2_alignment]]
       * [[Final steps|mesoSPIM_excitation_path_final_steps]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
+    * [[Immersion cuvettes|mesoSPIM_immersion_cuvettes]]
 * **Sample Handling**
   * [[Overview|mesoSPIM_sample_handling]]
   * [[Preparing 3D-printed cuvette holders|mesoSPIM_preparing_10x20_cuvette_holders]]
