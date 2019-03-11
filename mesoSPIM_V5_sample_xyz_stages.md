@@ -1,7 +1,7 @@
 # Setting up the sample XYZ stages
 
 ## Overview
-![XYZ Stages](images/cad/V5/setup/mesoSPIM-V5-sample-stages-1600.jpg)
+![XYZ Stages](images/cad/v5/setup/mesoSPIM-V5-sample-stages-1600.jpg)
 **Overview of the mesoSPIM V5 sample stages:** The travel range of the V5
 sample stages is currently 52 mm × 52 mm × 102 mm (X/Y/Z). The stages
 are produced by Physik Instrumente, Germany: L-509.20DG10 (for X & Z movement),
