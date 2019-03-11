@@ -113,3 +113,5 @@ In case the detection system is not set up yet, you can test & and connect the M
   * L-406.40DG10: 50 mm
   * M-406.4PD: 50 mm
 * close Micromove
+* :warning: **For mesoSPIM-control to work, the same axis / stage assignments have to be set in the microscope
+configuration file!**
