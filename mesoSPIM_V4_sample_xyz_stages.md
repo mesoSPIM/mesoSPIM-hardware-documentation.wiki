@@ -1,7 +1,7 @@
 # Setting up the sample XYZ stages
 
 ## Overview
-![XYZ Stages](images/cad/V4/setup/mesoSPIM-V4-sample-stages-1600.jpg)
+![XYZ Stages](images/cad/v4/setup/mesoSPIM-V4-sample-stages-1600.jpg)
 
 **Overview of the mesoSPIM V4 sample stages:** The travel range of the V4
 sample stages is currently 44.5 mm × 100 mm × 44.5 mm (X/Y/Z). The stages
