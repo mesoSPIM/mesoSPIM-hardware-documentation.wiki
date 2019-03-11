@@ -1,8 +1,18 @@
 # Setting up the mesoSPIM excitation path
 
-## Overview
+## Overview: Optics and alignment
+![Excitation path overview](images/optical_design/excitation_path.jpg)
+**Overview of the excitation path:**
+After passing through the shutter aperture, light from the fiber output is
+collimated by L1 and then redirected to the electrically tunable lens (ETL). A 1:1 relay than reimages the ETL onto a galvo mirror (M6). By scanning the Gaussian beam in a single axis, a light-sheet is created using a f=50 mm DSLR objective (L5). For simplicity, L5
+is drawn as a single paraxial lens instead of showing the internal structure of the
+objective. The fold mirrors M1 to M5 render the system more compact. The colors indicate the ray path at different positions of the scan mirror.
+
+![Excitation path overview](images/excitation-path-overview-simplified-1600.jpg)
+
+## Overview: Optomechanics
 ![Excitation path overview](images/excitation_path/mesoSPIM_both_excitation_paths.jpg)
-The exctation path consists of two symmetric units, each placed on a movable 15 x 15 cm breadboard ([Thorlabs TBB1515/M](https://www.thorlabs.com/thorproduct.cfm?partnumber=TBB1515/M)). The excitation
+The excitation path consists of two symmetric units, each placed on a movable 15 x 15 cm breadboard ([Thorlabs TBB1515/M](https://www.thorlabs.com/thorproduct.cfm?partnumber=TBB1515/M)). The excitation
 paths are identical for mesoSPIM Version 4 and 5, therefore, most images are from Version 4 and some renderings are for Version 5.
 
 Before starting on the excitation path it's a good idea to read the [general alignment notes](general_alignment).
@@ -10,10 +20,11 @@ It's helpful to place a piece of packing foam on the air table on which to rest 
 ![Excitation path](images/room_layout/foam_on_airtable.jpg)
 
 ## Step-by-step guide
-### Overview images (mesoSPIM V5)
+### Overview renderings (mesoSPIM V4 and V5)
 ![mesoSPIM_V5_excitation_path_overview](images/excitation_path/mesoSPIM_V5_excitation_path_overview.jpg)
 
 ![mesoSPIM_V5_excitation_path_top.jpg](images/excitation_path/mesoSPIM_V5_excitation_path_top.jpg)
+**Please use these renderings as a reference for placing components**
 
 ### Mount the moveable breadboard on the posts
 Use the digital indicator to make the breadboard parallel to the
