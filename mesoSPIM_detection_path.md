@@ -6,12 +6,13 @@ The detection path is mounted on the central 1 m FLS-95 rail. The focusing stage
 
 ## Step-by-step guide
 
-### Mount the the PI M-406 on a FLS-95 carrier
 :warning: **This section contains photographs of a mesoSPIM V4 installation** This means
 that the installation of some of the parts in a mesoSPIM V5 (especially the M605 adaptor plates
-[here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/X95carrier-to-M605-adapter-V1.pdf)  
-and [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/M605-to-X95-adapter-V1.pdf)
-is not shown. However, the installation of these parts is straightforward.)
+  [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/X95carrier-to-M605-adapter-V1.pdf)  
+  and [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/M605-to-X95-adapter-V1.pdf)
+  is not shown. However, the installation of these parts is straightforward.)
+  
+### Mount the the PI M-406 on a FLS-95 carrier
 
 Mount the PI M-406 stage on the carrier via the
 X95carrier-to-M605-adapter-V1 adapter. A manual for the stage can be found [here](https://static.physikinstrumente.com/fileadmin/user_upload/physik_instrumente/files/user_manuals/M-406_UserManual_MP123E130.pdf)
