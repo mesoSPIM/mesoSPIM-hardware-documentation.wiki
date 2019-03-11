@@ -8,7 +8,10 @@ collimated by L1 and then redirected to the electrically tunable lens (ETL). A 1
 is drawn as a single paraxial lens instead of showing the internal structure of the
 objective. The fold mirrors M1 to M5 render the system more compact. The colors indicate the ray path at different positions of the scan mirror.
 
-![Excitation path overview](images/excitation-path-overview-simplified-1600.jpg)
+![Excitation path overview](images/excitation_path/excitation-path-overview-simplified-1600.jpg)
+**Unfolded design of the excitation path:** To illustrate the steps of
+the alignment procedure, we are going to use this unfolded drawing
+of the excitation path.
 
 ## Overview: Optomechanics
 ![Excitation path overview](images/excitation_path/mesoSPIM_both_excitation_paths.jpg)
