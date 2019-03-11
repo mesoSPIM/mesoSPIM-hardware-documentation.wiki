@@ -17,6 +17,9 @@ on a gantry built from Qioptiq X-95 profiles.
 **Overview of a mesoSPIM V5 with the stage gantry**
 
 Please have a look at the drawings [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/mesoSPIM_V5_breadboard_layout.pdf) and [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/mesoSPIM_V5_breadboard_layout_posts.pdf) for the gantry dimensions.
+The FLS-95 carriers below the X-95 profile that the XYZ stages are attached
+to are intended as safety stops to prevent the heavy stage assembly from dropping
+onto the rest of the microscope.
 
 ### Assemble the stages
 The L-509 stage can be connected to a X-95 carrier with a M6-thread pattern in
