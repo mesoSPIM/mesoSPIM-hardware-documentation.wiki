@@ -25,8 +25,7 @@ onto the rest of the microscope.
 The L-509 stage can be connected to a X-95 carrier with a M6-thread pattern in
 a 25 mm-grid using M4-to-M6 thread adaptors and M4 screws.
 
-For the assembly of the stages, please follow the instructions [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/instructions/M900T0055-K276-190218c.pdf)
-
+For the assembly of the stages, please follow the instructions provided by PI. 
 
 
 ### Wire the stages to the controller
