@@ -2,6 +2,9 @@
 
 ## Sample mounting strategies
 ![Sample handling strategies](images/sample_handling/sample_mounting_highres-1600.jpg)
+
+**mesoSPIM sample handling strategies**
+
 The sample XYZ & rotation stages carry a KB25/M kinematic base (Thorlabs).
 This allows quick exchange of samples – they can be “clicked” in and suspended
 below the stages within seconds. For mounting samples, we either use
@@ -18,8 +21,9 @@ be very resistant.
 
 ## mesoSPIM sample holders
 ![Overview of sample holders](images/sample_handling/IMG_7838_scaled.jpg)
-Left to right: 3D-printed holder for 10x20 mm cuvettes, 3D-printed holder for
-iDISCO samples, and a milled holder for iDISCO samples.
+
+**Overview of sample holders:** Left to right: 3D-printed holder for 10x20 mm
+cuvettes, 3D-printed holder for iDISCO samples, and a milled holder for iDISCO samples.
 
 ## Selected topics
 * [[Preparing 3D-printed cuvette holders|mesoSPIM_preparing_10x20_cuvette_holders]]
