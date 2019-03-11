@@ -11,7 +11,6 @@
   * [[Overview|mesoSPIM_setup]]
   * **First steps**
     * [[Choose a mesoSPIM version|mesoSPIM_versions]]
-    * [[mesoSPIM configuration & hardware requirements|mesoSPIM_configuration]]
     * [[Parts lists|mesoSPIM_parts_lists]]
     * [[Laser selection|mesoSPIM_laser_selection]]
     * [[Galvo selection|mesoSPIM_galvo_selection]]
