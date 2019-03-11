@@ -12,7 +12,11 @@ on a gantry built from Qioptiq X-95 profiles.
 ## Step-by-step guide
 
 ### Build the X95 gantry
-![XYZ Stage gantry](images/cad/V5/setup/mesoSPIM_V5_crop.jpg)
+![XYZ Stage gantry](images/cad/v5/setup/mesoSPIM_V5_crop.jpg)
+
+**Overview of a mesoSPIM V5 with the stage gantry**
+
+Please have a look at the drawings [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/mesoSPIM_V5_breadboard_layout.pdf) and [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/mesoSPIM_V5_breadboard_layout_posts.pdf) for the gantry dimensions.
 
 ### Assemble the stages
 The L-509 stage can be connected to a X-95 carrier with a M6-thread pattern in
