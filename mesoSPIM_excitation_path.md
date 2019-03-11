@@ -193,6 +193,13 @@ Overview of the alignment laser attached to the raised FLS-40 rail.
 ![Excitation path](images/excitation_path/IMG_7442_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7446_scaled.jpg)
 
+### L4 alignment (L4-M6 distance): Overview
+![Excitation path](images/excitation_path/L4-alignment-1024.jpg)
+
+As noted above, the distance between L4 and M6 (the galvo)
+needs to be the focal length of a L4. This allows the L3-L4 relay to reimage the focusing action of the tunable lens into the back focal plane of the
+scan lens.
+
 ### Putting L4 in and adjusting the L4-M6 distance
 ![Excitation path](images/excitation_path/IMG_7532_cropped_scaled.jpg)
 Direction matters:
