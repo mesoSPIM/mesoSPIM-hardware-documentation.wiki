@@ -15,7 +15,7 @@ For a mesoSPIM V4 and V5, the height of the detection axis / light-sheet is
 
 ## Setting up the 1.5 inch posts for the excitation paths
 ![Breadboard layout](images/base_setup/central_posts.jpg)
-**Frontal view mesoSPIM excitation units, immersion cuvette, and
+**Frontal view of the mesoSPIM excitation units, immersion cuvette, and
 detection path:** The height of the excitation light-sheet relative
 to the optical table is given by the height of the posts and can be adapted to user requirements. However, in this case, the height of the detection system needs to be changed as well.
 
