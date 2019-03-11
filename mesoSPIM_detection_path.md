@@ -58,6 +58,13 @@ You can run the camera over USB and use a laptop if your room has no windows.
 ![Detection path](images/detection_path/IMG_6640_cropped_scaled.jpg)
 The zoom servo should be [wired up like this](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_preparing_zoom_servo).
 
+![Detection path](images/detection_path/mesoSPIM-V5-zoom-servo-1600.jpg)
+**Build a frame out of 12.7 mm Thorlabs posts** to mount the zoom servo. The servo should be
+connected to a Dynamixel base plate.
+
+:warning: Please note that this rendering shows the installation in a mesoSPIM V5. The servo
+mount in a mesoSPIM V4 is similar, but the setup would not contain X95 aluminium extrusions.
+
 ### Prepare the filter wheel
 * attach the Ludl adapters to interface with the MVX-10 zoom system and mount the filter wheel on the rear port of the MXV-10
 * connect the MAC6000 controller to the filter wheel
