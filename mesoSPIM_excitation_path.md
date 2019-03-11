@@ -147,6 +147,11 @@ As you turn it, you will see the numbers move on the window in the lens body.
 ![Excitation path](images/excitation_path/IMG_7359_scaled.jpg)
 ![Excitation path](images/excitation_path/IMG_7362_scaled.jpg)
 
+### M4 alignment: Overview
+![Excitation path](images/excitation_path/M4-alignment-1024.jpg)
+In the next series of steps, the M4 mirror is inserted and aligned.
+This is done using an alignment collimator with fold mirror attached
+to the raised FLS-40 rail.
 
 ### Mounting the M4 mirror in the 30 mm cage
 ![Excitation path](images/excitation_path/IMG_7420_cropped_scaled.jpg)
