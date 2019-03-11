@@ -71,43 +71,5 @@ planned excitation lines.
 * [L3-L4 distance](mesoSPIM_excitation_path_L3_L4_distance)
 * [ETL assembly](mesoSPIM_excitation_path_ETL_assembly)
 * [L3-L2 (ETL) distance](mesoSPIM_excitation_path_L3_L2_distance)
-
-
-
-
-
-
-### Adding the laser collimator and L1.
-Use another CPVM plate to set up the laser collimator. Add two 4-inch cage rods to the bottom, and screw in the 75 mm collimation lens on the bottom side.
-
-Add the laser shutter with its cageplate and a standard SM1 cage plate with the SM1FCA fiber adapter. Fixate the SM1FCA and the shutter inside their respective cageplates so that their distance is minimal.
-
-A SM1L10 tube and a SM1V10 adjustable lens tube can be used to move the entire stack of the two cage plates axially for collimation under control of a shearing interferometer.
-
-![Excitation path](images/excitation_path/IMG_7485_scaled.jpg)
-
-### Adding M1 and M2
-M1 and M2 can then be added to the bottom cage rods suspended below both CPVM plates. Their height above the optical table does not matter. Adjust the position and rotation of M1 so that the laser beam footprint is centered on M2, then align the beam through the ETL so that it propagates along the axis of the raised FLS-40 rail.
-An iris with a SM1 cageplate on a FLS40 carrier might help with that.
-
-![Excitation path](images/excitation_path/IMG_7519_scaled.jpg)
-
-### Testing the scanned beam
-![Excitation path](images/excitation_path/IMG_6234_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_6235_scaled.jpg)
-
-### Second path
-After the second path has been set up and aligned in the same way,
-
-
-### Test of the coalignment of both sides by pushing rods through
-![Excitation path](images/excitation_path/IMG_6246_cropped_scaled.jpg)
-
-### Additional images
-
-![Excitation path](images/excitation_path/IMG_7551_mirrored_cropped_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7560_mirrored_cropped_scaled.jpg)
-
-
-![Excitation path](images/excitation_path/IMG_7568_mirror_scaled.jpg)
-![Excitation path](images/excitation_path/IMG_7587_mirrored_scaled.jpg)
+* [M1-M2 alignment](mesoSPIM_excitation_path_M1_M2_alignment)
+* [Final steps](mesoSPIM_excitation_path_final_steps)

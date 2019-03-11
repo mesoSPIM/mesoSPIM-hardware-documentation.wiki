@@ -45,6 +45,8 @@
       * [[L3-L4 distance|mesoSPIM_excitation_path_L3_L4_distance]]
       * [[ETL assembly|mesoSPIM_excitation_path_ETL_assembly]]
       * [[L3-L2 (ETL) distance|mesoSPIM_excitation_path_L3_L2_distance]]
+      * [[M1-M2 alignment|mesoSPIM_excitation_path_M1_M2_alignment]]
+      * [[Final steps|mesoSPIM_excitation_path_final_steps]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
 * **Sample Handling**
   * [[Overview|mesoSPIM_sample_handling]]

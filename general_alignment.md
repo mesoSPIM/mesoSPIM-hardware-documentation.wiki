@@ -5,6 +5,22 @@ Sadly, there are only few good ressources on how to align optical systems, a few
 * [Philip Hobbs: Building Electro-Optical Systems: Making It all Work, 2nd Edition, Wiley 2009](https://www.amazon.com/Building-Electro-Optical-Systems-Making-Work/dp/0470402296)
 * [The chapter on optical alignment (written by Rainer Heintzmann) in: Ulrich Kubitschek: Fluorescence Microscopy: From Principles to Biological Applications, Wiley, 2017](https://www.amazon.com/Fluorescence-Microscopy-Principles-Biological-Applications/dp/3527338373/)
 
+### Laser safety awareness
+:warning: **Avoid doing stupid mistakes that can endanger your eyes.**
+* Usually, the mesoSPIM is a laser class 3B setup. Take all necessary precautions that come with this classification.
+* Before each alignment step: Mentally prepare yourself for stray radiation and
+weird reflections. Where will they go? How to avoid them?
+* Do alignment steps with low power laser beams first. Increase the intensity only when you are sure that you are close to good alignment.
+* Do not do alignment steps in a rush or when tired. Take your time. Getting
+a setup up and running tonight is lovely, but never worth a fovea.
+
+:warning: **Be aware that during normal operation, light from
+one excitation path will leak out on the other side**
+
+![Excitation path](images/excitation_path/IMG_7609_scaled.jpg)
+To protect against stray laser beams, use magnetic beam blocks.
+
+
 ## Tools of the trade
 
 ### Alignment lasers and collimators
@@ -76,3 +92,13 @@ In this case, the runout is <10 µm -- which is enough (by far).
 ### Using foam
 It's helpful to place a piece of packing foam on the air table on which to rest delicate parts for short periods
 ![Excitation path](images/room_layout/foam_on_airtable.jpg)
+
+### mesoSPIM or messySPIM?
+![Excitation path](images/general_alignment/IMG_7456_scaled.jpg)
+As you progress through the steps for setting up the system, the optical table
+will turn into a mess. Some tips to keep you organized:
+* keep little boxes for small parts ready
+* keep all your tools in one place
+* keep cleaning supplies (duster, solvents, optical paper, microfiber cloths)
+ready
+* document your steps with photographs
