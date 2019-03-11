@@ -6,7 +6,7 @@ The location of the light-sheet relative to the optical table is shown below.
 ![Breadboard layout](images/base_setup/breadboard_layout.jpg)
 We recommend having enough space towards the front to accomodate large immersion cuvettes. The frontal part of the rail can also be used to install a second detection path or possibly a stereomicroscope to visually inspect samples.
 * [Link to the mesoSPIM V4 base drawing](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/mesoSPIM_base.pdf)
-* [Link to the mesoSPIM V5 base drawing](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/mesoSPIM_base.pdf)
+* [Link to the mesoSPIM V5 base drawing](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/mesoSPIM_V5_breadboard_layout.pdf)
 
 ## Beam heights
 For a mesoSPIM V4 and V5, the height of the detection axis / light-sheet is
