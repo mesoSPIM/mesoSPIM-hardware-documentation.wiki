@@ -1,8 +1,21 @@
 # Setting up the sample XYZ stages
 
+## Overview
+![XYZ Stages](images/cad/V4/setup/mesoSPIM-V4-sample-stages-1600.jpg)
+
+**Overview of the mesoSPIM V4 sample stages:** The travel range of the V4
+sample stages is currently 44.5 mm × 100 mm × 44.5 mm (X/Y/Z). The stages
+are produced by Physik Instrumente, Germany: M-112K033 (for X & Z movement),
+L-406.40DG10 (Y movement), M-116.DG (sample rotation) and controlled
+by a C-884 controller. The sample XYZ &
+rotation stages are mounted on a massive aluminum block (150×65×300 mm3)
+that has a central hole for the detection objective (termed the ‘bird house’).
+A drawing of the bird house can be found [here](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V4/drawings/Sample-Stage-Gate-Safety-Volume.pdf)
+
 ## Step-by-step guide
 
 ### Attach a X95 carrier/corner connector to the bottom of the bird house
+
 ### Mount the bird house on a FLS95 rail
 
 ### Mount the large mounting bracket on the bird house
@@ -45,7 +58,7 @@ Mount the adapter plate to the M-116 rotation stage:
 ![XYZ Stages](images/xyz_stages/IMG_7656_cropped_scaled.jpg)
 
 ### Mount the M-116 adapter to the M-116 stage and attach it to the Z-Stage (M-112K033)
-Use 3x M2.5 6 mm cap screws. 
+Use 3x M2.5 6 mm cap screws.
 
 ![XYZ Stages](images/xyz_stages/IMG_7659_cropped_scaled.jpg)
 
