@@ -22,12 +22,40 @@ Before starting on the excitation path it's a good idea to read the [general ali
 It's helpful to place a piece of packing foam on the air table on which to rest delicate parts for short periods
 ![Excitation path](images/room_layout/foam_on_airtable.jpg)
 
-## Step-by-step guide
 ### Overview renderings (mesoSPIM V4 and V5)
 ![mesoSPIM_V5_excitation_path_overview](images/excitation_path/mesoSPIM_V5_excitation_path_overview.jpg)
 
 ![mesoSPIM_V5_excitation_path_top.jpg](images/excitation_path/mesoSPIM_V5_excitation_path_top.jpg)
 **Please use these renderings as a reference for placing components**
+
+## Step-by-step guide
+
+### Overview and rationale
+After setting up a excitation path, the follwing conditions should be
+met:
+* The excitation light-sheet is orthogonal to the detection axis.
+* The distance from M6 (the galvo scanner) to L5 is such that M6 is located in the back focal plane (BFP) of L5. This means that the scanned beam should be telecentric.
+* The distances of L2 (ETL), L3, L4 and M6 are set such that L3 and L4 reimage the ETL onto the galvo scanner M6. This means that M6 is in the back focal plane of L4 and the ETL is in the back focal plane of L3.
+* The distance between L1 and the fiber output is set so that the beam is collimated for at least one wavelength.
+
+In order to achieve this, a series of alignment steps in the **forward direction** (fiber output to scan lens L5) and in the **backward direction**
+(L5 to fiber output) along the optical path have to be carried out. We
+will refer to these as **forward alignment** and **backward alignment**.
+
+As a light-source for backward alignment, we will use an additional
+fiber collimator as described [here](general_alignment). The collimator can be
+attached to either the multi-wavelength combiner or an extra laser, for example a helium-neon laser.
+
+### Wavelength selection for alignment
+You should do all alignment steps with a wavelength in the middle of the
+wavelength range of your multi-wavelength laser combiner. For example, in a
+system with 405, 488, 515, 561, 594, and 640 nm excitation lines, 515 or
+561 are good options.
+
+* :warning: **Make sure that the selected laser line produces a stable high-contrast fringe pattern on the shear plate.** If the fringe pattern drifts and jumps without any mechanical movement, the laser is **mode-hopping** and might need more time to warm up. If this does not stop after a warm-up period, another laser line might be better suited.
+* :warning: **Some laser lines do not produce high contrast fringe patterns** For example, high-power (>100 mW) 488 nm laser lines tend to be
+multi-mode instead of single-mode which leads to washed-out fringes. Select a different laser line instead.
+
 
 ### Mount the moveable breadboard on the posts
 Use the digital indicator to make the breadboard parallel to the
