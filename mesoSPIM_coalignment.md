@@ -22,12 +22,12 @@ chamber induces refraction of the excitation light-sheet which shifts the pivot 
   - using the alignment screw on M5 that is closest to L4, adjust both the tilt and offset of the lightsheet till both light-sheets overlap in the center of the image
   - using the linear stage, adjust the tilt of the light-sheet till both light-sheets overlap at the edges of the image
   - usually, several iterations of the last two steps are necessary
-* an alternative to the lightsheet switching mode is the following:
+* The lightsheet switching mode may be hard to do if you are fairly far out of alignment. In this case:
   - choose one side as the reference and search in Z until you find a bead pattern that is easy to recognise
   - ensure you are in focus so beads are as small as possible
   - switch to the other sheet with the joystick and search of that pattern
   - guide yourself by making adjustments that bring beads into focus. i.e. so that they become smaller
-* if you do not have a good starting point:
+* If you are *very* far out of alignment:
   - remove the immersion cuvette
   - put rods through the 60 mm cage plates from one excitation path to the other
   - if you noticed the cage plate with the objective is sagging downwards then likely that means you need to use slightly longer ER rods to support it 
