@@ -25,6 +25,7 @@ chamber induces refraction of the excitation light-sheet which shifts the pivot 
 * if you do not have a good starting point:
   - remove the immersion cuvette
   - put rods through the 60 mm cage plates from one excitation path to the other
+  - if you noticed the cage plate with the objective is sagging downwards then likely that means you need to use slightly longer ER rods to support it 
   - use 60 mm alignment targets to check the beam, move the target back and forth along the light-sheet propagation direction for aligment
   - use M5 tip/tilt and linear translation to align the beam along the axis of the 60 mm cage system
 
