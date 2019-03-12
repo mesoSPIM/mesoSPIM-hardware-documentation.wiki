@@ -1,4 +1,4 @@
-# mesoSPIM coalignment of both lightsheets
+# mesoSPIM co-alignment of both lightsheets
 
 ### Principle:
 The optical path of the mesoSPIM is set up in a way to streamline co-alignment of both light-sheets. This is done by having an additional linear stage controlling the light-sheet tilt. The "weird"
@@ -13,7 +13,7 @@ In the ideal case, the tilt is clean (i.e. the pivot point of the light-sheet in
   point moves - one reason being that the high-index medium inside the sample
 chamber induces refraction of the excitation light-sheet which shifts the pivot point.
 
-### Coalignment of both light-sheets
+### Co-alignment of both light-sheets
 * use a test sample that is very transparent and very homogenous in index
   - e.g. [beads in agarose](mesoSPIM_preparing_test_samples)
 * pick one side as master and align the other side relative to it
@@ -26,7 +26,7 @@ chamber induces refraction of the excitation light-sheet which shifts the pivot 
   - remove the immersion cuvette
   - put rods through the 60 mm cage plates from one excitation path to the other
   - if you noticed the cage plate with the objective is sagging downwards then likely that means you need to use slightly longer ER rods to support it 
-  - use 60 mm alignment targets to check the beam, move the target back and forth along the light-sheet propagation direction for aligment
+  - use 60 mm alignment targets to check the beam, move the target back and forth along the light-sheet propagation direction for alignment
   - use M5 tip/tilt and linear translation to align the beam along the axis of the 60 mm cage system
 
 ![Excitation path](images/excitation_path/IMG_6235_scaled.jpg)
