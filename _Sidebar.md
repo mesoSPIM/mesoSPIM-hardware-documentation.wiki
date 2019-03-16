@@ -8,7 +8,6 @@
         * [[Block diagram|mesoSPIM_electronics_block_diagram]]
         * [[Waveforms|mesoSPIM_waveforms]]
 * **Setting up a mesoSPIM**
-  * [[Overview|mesoSPIM_setup]]
   * **First steps**
     * [[Choose a mesoSPIM version|mesoSPIM_versions]]
     * [[Parts lists|mesoSPIM_parts_lists]]
