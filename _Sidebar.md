@@ -46,6 +46,7 @@
       * [[M1-M2 alignment|mesoSPIM_excitation_path_M1_M2_alignment]]
       * [[Final steps|mesoSPIM_excitation_path_final_steps]]
     * [[Immersion cuvettes|mesoSPIM_immersion_cuvettes]]
+    * [[Set up a microscope config file|mesoSPIM_configuration_file]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
     * [[Set up initial ETL parameters|mesoSPIM_initial_ETL_parameters]]
 * **Sample Handling**

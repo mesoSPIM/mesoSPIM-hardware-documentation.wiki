@@ -36,7 +36,8 @@ sidepanel = 'FarmSimulator' # Demo
 laser = 'NI' # Demo
 ```
 
-### Configuration of National Instruments hardware
+### Configuration of the laser enable & intensity outputs
+
 ```python
 '''The laserdict contains the digital enable lines for the SOLE-6'''
 laserdict = {'405 nm': 'PXI6733/port0/line2',
