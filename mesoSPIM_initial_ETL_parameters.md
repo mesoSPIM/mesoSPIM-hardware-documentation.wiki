@@ -21,3 +21,17 @@ To achieve the thinnest possible lightsheet, the ETL parameters need to be set p
       6. Save the chosen parameters to the ETL config file. 
       7. Select the other light-sheet direction and repeat the procedure (starting at step 1)
    * Repeat the procedure for every wavelength and zoom setting available in your system.
+
+
+   ## Hints
+   If you find it hard to see the beam waist then one possibility is to reduce the scanner amplitude until the brighter turn-around stripe is visible. 
+   You will clearly see the beam waist with `Amp=0` enabled. 
+   In the following image the beam waist is at the right location
+   ![Excitation path](images/etl_params/turnaround_noscanning.JPG)
+
+   When changing amplitude of the ETL sweep you can monitor the turnaround stripe and optimise for the most uniform looking stripe.
+   This is what it looks like when incorrect:
+   ![Excitation path](images/etl_params/turnaround_scanningWrongAmp.JPG)
+
+   This is correct:
+   ![Excitation path](images/etl_params/turnaround_scanningRightAmp.JPG)
