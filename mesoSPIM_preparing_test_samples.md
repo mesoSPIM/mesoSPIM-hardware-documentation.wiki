@@ -5,7 +5,7 @@
 * prepare a 1% agarose solution 
 * prepare a dilution series of beads in agarose in test tubes, dissolve the beads while the agarose is still hot
 * use 10 ml syringes with cut-off tips to pour the agarose. Use the plunger to remove the agarose cylinders after curing
-* put the agarose cylinders in RIMS and equilibrate them in an imaging cuvette for at least 24h 
+* put the agarose cylinders in RIMS (prepared at an index of nD=1.45) and equilibrate them in an imaging cuvette for at least 24h 
 * bead samples can be kept for a long time at 4°C
 
 
