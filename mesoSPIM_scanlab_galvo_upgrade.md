@@ -46,7 +46,10 @@ The Scanlab mirror mounts are larger than the Thorlabs scanner mounts. This mean
 a slight rearrangement of the excitation path is necessary.
 
 ## Handling of scanners & mounts
-:warning: Some of the scanner mounts clamp the galvos very tightly, in this case, the gap can be widend by using a large screwdriver as a lever.
+:warning: Some of the scanner mounts clamp the galvos very tightly, in this case, the gap can be widend by using a large screwdriver as a lever. The wrenches used to adjust the height of optical tables by Newport can be used
+as well (see image below).
+
+![Using a wrench to rotate the scanner](images/scanlab_galvo_upgrade/IMG_20190718_113732_scaled.jpg)
 
 :warning: Be extra careful when installing and removing the galvo scanners from the mount to avoid scratching the mirrors. To remove the scanners from the mount, rotate the mirror vertically and
 gently slide out the scanner.
@@ -110,3 +113,23 @@ Use a water level to level the mirror mount.
 ## Excitation path alignment
 The remaining steps are similar to the [[standard excitation path alignment|mesoSPIM_excitation_path]].
 The following photos are for reference only.
+
+### Individual steps
+Using a 60 mm alignment target and an alignment collimator to adjust the galvo
+rotation.
+
+:warning: Make sure that the galvo is switched on and set to 0V before doing this step.
+![Adding the fold mirror mount](images/scanlab_galvo_upgrade/IMG_20190718_114501_scaled.jpg)
+
+Inserting the M4 fold mirror.
+
+![M4 Insertion](images/scanlab_galvo_upgrade/IMG_20190718_133450_scaled.jpg)
+
+Aligning M4 by adding an alignment collimator on the FLS40 rail.
+![M4 Adjustment](images/scanlab_galvo_upgrade/IMG_20190718_133943_scaled.jpg)
+
+Coarse M5 alignment
+![M5 alignment](images/scanlab_galvo_upgrade/IMG_20190718_135429_scaled.jpg)
+
+M3 alignemnt
+![M3 alignment](images/scanlab_galvo_upgrade/IMG_20190718_143058_scaled.jpg)
