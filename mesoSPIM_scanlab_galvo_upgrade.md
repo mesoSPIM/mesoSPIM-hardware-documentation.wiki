@@ -13,21 +13,20 @@ However, there are several challenges as well:
 
 
 ## Important notes
-:warning: The serial numbers of scanners and driver have to match. Galvo and driver
-are tuned together.
-:warning: The maximum galvo control voltage is +/- 4.8 V
+:warning: The serial numbers of scanners and driver have to match. Galvo and driver board are tuned together.
+
+:warning: The maximum galvo control voltage is +/- 4.8 V - do not exceed this range!
+
 :warning: Earlier versions of the mesoSPIM software did not allow setting of the
-galvo amplitude via the configuration file and defaulted the galvo amplitude to 6 V.
-**As this can damage the scanners: Please update the software to a version >0.1.2**
-g.
+galvo amplitude via the configuration file and defaulted the galvo amplitude to 6 V. **As this can damage the scanners: Please update the software to a version >0.1.2**
 
 
 ## Component overview
 ### Custom driver box & fan-cooled galvo mount
-![Modified GPS011](images\galvo_scanners\scanlab\scanlab-driver-and-scanner-mounted.jpg)
+![Modified GPS011](images/galvo_scanners/scanlab/scanlab-driver-and-scanner-mounted.jpg)
 
 ### Modified Thorlabs GPS011 with custom fan
-![Modified GPS011](images\galvo_scanners\scanlab\GPS011_with_custom_fan.jpg)
+![Modified GPS011](images/galvo_scanners/scanlab/GPS011_with_custom_fan.jpg)
 
 ## Necessary parts for the upgrade
 * 2x sets of:
@@ -47,7 +46,7 @@ The Scanlab mirror mounts are larger than the Thorlabs scanner mounts. This mean
 a slight rearrangement of the excitation path is necessary.
 
 ## Handling of scanners & mounts
-:warning: **TODO** Some of the scanner mounts - wrench, large screwdriver
+:warning: Some of the scanner mounts clamp the galvos very tightly, in this case, the gap can be widend by using a large screwdriver as a lever.
 
 :warning: Be extra careful when installing and removing the galvo scanners from the mount to avoid scratching the mirrors. To remove the scanners from the mount, rotate the mirror vertically and
 gently slide out the scanner.
