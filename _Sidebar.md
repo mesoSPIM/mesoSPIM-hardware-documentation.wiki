@@ -23,6 +23,7 @@
     * [[Preparing the ETL drivers|mesoSPIM_preparing_ETL_drivers]]
     * [[Preparing the zoom servo|mesoSPIM_preparing_zoom_servo]]
     * [[Preparing the galvo drivers|mesoSPIM_preparing_galvo_drivers]]
+    * [[Preparing the ScanLab galvo system|mesoSPIM_scanlab_hardware_driver]]
   * **Preparing the microscope optics**
     * [[Modifying the 50 mm excitation lenses|50mm_lens_modification]]
     * [[Gluing the 45 degree mirrors|gluing_45deg_mirrors]]
