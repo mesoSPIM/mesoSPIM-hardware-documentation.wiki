@@ -1,9 +1,4 @@
 # Preparing the mesoSPIM ScanLab galvo system
--> test.md
-[Documentation](http://emanual.robotis.com/docs/en/dxl/mx/mx-28/)
-
-
-
 
 - [Preparing the mesoSPIM ScanLab galvo system](#preparing-the-mesospim-scanlab-galvo-system)
     - [Overview Scanlab Galvo System](#overview-scanlab-galvo-system)
@@ -21,13 +16,9 @@
         - [Necessary parts and tools](#necessary-parts-and-tools-2)
         - [Test](#test)
 
-
-
 ## Overview Scanlab Galvo System
 
 ![All necessary components](images/galvo_scanners/scanlab/scanlab_owerview_300_t.png)
-
-
 
 ## Scanlab Driver Boxes
 ### Necessary parts and tools
@@ -37,14 +28,15 @@
 ### Mechanical
 
 #### Bottom Alu plate
-
+Needed for better stand and heatsink.
 Bottom Alu plate, 150 x 60 x 4mm, 3 x M3 thread, 2x 3mm holes for flat head screw
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20190322_171951.jpg)
 
 #### enclosure
 
+[enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)
+
 drilling and milling the schroff metal enclosure; leftside, frontside, rightside, backside, bottom
-drawings
 
 enclosure: tesa tape for closing enclosure holes for better air cirulation
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20190618_142153.jpg)
@@ -180,6 +172,8 @@ Driver; thorlabs cable to DB9 power plug
 ## Scanlab Galvo mount
 
 ### Necessary parts and tools
+tbd
+
 Galvo block and fan cooling aggregate with surface finish
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20190417_144741.jpg)  
 
@@ -202,6 +196,7 @@ Galvo unit with mount, fan and cables
 ## Scanlab Power supply (thorlabs GPS011)
 
 ### Necessary parts and tools
+tbd
 
 Position of Fan cutout and holes
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20181218_143953.jpg)
