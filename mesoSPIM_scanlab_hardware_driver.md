@@ -26,6 +26,7 @@
 * TBD xls list
 
 ### Mechanical
+#### drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)
 
 #### Bottom Alu plate
 Needed for better stand and heatsink.
@@ -34,9 +35,8 @@ Bottom Alu plate, 150 x 60 x 4mm, 3 x M3 thread, 2x 3mm holes for flat head scre
 
 #### enclosure
 
-[enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)
-
-drilling and milling the schroff metal enclosure; leftside, frontside, rightside, backside, bottom
+ToDo:
+drilling and milling the schroff metal enclosure; leftside, frontside, rightside, backside, bottom.
 
 enclosure: tesa tape for closing enclosure holes for better air cirulation
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20190618_142153.jpg)
