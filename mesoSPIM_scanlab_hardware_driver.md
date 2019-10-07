@@ -5,12 +5,12 @@
     - [Scanlab Driver Boxes](#scanlab-driver-boxes)
         - [Necessary parts and tools](#necessary-parts-and-tools)
         - [Mechanical](#mechanical)
-            - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings)
+            - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)]
             - [Bottom Alu plate](#bottom-alu-plate)
             - [enclosure](#enclosure)
         - [Driver Electronics](#driver-electronics)
             - [Elektronic PCB](#elektronic-pcb)
-                - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings-1)
+                - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)]
                 - [Necessary parts and tools](#necessary-parts-and-tools-1)
             - [Driver front panel](#driver-front-panel)
             - [Driver Electronics cable](#driver-electronics-cable)
