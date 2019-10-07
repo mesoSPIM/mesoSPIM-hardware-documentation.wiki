@@ -1,20 +1,6 @@
 # Preparing the mesoSPIM ScanLab galvo system
 
-- [Preparing the mesoSPIM ScanLab galvo system](#preparing-the-mesospim-scanlab-galvo-system)
-    - [Overview Scanlab Galvo System](#overview-scanlab-galvo-system)
-    - [Scanlab Driver Boxes](#scanlab-driver-boxes)
-        - [Necessary parts and tools](#necessary-parts-and-tools)
-        - [Mechanical](#mechanical)
-            - [Bottom Alu plate](#bottom-alu-plate)
-            - [enclosure](#enclosure)
-        - [Driver Electronics](#driver-electronics)
-            - [Driver front panel](#driver-front-panel)
-            - [Driver Electronics cable](#driver-electronics-cable)
-    - [Scanlab Galvo mount](#scanlab-galvo-mount)
-        - [Necessary parts and tools](#necessary-parts-and-tools-1)
-    - [Scanlab Power supply (thorlabs GPS011)](#scanlab-power-supply-thorlabs-gps011)
-        - [Necessary parts and tools](#necessary-parts-and-tools-2)
-        - [Test](#test)
+<!-- TOC -->autoauto- [Preparing the mesoSPIM ScanLab galvo system](#preparing-the-mesospim-scanlab-galvo-system)auto    - [Overview Scanlab Galvo System](#overview-scanlab-galvo-system)auto    - [Scanlab Driver Boxes](#scanlab-driver-boxes)auto        - [Necessary parts and tools](#necessary-parts-and-tools)auto        - [Mechanical](#mechanical)auto            - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings)auto            - [Bottom Alu plate](#bottom-alu-plate)auto            - [enclosure](#enclosure)auto        - [Driver Electronics](#driver-electronics)auto            - [Elektronic PCB](#elektronic-pcb)auto                - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings-1)auto                - [Necessary parts and tools](#necessary-parts-and-tools-1)auto            - [Driver front panel](#driver-front-panel)auto            - [Driver Electronics cable](#driver-electronics-cable)auto    - [Scanlab Galvo mount](#scanlab-galvo-mount)auto        - [Necessary parts and tools](#necessary-parts-and-tools-2)auto    - [Scanlab Power supply (thorlabs GPS011)](#scanlab-power-supply-thorlabs-gps011)auto        - [Necessary parts and tools](#necessary-parts-and-tools-3)auto        - [Test](#test)autoauto<!-- /TOC -->
 
 ## Overview Scanlab Galvo System
 
@@ -79,7 +65,31 @@ Driver enclosure bottom view, heat sink compound before mounting stand-plate
 Inside Box, all done
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20180810_090112.jpg)
 
-##### Driver front panel
+#### Elektronic PCB
+Version _4 is from 6.2008, first Batch. Version _v5 is the modified and untested version after first batch middle 2019.
+
+Order Info:
+Leiterplatte: D-sub-verlaengerung-Scanlab
+Kunde: 44007
+Format: Cadsoft Eagle 5.9
+Ausführung: 2 - Lagen - Durchkontaktiert
+Format: 97,47mm x 43,50mm = 0,42dm²
+Material: FR4 1.55mm 70μm Cu
+Oberfläche: HAL bleifrei
+Min. Leiterbahnbreite: 200μm
+Min. Bohrdurchmesser: 0.2mm
+Lötstopplack: Top + Bottom, grün
+Positionsdruck: Top, weiss
+E-Test: Ja
+10 pieces = Euro 106 + 19 shipping
+
+Shipping time 7-10 days.
+##### drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)
+
+##### Necessary parts and tools
+tbd
+
+#### Driver front panel
 
 front panel overview
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20190417_105116.jpg)
@@ -158,7 +168,7 @@ Driver fan; cable length, resistor, pin header
 
 Do not forget to mount the Finger-Guard
 
-##### Driver Electronics cable
+#### Driver Electronics cable
 Driver; prepairing Power cable from thorlabs
 ![All necessary components](images/galvo_scanners/scanlab/IMG_20190415_092453.jpg)
 
