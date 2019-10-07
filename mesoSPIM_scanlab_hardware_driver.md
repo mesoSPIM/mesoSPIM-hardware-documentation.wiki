@@ -1,6 +1,24 @@
 # Preparing the mesoSPIM ScanLab galvo system
 
-<!-- TOC -->autoauto- [Preparing the mesoSPIM ScanLab galvo system](#preparing-the-mesospim-scanlab-galvo-system)auto    - [Overview Scanlab Galvo System](#overview-scanlab-galvo-system)auto    - [Scanlab Driver Boxes](#scanlab-driver-boxes)auto        - [Necessary parts and tools](#necessary-parts-and-tools)auto        - [Mechanical](#mechanical)auto            - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings)auto            - [Bottom Alu plate](#bottom-alu-plate)auto            - [enclosure](#enclosure)auto        - [Driver Electronics](#driver-electronics)auto            - [Elektronic PCB](#elektronic-pcb)auto                - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings-1)auto                - [Necessary parts and tools](#necessary-parts-and-tools-1)auto            - [Driver front panel](#driver-front-panel)auto            - [Driver Electronics cable](#driver-electronics-cable)auto    - [Scanlab Galvo mount](#scanlab-galvo-mount)auto        - [Necessary parts and tools](#necessary-parts-and-tools-2)auto    - [Scanlab Power supply (thorlabs GPS011)](#scanlab-power-supply-thorlabs-gps011)auto        - [Necessary parts and tools](#necessary-parts-and-tools-3)auto        - [Test](#test)autoauto<!-- /TOC -->
+- [Preparing the mesoSPIM ScanLab galvo system](#preparing-the-mesospim-scanlab-galvo-system)
+    - [Overview Scanlab Galvo System](#overview-scanlab-galvo-system)
+    - [Scanlab Driver Boxes](#scanlab-driver-boxes)
+        - [Necessary parts and tools](#necessary-parts-and-tools)
+        - [Mechanical](#mechanical)
+            - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings)
+            - [Bottom Alu plate](#bottom-alu-plate)
+            - [enclosure](#enclosure)
+        - [Driver Electronics](#driver-electronics)
+            - [Elektronic PCB](#elektronic-pcb)
+                - [drawing file folder: [enclosure drawings](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/scanlab_galvo_upgrade/drawings)](#drawing-file-folder-enclosure-drawingshttpsgithubcommesospimmesospim-hardware-documentationtreemasterscanlab_galvo_upgradedrawings-1)
+                - [Necessary parts and tools](#necessary-parts-and-tools-1)
+            - [Driver front panel](#driver-front-panel)
+            - [Driver Electronics cable](#driver-electronics-cable)
+    - [Scanlab Galvo mount](#scanlab-galvo-mount)
+        - [Necessary parts and tools](#necessary-parts-and-tools-2)
+    - [Scanlab Power supply (thorlabs GPS011)](#scanlab-power-supply-thorlabs-gps011)
+        - [Necessary parts and tools](#necessary-parts-and-tools-3)
+        - [Test](#test)
 
 ## Overview Scanlab Galvo System
 
