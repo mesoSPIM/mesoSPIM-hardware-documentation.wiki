@@ -21,6 +21,8 @@ Before proceeding, double-check polarity of the power with a multi-meter!
 Double-check the cable orientation with respect to the socket's position on the servo: the socket on the far side of that shown in the image has ground on the shaft side!
 Even if you have the adaptor shown  in the image, you may need to reverse D+ / D- (which go to A / B) in order to get a connection. 
 No Ground needed on data wires. 
+NOTE: you might need to wire the *data* wires the opposite way to that shown in the diagram. 
+Do this if the connection fails. 
 
 ####  1. USB-COM Adaptor
 ![All necessary components](images/robotis_servo/IMG_20180425_155622_1024.jpg)
