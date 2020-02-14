@@ -28,7 +28,7 @@ plastic mounting tray or into a petri dish. Use a scalpel or a knife to remove t
 
 #### Cleaning cuvettes
 The inside of the cuvette is in contact with refractive index matching solution (RIMS) based on water, the outside of the cuvette is in contact with
-an immersion oil ([Cargille 50350](http://www.cargille.com/specimmerliq.shtml)). Cargille 50350 is not easy to clean, has the tendency to creep and tends to form a white precipitate when mixed with some organic solvents (e.g. Isopropanol). Therefore, the inside can be cleaned with Isopropanol or Ethanol, repeated rinsing with hot water leads to good results on the outside.
+an immersion oil ([Cargille 50350](https://www.cargille.com/matching-liquids/)). Cargille 50350 is not easy to clean, has the tendency to creep and tends to form a white precipitate when mixed with some organic solvents (e.g. Isopropanol). Therefore, the inside can be cleaned with Isopropanol or Ethanol, repeated rinsing with hot water leads to good results on the outside.
 
 #### Tips and tricks
 * please avoid glue residuals on the cuvette walls as they tend to be hard to remove
