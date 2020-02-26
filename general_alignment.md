@@ -59,7 +59,9 @@ The collimator is built out of SM1 lens tubes (SM1L20, SM1V10, SM1T1, SM1T2) wit
 ### Shear plates / shearing interferometers
 To collimate a monochromatic laser beam without sending it across the room and measuring its diameter on the wall, a shearing interferometer is extremely helpful. Using it, the collimation state of a beam can be inferred form the rotation of a fringe pattern or offset of two fringe patterns against each other. They are produced by various manufacturers, including [Thorlabs](https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=2970) and are very compact, thus allowing collimation checks in part of the setup that would be hard to reach otherwise.
 
-Please familiarize yourself with the function of shearing interferometers [here](https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=2970).
+Please familiarize yourself with the function of shearing interferometers [here](https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=2970). There is also a Youtube video describing shear plates and how to use them for beam collimation.
+
+[![7 - Collimating a Beam](https://img.youtube.com/vi/Z7Q17-ctQVQ/0.jpg)](https://www.youtube.com/watch?v=Z7Q17-ctQVQ)
 
 Example of a shearing interferometer cube (Mirage-Mirage) attached to a cage system. The beam is currently not collimated (different spatial frequency on both sides of the dark line between the fringe patterns).
 ![Shear plate](images/general_alignment/IMG_7459_cropped_scaled.jpg)
