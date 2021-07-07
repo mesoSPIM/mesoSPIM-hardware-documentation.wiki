@@ -4,4 +4,5 @@ Samples that are used frequently can be stored in immersion cuvettes. The cuvett
 [Inventor .ipt](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/inventor_files/CuvetteRack-250x144.ipt), 
 [drawing .pdf](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/blob/master/mesoSPIM_V5/drawings/CuvetteRack-250x144.pdf).
 
-![Cuvette rack](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation.wiki/images/sample_storage/cuvette_rack_250x144.jpg)
+![Excitation arm overview](images/optical_design/excitation_path_simple_overview.jpg)
+![Cuvette rack](/images/sample_storage/cuvette_rack_250x144.jpg)
