@@ -13,20 +13,25 @@ In the ideal case, the tilt is clean (i.e. the pivot point of the light-sheet in
   point moves - one reason being that the high-index medium inside the sample
 chamber induces refraction of the excitation light-sheet which shifts the pivot point.
 
+### Alignment jig
+We recommend a simple alignment jig made of thin transparent plastic foil immersed in a RIMs solution (eg Cargille oil) inside a small cuvette. The lightsheet hitting the foil produces some scattered light, which can be easily seen as a bright vertical line on the image (with `empty` filterwheel position). 
+
+![Alignment jig](images/general_alignment/alignment-jig.png)
+
+Mismatch between left and right lightsheet is clearly visible by the offset between the two lines on the camera image. Moving the alignment jig left-right allows you to probe alignment across the entire FOV. 
+
+
 ### Co-alignment of both light-sheets
-* use a test sample that is very transparent and very homogenous in index
-  - e.g. [beads in agarose](mesoSPIM_preparing_test_samples)
+* use a test sample that is very transparent and homogenous (**not** your biological sample)
+  - general alignment: use the alignment jig above. This allows relatively quick alignment, accurate up to about 20 micrometers across the FOV.
+  - ultra-fine alignment: [beads in agarose](mesoSPIM_preparing_test_samples). Using beads can be tricky if lightsheets are misaligned by more than a few microns,
 * pick one side as master and align the other side relative to it
   - in the mesoSPIM-control software, go to the alignment tab and click "Run lightsheet switching mode"
   - the microscope will now switch the shutter between images
   - using the alignment screw on M5 that is closest to L4, adjust both the tilt and offset of the lightsheet till both light-sheets overlap in the center of the image
   - using the linear stage, adjust the tilt of the light-sheet till both light-sheets overlap at the edges of the image
-  - usually, several iterations of the last two steps are necessary
-* The lightsheet switching mode may be hard to do if you are fairly far out of alignment. In this case:
-  - choose one side as the reference and search in Z until you find a bead pattern that is easy to recognise
-  - ensure you are in focus so beads are as small as possible
-  - switch to the other sheet with the joystick and search of that pattern
-  - guide yourself by making adjustments that bring beads into focus. i.e. so that they become smaller
+  - move the alignment jig left/right across the FOV to probe center and edges of the field.
+  - usually, several iterations of the last 3 steps are necessary
 * If you are *very* far out of alignment:
   - remove the immersion cuvette
   - put rods through the 60 mm cage plates from one excitation path to the other
