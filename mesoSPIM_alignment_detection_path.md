@@ -21,4 +21,17 @@ The detection path might require two types of alignment:
 * You may find that tightening the clamp for the vertical alignment causes the camera angle to change and the alignment to alter. You either need to compensate for that before tightening or leave the clamp a little looser.
 * A lateral shift of 50 - 100 µm (approximately the size of a single dot on the grid pattern) is usually the optimum. Some MVX-10 zoom bodies show a "spiraling" movement of the optical axis when the zoom is changed -- if this becomes apparent, it cannot be compensated with this alignment procedure. 
 
-## Alignment of the imaging cuvette
+## Alignment of the outer cuvette
+The wall of outer cuvette facing detection objective must be orthogonal to the detection optical axis. 
+Misalignment of the outer cuvette can introduce astigmatism in the images.
+
+### Optical method
+To do the alignment you will need a Thorlabs [R2L2S3P2](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=7501) or similar distortion target. Put a drop of immersion liquid on the cuvette wall to make it wet, and press the target against it. It will stick thanks to surface tension of the thin layer of immersion liquid.
+
+![Alignment with distortion target](images/general_alignment/outer-cuvette-align.png)
+
+Make an even illumination on the background (user side), e.g. by using a bright lamp and a paper sheet. Image the target at various zooms, and adjust tip and rotation of the cuvetter until all edges of the target are equally in focus. 
+
+
+### Mechanical method
+If you do not have a distortion target, you can bring the objective so close to the cuvette that they touch (with a very small gap), and adjust the cuvette tilt and rotation to make the gap uniform, using a sheet of thin paper as a probe. This gives extremely fine alignment, because it measures the gap (~100 micron, paper thickness) across a very large field, 45 mm (size of the cuvette wall). However, this method assumes that objective rim is smooth and orthogonal to the optical axis.

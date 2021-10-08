@@ -24,7 +24,7 @@ Mismatch between left and right lightsheet is clearly visible by the offset betw
 ### Co-alignment of both light-sheets
 * use a test sample that is very transparent and homogenous (**not** your biological sample)
   - general alignment: use the alignment jig above. This allows relatively quick alignment, accurate up to about 20 micrometers across the FOV.
-  - ultra-fine alignment: [beads in agarose](mesoSPIM_preparing_test_samples). Using beads can be tricky if lightsheets are misaligned by more than a few microns,
+  - ultra-fine alignment: [beads in agarose](mesoSPIM_preparing_test_samples). Using beads can be tricky if lightsheets are misaligned by more than a few microns.
 * pick one side as master and align the other side relative to it
   - in the mesoSPIM-control software, go to the alignment tab and click "Run lightsheet switching mode"
   - the microscope will now switch the shutter between images
