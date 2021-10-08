@@ -30,8 +30,8 @@ To do the alignment you will need a Thorlabs [R2L2S3P2](https://www.thorlabs.com
 
 ![Alignment with distortion target](images/general_alignment/outer-cuvette-align.png)
 
-Make an even illumination on the background (user side), e.g. by using a bright lamp and a paper sheet. Image the target at various zooms, and adjust tip and rotation of the cuvetter until all edges of the target are equally in focus. 
+Make an even illumination on the background (user side), e.g. by using a bright lamp and a paper sheet. Image the target at various zooms, and adjust tip and rotation of the cuvett until all edges of the target are equally in focus across the entire FOV. 
 
 
 ### Mechanical method
-If you do not have a distortion target, you can bring the objective so close to the cuvette that they touch (with a very small gap), and adjust the cuvette tilt and rotation to make the gap uniform, using a sheet of thin paper as a probe. This gives extremely fine alignment, because it measures the gap (~100 micron, paper thickness) across a very large field, 45 mm (size of the cuvette wall). However, this method assumes that objective rim is smooth and orthogonal to the optical axis.
+If you do not have a distortion target, you can bring the objective so close to the cuvette that they touch (with a very small gap), and make the gap uniform by sliding in a piece of paper and adjusting the cuvette tilt and rotation. This gives extremely fine alignment, because it measures the gap (~100 micron, paper thickness) across a very large field, 45 mm (size of the cuvette wall). However, this method assumes that objective rim is smooth and orthogonal to the optical axis.
