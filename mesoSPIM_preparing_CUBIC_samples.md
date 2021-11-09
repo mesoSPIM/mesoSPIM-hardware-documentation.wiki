@@ -11,7 +11,7 @@ This is the latest version of CUBIC with higher RI (1.52) and thus better index 
 The outer cuvette can be filled with the same oil as the inner cuvette (RI 1.52).
 
 ### Using inner cuvette
-Sample can be glued to a weight (similar to [CLARITY](mesoSPIM_preparing_CLARITY_samples.md) mounting), this will make it stable inside the cuvette and prevent floating.
+Sample can be glued to a weight (similar to [CLARITY](mesoSPIM_preparing_CLARITY_samples) mounting), this will make it stable inside the cuvette and prevent floating.
 
 #### Cleaning
 The inside of the cuvette can be cleaned with hot soapy water and rinsed with distilled H20.
