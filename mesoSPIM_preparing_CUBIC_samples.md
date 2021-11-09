@@ -6,18 +6,18 @@ Samples cleared using CUBIC can be mounted a) inside a small cuvette, b) held by
 ### CUBIC-X2
 This is an earlier version of CUBIC with lower RI (1.47), which makes it similar to CLARITY. The inner cuvette material should be quartz (RI=1.46). The cuvette can be filled with CUBIC-X2, [M3292](https://www.tcichemicals.com/CH/en/p/M3292) mounting oil from TCI, or suitable mineral oil (e.g. [M8410](https://www.sigmaaldrich.com/CH/de/product/sigma/m8410) from Sigma-Aldrich, RI 1.47). The outer cuvette can be filled with M3292 or mineral oil, but not with CUBIC-X2, because the latter will evaporate, changing its RI and making residue.
 
-#### CUBIC-R+
-This is the latest version of CUBIC with higher RI (1.52) and thus better index matching for most biological tissues. The inner cuvvette (if used) should be made of optical glass (RI 1.52), the cuvette can be filled with CUBIC-R+, [M3294](https://www.tcichemicals.com/CH/en/p/M3294) mounting oil from TCI, or ~3:2 mix of HIVAC F-4 (RI 1.55) and mineral oil (Sigma-Aldrich, M8410, RI 1.47) (Matsumoto et al, 2019). 
-The outer cuvette can be filled with one of the aforementioned oils (RI 1.52).
+### CUBIC-R+
+This is the latest version of CUBIC with higher RI (1.52) and thus better index matching for most biological tissues. The inner cuvette (if used) should be made of optical glass (RI 1.52) and filled with CUBIC-R+, [M3294](https://www.tcichemicals.com/CH/en/p/M3294) mounting oil from TCI, or ~3:2 mix of HIVAC F-4 (RI 1.55) : mineral oil (Sigma-Aldrich, M8410, RI 1.47) (Matsumoto et al, 2019). 
+The outer cuvette can be filled with the same oil as the inner cuvette (RI 1.52).
 
-#### Cleaning cuvettes
+### Cleaning cuvettes
 The inside of the cuvette can be cleaned with hot soapy water and rinsed with distilled H20.
 
-#### Mounting with a clamp
+### Mounting with a clamp
 If the sample is sufficiently stiff, it can be also imaged without the inner cuvette, by using a clamp similar to iDISCO samples and dipping it directly into the outer cuvette filled with matching oil, e.g. [M3294](https://www.tcichemicals.com/CH/en/p/M3294) from TCI for CUBIC-R+.
 
-#### Gluing to a sample holder
-CUBIC samples can also be glued to a sample holder using cyancrylate glue.
+### Gluing to a sample holder
+CUBIC samples can also be glued to a sample holder using cyanoacrylate glue.
 
-#### Mounting in agarose block
+### Mounting in agarose block
 Soft CUBIC samples can be mounted in agarose block to mechanical stability, check video at [CUBIC website](http://cubic.riken.jp/)
