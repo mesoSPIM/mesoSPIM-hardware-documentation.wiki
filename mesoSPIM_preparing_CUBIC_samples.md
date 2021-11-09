@@ -13,8 +13,6 @@ The outer cuvette can be filled with the same oil as the inner cuvette (RI 1.52)
 ### Using inner cuvette
 Sample can be glued to a weight (similar to [CLARITY](mesoSPIM_preparing_CLARITY_samples) mounting), this will make it stable inside the cuvette and prevent floating.
 
-#### Cleaning
-The inside of the cuvette can be cleaned with hot soapy water and rinsed with distilled H20.
 
 ### Mounting with a clamp
 If the sample is sufficiently stiff, it can be also imaged without the inner cuvette, by using a clamp similar to iDISCO samples and dipping it directly into the outer cuvette filled with matching oil, e.g. [M3294](https://www.tcichemicals.com/CH/en/p/M3294) from TCI for CUBIC-R+.
@@ -24,3 +22,6 @@ CUBIC samples can also be glued to a sample holder using cyanoacrylate glue.
 
 ### Mounting in agarose block
 Soft CUBIC samples can be mounted in agarose block to mechanical stability, check video at [CUBIC website](http://cubic.riken.jp/)
+
+### Cleaning
+The cuvettes and holders can be cleaned with hot soapy water and rinsed with distilled water.
