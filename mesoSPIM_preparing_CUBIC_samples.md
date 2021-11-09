@@ -10,7 +10,10 @@ This is an earlier version of CUBIC with lower RI (1.47), which makes it similar
 This is the latest version of CUBIC with higher RI (1.52) and thus better index matching for most biological tissues. The inner cuvette (if used) should be made of optical glass (RI 1.52) and filled with CUBIC-R+, [M3294](https://www.tcichemicals.com/CH/en/p/M3294) mounting oil from TCI, or ~3:2 mix of HIVAC F-4 (RI 1.55) : mineral oil (Sigma-Aldrich, M8410, RI 1.47) (Matsumoto et al, 2019). 
 The outer cuvette can be filled with the same oil as the inner cuvette (RI 1.52).
 
-### Cleaning cuvettes
+### Using inner cuvette
+Sample can be glued to a weight (similar to [CLARITY](mesoSPIM_preparing_CLARITY_samples.md) mounting), this will make it stable inside the cuvette and prevent floating.
+
+#### Cleaning
 The inside of the cuvette can be cleaned with hot soapy water and rinsed with distilled H20.
 
 ### Mounting with a clamp
