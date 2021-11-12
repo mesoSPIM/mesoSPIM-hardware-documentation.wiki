@@ -4,7 +4,7 @@ Samples cleared using CUBIC can be mounted a) inside a small cuvette, b) held by
 (Images coming soon)
 
 ### CUBIC-R+
-This is the latest version of CUBIC with higher RI (1.52) and thus better index matching for most biological tissues. The inner cuvette (if used) should be made of optical glass (RI 1.52) and filled with CUBIC-R+, [M3294](https://www.tcichemicals.com/CH/en/p/M3294) mounting oil from TCI, or ~3:2 mix of HIVAC F-4 (RI 1.55) : mineral oil (Sigma-Aldrich, M8410, RI 1.47) (Matsumoto et al, 2019). 
+This is the latest version of CUBIC with higher RI (1.52) and thus better index matching for most biological tissues. The inner cuvette (if used) should be made of optical glass (RI 1.52) and filled with CUBIC-R+, [M3294](https://www.tcichemicals.com/CH/en/p/M3294) mounting oil from TCI, or ~3:2 mix of HIVAC F-4 (RI 1.55) : mineral oil (Sigma-Aldrich, M8410, RI 1.47) [Matsumoto et al, 2019](https://doi.org/10.1038/s41596-019-0240-9). 
 The outer cuvette can be filled with the same oil as the inner cuvette (RI 1.52).
 
 ### CUBIC-X
@@ -21,7 +21,7 @@ If the sample is sufficiently stiff, it can be also imaged directly, without the
 CUBIC samples can be glued to a sample holder using cyanoacrylate glue.
 
 ### Mounting in agarose block
-Soft CUBIC samples can be mounted in agarose block to mechanical stability and long-term presevration, check video at [CUBIC website](http://cubic.riken.jp/) and [Matsumoto et al, 2019](https://doi.org/10.1038/s41596-019-0240-9).
+Soft CUBIC samples can be mounted in agarose block to mechanical stability and long-term preservation, check video at [CUBIC website](http://cubic.riken.jp/) and in [Matsumoto et al, 2019](https://doi.org/10.1038/s41596-019-0240-9).
 
 ### Cleaning
 The cuvettes and holders can be cleaned with hot soapy water and rinsed with distilled water.
