@@ -20,7 +20,7 @@ CUBIC samples can be mounted in agarose block to mechanical stability and long-t
 
 
 #### Clamp design files
-The clamp can be 3D printed from our design files ([IPT](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5/inventor_files/), [STL](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5/stl_files/), [STP](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5/stp_files/)). We use industrial SLS printer and PA12 (polyamide, nylon) for high-resolution printing of teeth and other small features.
+The clamp can be 3D printed from our design files ([IPT](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5/inventor_files/sample-clamp), [STL](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5/stl_files/sample-clamp), [STP](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5/stp_files/sample-clamp)). We use industrial SLS printer and PA12 (polyamide, nylon) for high-resolution printing of teeth and other small features.
  
 ### Gluing 
 Sample can be also glued to a weight (similar to [CLARITY](mesoSPIM_preparing_CLARITY_samples) mounting) with cyanoacrylate glue. This will make it stable inside the cuvette and prevent floating, but the glue can damage parts of the sample.
