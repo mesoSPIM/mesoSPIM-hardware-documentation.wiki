@@ -14,7 +14,7 @@ If the sample is sufficiently stiff, or mounted inside an agarose block (see bel
 ![Clamp empty](images/sample_handling/clamp-2cols.jpg)
 
 #### In agarose block
-CUBIC samples can be mounted in agarose block to mechanical stability and long-term preservation, check video at [CUBIC website](http://cubic.riken.jp/) and in [Matsumoto et al, 2019](https://doi.org/10.1038/s41596-019-0240-9).
+CUBIC samples can be mounted in agarose block to mechanical stability and long-term preservation, check video at [CUBIC website](http://cubic.riken.jp/) and in [Matsumoto et al, 2019](https://doi.org/10.1038/s41596-019-0240-9). The agarose block is then dipped into the immersion cuvette with matching oil for imaging.
 
 ![CUBIC with clamp](images/sample_handling/cubic-in-clamp.jpg)
 
