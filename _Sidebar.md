@@ -50,6 +50,7 @@
     * [[Set up a microscope config file|mesoSPIM_configuration_file]]
     * [[Light-sheet co-alignment|mesoSPIM_coalignment]]
     * [[Set up initial ETL parameters|mesoSPIM_initial_ETL_parameters]]
+    * [[Setting-up-lasers-with-the-GUI]]
 * **Sample Handling**
   * [[Overview|mesoSPIM_sample_handling]]
   * [[Preparing 3D-printed cuvette holders|mesoSPIM_preparing_10x20_cuvette_holders]]
