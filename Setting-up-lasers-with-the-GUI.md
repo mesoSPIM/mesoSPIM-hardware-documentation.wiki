@@ -1,0 +1,1 @@
+Setting up lasers to ease power up and equalise power
