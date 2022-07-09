@@ -1,5 +1,7 @@
 ## Final steps
 
+☝️ You need to set the ThorLabs shutter controllers to run on TTL input mode: after turning on the shutter controller, press ENABLE butting for several seconds until the status LED blinks. Repeat this every time the shutter was turned off or the whole system was shut down, this is a common 'gotcha' point.
+
 ### Testing the scanned beam
 ![Excitation path](images/excitation_path/IMG_6235_scaled.jpg)
 Apply a 99 or 199 Hz 5 V signal to the galvo scanners and check if
