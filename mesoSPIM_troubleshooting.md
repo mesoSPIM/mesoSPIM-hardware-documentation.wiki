@@ -12,7 +12,7 @@ Also: you adjusted the histogram parameters to match the pixel values, but the i
 
 **Possible reasons:** Ludl filter wheel has its shutter closed; the filter position is incorrect; the assigned COM-port is incorrect and communication fails.
 
-👉 Check if the Ludl filter wheel shutter is open (flip the shutter switches on its controller). Check if filter is actually moving when changed in mesoSPIM software. Check for COM-port errors in the mesoSPIM console. Compare COM ports in Windows Device manager with the port assigned to filter wheel in the mesoSPIM config file, and change the config file if necessary.
+:point_right: Check if the Ludl filter wheel shutter is open (flip the shutter switches on its controller). Check if filter is actually moving when changed in mesoSPIM software. Check for COM-port errors in the mesoSPIM console. Compare COM ports in Windows Device manager with the port assigned to filter wheel in the mesoSPIM config file, and change the config file if necessary.
 
 
 ## Further possible problems
