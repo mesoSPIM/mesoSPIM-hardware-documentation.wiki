@@ -1,8 +1,7 @@
 To make the system as easy to start up as possible you should use the laser manufacturer's GUI. 
-The following instructions are based on the Toptica laser launches, but hopefully other units are similar. 
+The following instructions are based on configuration with two Toptica laser combiners (one per arm), but other models are similar. 
 
-
-### Setting up the lasers for turn-key operation ###
+### Setting up Toptica lasers for turn-key operation ###
 So the following so that the units require only turning the key to be ready for use :
 1. Start the laser GUI and connect to the laser.
 2. Right-click on the laser GUI icon and start a second instance of the GUI. 
@@ -25,3 +24,7 @@ If image intensity changes obviously (use also the histogram to verify this) the
 3. Turn down the power slider in the manufacturer's GUI until the power level matches that of the dimmer laser. 
 4. Repeat for all laser lines. 
 5. Save the settings in the GUI. 
+
+On Toptica lasers, analog line 1 is the longest wavelength and line 4 is the shortest wavelength.
+
+:point_up: Use BNC T-connectors to split each analog output line to both lasers.

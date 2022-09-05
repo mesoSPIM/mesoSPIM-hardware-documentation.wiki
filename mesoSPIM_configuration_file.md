@@ -3,7 +3,8 @@
 At startup, [mesoSPIM-control](https://github.com/mesoSPIM/mesoSPIM-control)
 prompts users for a configuration file. The configuration file is a python
 file in which most parameters are represented in the form of dictonaries.
-Example config files can be found [here](https://github.com/mesoSPIM/mesoSPIM-control/tree/master/mesoSPIM/config)
+Example config files can be found [here](https://github.com/mesoSPIM/mesoSPIM-control/tree/master/mesoSPIM/config). 
+Start with demo file to make sure installation is successful and all libraries are installed.
 
 ## Step-by-step guide
 
@@ -25,9 +26,9 @@ acquisition_hardware = {'master_trigger_out_line' : 'PXI6259/port0/line1',
 ```
 Adapt this section according to your device configuration.
 
-:warning: The device names (i.e. `PXI6259` and `PXI6733`) have to match your device designations in NI MAX.
+:warning: The device names (i.e. `PXI6259` and `PXI6733`) have to match your device designations in NI MAX. You can rename your DAQ devices in NI MAX to match the names in the config file.
 
-:warning: The master trigger line `PXI6259/port0/line1` needs to wired to `/PXI6259/PFI0` for the triggering of both camera and mesoSPIM waveforms.  
+:warning: The `master_trigger_out_line` needs to wired to `/PXI6259/PFI0` for the triggering of both camera and ETL/galvo waveforms.  At time of writing that means the master trigger out is assumed `PXI6259/port0/line1`.
 
 ### Joystick and laser config
 ```python
