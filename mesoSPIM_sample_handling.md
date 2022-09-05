@@ -24,7 +24,7 @@ screws and 3D-printed parts for this purpose - these tend to be very resistant.
 ![Sample holders - first-gen](images/sample_handling/IMG_7838_scaled.jpg)
 
 ### Second-generation holders 
-(left to right): two universal cuvette holders for 10x20 and 10x10 cuvettes (3D printed, single-piece, compliant mechanism), large sample clamp (3D printed, 2-piece, black stained), medium sample clamp (3D printed, 2-piece, white, BABB/DBE compatible), small sample clamp (3D printed, 2-piece, black stained). All holders are mounted with M4 screw and KB25/M kinematic base (not shown for clamps on the right).
+(left to right): two universal cuvette holders for 10x20mm and 10x10mm cuvettes (3D printed, single-piece, compliant mechanism), large sample clamp (3D printed, 2-piece, black stained), medium sample clamp (3D printed, 2-piece, white, BABB/DBE compatible), small sample clamp (3D printed, 2-piece, black stained). All holders are mounted with M4 screw and KB25/M kinematic base (not shown for clamps on the right).
 
 ![Sample holders - second-gen](images/sample_handling/sample-mounts-2022.08.png)
 
