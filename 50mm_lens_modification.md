@@ -8,7 +8,7 @@ The mesoSPIM uses two "hacked" 50 mm consumer DSLR lenses in the excitation path
 * small pliers
 * boxes for keeping screws
 * adjustable spanner wrench (e.g. Thorlabs [SPW801](https://www.thorlabs.de/thorproduct.cfm?partnumber=SPW801))
-* lathe
+* lathe (optional)
 
 # Step-by-step guide
 ## 1. Place lenses side-by-side
@@ -55,6 +55,8 @@ The front lens is held in place by a plastic retaining ring that can be removed 
 **After removing the retaining ring, do not place the camera lens upside-down** as the front lens will fall out.
 
 The ring is then shortened using a lathe to **a thickness of 9 mm** on the side opposite the external thread up to the level where the ring gets wider / the black cover sticker used to be. This allows a scan mirror to be placed as close as possible to the front lens.
+
+If you don't have lathe, you can shorten the ring with heavy-duty scissors, the plastic is relatively soft.
 
 ![alt text](images/50mm_lens_modification/7121_cropped_scaled.jpg)
 The retaining ring can be removed with an adjustable spanner wrench
