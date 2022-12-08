@@ -9,6 +9,7 @@
 |**Hamamatsu Orca 4.0v3**| 13.312 x 13.312, diag. 18.8 | 2048 x 2048 | 6.5 | 4.2 MP | Use the version with PCIe frame grabber, not the USB3 (the latter is too slow) |
 |**Hamamatsu Orca Fusion** | 14.976 x 14.976, diag. 21.2  | 2304 x 2304 | 6.5 | 5.3 MP | Use CoaXPress frame grabber version, NOT the USB3. |
 |**Teledyne Photometrix Kinetix** | 20.8 x 20.8, diag. 29.4 | 3200 x 3200 | 6.5 | 10.2 MP | Currently being tested. |
+|**Teledyne Photometrix Prime BSI** | 13.312 x 13.312, diag. 18.8 | 2048 x 2048 | 6.5 | 4.2 MP |  |
 |**Teledyne Photometrix Iris 15** | 21.49 x 12.61, diag. 24.9 | 5056 x 2960 | 4.25 | 15 MP | High resolution across entire FOV only with mesoSPIM-2.0 (Benchtop) high-FOV detection objectives. |
 
 ## Stages/controllers
