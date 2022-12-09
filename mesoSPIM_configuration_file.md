@@ -11,7 +11,7 @@ Start with demo file to make sure installation is successful and all libraries a
 ### General configuration of National Instruments hardware
 `PXI6733` is responsible for the lasers, `PXI6259` is responsible for the shutters, ETL waveforms and galvo waveforms. If you use up to 4 lasers, all these waveforms can be controlled with a single `PXI6733` board, see [example](https://github.com/mesoSPIM/mesoSPIM-control/blob/master/mesoSPIM/config/examples/config_benchtop_HIFO-J90.py).
 
-
+Configuration of a system with 6 laser lines:
 ```python
 acquisition_hardware = {'master_trigger_out_line' : 'PXI6259/port0/line1',
                         'camera_trigger_source' : '/PXI6259/PFI0',
