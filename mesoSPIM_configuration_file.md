@@ -27,6 +27,10 @@ Adapt this section according to your device configuration.
 
 :warning: The `master_trigger_out_line` needs to wired to `/PXI6259/PFI0` for the triggering of both camera and ETL/galvo waveforms.  At time of writing that means the master trigger out is assumed `PXI6259/port0/line1`.
 
+The camera trigger cable (**Trigger In** for camera) must be connected to the `'camera_trigger_out_line' : '/PXI6259/ctr0'` terminal, which is marked as **CTR 0 out** or **PFI 12 / PI 2.4** on your BNC-2110 connector block (depending on the block model), in **TRIGGER/COUNTER** section.
+
+![image](https://user-images.githubusercontent.com/10835134/214076309-b9ede24c-0f58-412e-a4e4-5f57831044b8.png)
+
 ### Joystick and laser config
 ```python
 sidepanel = 'Demo' # 'Demo' or 'FarmSimulator'
