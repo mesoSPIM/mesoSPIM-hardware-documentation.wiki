@@ -66,3 +66,6 @@
   - [[Stage wobble in mesoSPIM V4 setups|mesoSPIM_V4_stage_wobble]]
   - [[Polishing fibers|mesoSPIM_polishing_fibers]]
   - [[Image stripes caused by the galvo|mesoSPIM_galvo_stripes]]
+* **Upgrades and custom variants**
+  - [[MDIBL mesoSPIM: Kinetix and Lavision objectives|mdibl_overview]]
+    * [[Filterwheel|mdibl_filterwheel]]
