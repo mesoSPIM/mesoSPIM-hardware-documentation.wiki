@@ -8,9 +8,11 @@ was upgraded with a special detection path:
 * Olympus SWTLU-C tube lens [(sold by Edmund optics)](https://www.edmundoptics.com/p/olympus-wide-field-tube-lens-180mm-focal-length/34693/)
 * [Teledyne Photometrics Kinetix](https://www.photometrics.com/products/kinetix-family/kinetix) camera with 3200 x 3200 pixels
 
+![MDIBL mesoSPIM Overview](images/mdibl/mdibl_mesoSPIM_overview.jpg)
+
 ### Day-to-day operation
 Using this mesoSPIM variant is similar to other mesoSPIM versions running mesoSPIM-control. However, there are some 
-differences in day-to-day operation outlined in a [wiki page](mdibl_operation)
+differences in day-to-day operation outlined in a [wiki page](mdibl_operation).
 
 ### Concept / key differences to standard mesoSPIM V5 setups
 * The Lavision objectives are specifically designed as dipping lenses for organic solvents. The way the correction collar on 

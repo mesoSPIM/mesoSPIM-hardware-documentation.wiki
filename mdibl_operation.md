@@ -18,9 +18,11 @@ avoid excessive bleaching of the sample.
 * when ever the cuvette is exchanged, a different immersion medium is filled in, or after crashing a sample holder into the immersion cuvette, the tip/tilt of the cuvette has to be optimized
 * the purpose of the tip/tilt adjustment 
 * while changing tip/tilt, refocus often as any tip or tilt leads to a 
-* usually, it is best to first optimize the cuvette tilt with the 12x objective and then reoptimize with the 4x
+* usually, it is best to first optimize the( cuvette tilt with the 12x objective and then reoptimize with the 4x
 * it might be necessary to reoptimize ETL parameters slightly
-* the alignment procedure 
+* if necessary, a starting point can be found using a water level
+
+![Cuvette adjustment with water level](images/mdibl/mdibl_cuvette_tilt.jpg)
 
 ## Less common steps
 
