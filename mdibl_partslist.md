@@ -12,13 +12,14 @@ the Hamamatsu Orca camera of the mesoSPIM V5 is not necessary.
 |1 |ZWO Filter wheel 7x2"| |
 |1 |LC6W | 60 mm Cube |Turret|
 |1 |LC6W | VM05/1M Kinematic Mount |for the 1st fold mirror|
-
+|2 | BBE2-E02    2" Elliptical Mirror  | 1st & 2nd fold mirror|
+|1 | Tube lens Mount (Edmund 11-149)| Tube lens|
+|1|Olympus Wide field tube lens  | Tube lens|
 
 
 
 
 Parts  (Thorlabs if not indicated otherwise)  Cost ($)
-2x    BBE2-E02    2" Elliptical Mirror       2x 250.18        1st & 2nd fold mirror
 
 1x    Tube lens Mount (Edmund 11-149)     225.00        Tube lens
 
