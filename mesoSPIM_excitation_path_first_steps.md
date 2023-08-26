@@ -2,7 +2,7 @@
 
 ### Mount the moveable breadboard on the posts
 Use the digital indicator to make the breadboard parallel to the
-central FLS-40 rail (see [[General alignment tips and tricks|general_alignment]]). Tighten the screws attaching the breadboard
+central FLS-95 rail (see [[General alignment tips and tricks|general_alignment]]). Tighten the screws attaching the breadboard
 to the posts, but do not lock the breadboard down. Move the digital
 indicator along the FLS-95 rail (on a dedicated X-95 carrier) and
 make the long side (the one facing the FLS-95 rail) parallel to the detection axis. Repeat this step for the second excitation path.
