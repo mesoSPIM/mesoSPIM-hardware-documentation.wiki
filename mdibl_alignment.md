@@ -1,0 +1,28 @@
+# Alignment of the MDIBL mesoSPIM
+
+### Description
+This page describes the alignment procedure necessary when modifying a mesoSPIM V5 with the objective turret. Parts of this 
+procedure might also be necessary 
+
+### Realignment of the excitation paths
+* the excitation paths should be realigned after raising them 
+* use a digital indicator to make the breadboards carrying the excitation paths parallel to the optical axis 
+
+###  Finding the angle of the optical axis for the rotation stage 
+
+
+* update the config file with the turret positions based on your measured angle in increments of 90 deg (e.g. when 
+setting up the MDIBL mesoSPIM, the alignment position was at 2 degrees, and the objectives are at 92, 182, and 272 degrees)
+
+### Aligning the DM1 mirror inside the objective turret cube 
+* the mirror inside the rotating objective turret cube is Detection Mirror 1 (DM1)
+* use the tip/tilt mirror mount to
+
+### Aligning the tube lens focus 
+* you can use the screws holding the F-Mount adapter of the Kinetix to rotate / level the 
+* interestingly, when setting up 
+
+### Alignment of DM2 
+* the other 2" fold mirror is DM2
+* freeze the galvos (ETL tab in mesoSPIM-Control) and align
+

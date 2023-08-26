@@ -68,4 +68,8 @@
   - [[Image stripes caused by the galvo|mesoSPIM_galvo_stripes]]
 * **Upgrades and custom variants**
   - [[MDIBL mesoSPIM: Kinetix and Lavision objectives|mdibl_overview]]
+    * [[Parts list|mdibl_partslist]]
+    * [[Objective turret|mdibl_objective_turret]]
     * [[Filterwheel|mdibl_filterwheel]]
+    * [[Camera|mdibl_camera]]
+    * [[Alignment|mdibl_alignment]]

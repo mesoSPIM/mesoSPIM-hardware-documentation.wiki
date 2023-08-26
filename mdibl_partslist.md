@@ -16,14 +16,15 @@ the Hamamatsu Orca camera of the mesoSPIM V5 is not necessary.
 |1 | Tube lens Mount (Edmund 11-149)| Tube lens|
 |1|Olympus Wide field tube lens  | Tube lens|
 
+1x PI/MICOS L-611 Rotation Stage
 
+1x C-863    Stage Controller with cables
+
+1x M-111.2DG Linear Stage with cables (cuvette stage)
+or L-509 stage
 
 
 Parts  (Thorlabs if not indicated otherwise)  Cost ($)
-
-1x    Tube lens Mount (Edmund 11-149)     225.00        Tube lens
-
-1x    Olympus Wide field tube lens             541.00        Tube lens
 
 1x    KCB2EC/M 45 deg mirror mount         262.62        for the 2nd fold mirror
 
