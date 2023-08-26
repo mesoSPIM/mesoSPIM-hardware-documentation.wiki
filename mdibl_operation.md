@@ -2,6 +2,9 @@
 
 ## Common steps
 
+### General
+* :warning: Be aware that there is a motorized stage below the immersion cuvette ("cuvette stage"). Spills could damage this stage.
+
 ### Changing objectives
 * When selecting a different objective, the cuvette stage will move the cuvette to a safe position, the focus stage will drive
 backwards to a position where the objective turret can be safely rotated. After rotating to the new objective position, the 
@@ -25,6 +28,9 @@ avoid excessive bleaching of the sample.
 ![Cuvette adjustment with water level](images/mdibl/mdibl_cuvette_tilt.jpg)
 
 ## Less common steps
+
+### Referencing stages 
+* :warning: In case referencing of the PI stages is necessary (e.g. after a power outage), make sure to first remove the sample, reference the 6 stages attached to the C-884 controller using PI MikroMove. Afterwards, use the M-406 focus stage to manually move the detection path to a position where the objective turret can be safely rotated, then reference the objective turret stage (attached to the C-863 controller)
 
 ### Minimizing haze (spherical aberration) using the cuvette stage 
 * open the "Cuvette Window" (View -> Cuvette Window) in mesoSPIM control

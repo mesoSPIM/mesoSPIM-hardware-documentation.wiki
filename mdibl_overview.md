@@ -30,6 +30,8 @@ additional PI C-863 controller controlling the objective turret stage
 * the Kinetix camera has a bigger chip than the Hamamatsu Orca, leading to less tiles to cover a given sample at the same 
 magnification
 * because of these changes the microscope runs a [forked version of mesoSPIM-control](https://github.com/ffvoigt/mesoSPIM-control/tree/mdibl-development-2)
+* the XYZ stage assembly has to be raised to make room for the detection path (which is slightly higher than the 
+mesoSPIM V5 version using the Olympus MVX-10 macroscope)
 * from an alignment point of view the system is more sensitive as the maximal detection NA has increased (NA 0.5 with the 12x compared to a maximum of 0.25 with the MVX-10 detection path in a mesoSPIM V5)
 
 ### :warning: Important :warning:

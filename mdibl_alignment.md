@@ -27,7 +27,25 @@ setting up the MDIBL mesoSPIM, the alignment position was at 2 degrees, and the 
 * the other 2" fold mirror is DM2
 * freeze the galvos (ETL tab in mesoSPIM-Control) and align
 
+### Position of the focus stage
+* The M-406.4PD focus stage is positioned such that the objectives are in focus at stage positions around 85000 micron
+(this is to have lots of space for backward movement for the objective turret rotation)
+
 ### General operation
 Aspects of daily operation (ETL parameters, cuvette tip/tilt and cuvette position adjustment / "motorized correction collar" )
 are described on a dedicated [page](mdibl_operation)
+
+### Photos
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_1.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_2.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_3.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_4.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_5.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_6.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_7.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_8.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_9.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_10.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_11.jpg)
+
 
