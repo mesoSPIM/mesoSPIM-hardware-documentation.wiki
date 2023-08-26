@@ -2,7 +2,8 @@
 
 ### Description
 This page describes the alignment procedure necessary when modifying a mesoSPIM V5 with the objective turret. Parts of this 
-procedure might also be necessary 
+procedure might also be necessary. The version of mesoSPIM-control running this hardware has a variety of differences 
+compared to the standard mesoSPIM software - make sure to have a closer look into the config file.
 
 ### Realignment of the excitation paths
 * the excitation paths should be realigned after raising them 
@@ -25,4 +26,8 @@ setting up the MDIBL mesoSPIM, the alignment position was at 2 degrees, and the 
 ### Alignment of DM2 
 * the other 2" fold mirror is DM2
 * freeze the galvos (ETL tab in mesoSPIM-Control) and align
+
+### General operation
+Aspects of daily operation (ETL parameters, cuvette tip/tilt and cuvette position adjustment / "motorized correction collar" )
+are described on a dedicated [page](mdibl_operation)
 
