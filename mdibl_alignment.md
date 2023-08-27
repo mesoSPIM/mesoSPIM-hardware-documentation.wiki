@@ -59,5 +59,11 @@ are described on a dedicated [page](mdibl_operation)
 ![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_12.jpg)
 ![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_13.jpg)
 ![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_14.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_15.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_16.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_17.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_18.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_19.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_20.jpg)
 
 

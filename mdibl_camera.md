@@ -24,5 +24,9 @@ Use a water level to make the bracket as horizontal as possible.
 ![Camera](images/mdibl/mdibl_mesoSPIM_camera_9.jpg)
 ![Camera](images/mdibl/mdibl_mesoSPIM_camera_10.jpg)
 
+### Add stabilizing connections linking camera and fold mirror 
+As the Nikon F-Mount connector is not very stable, additional stabilizing rods connecting the camera 
+and the fold mirror are useful (see first photo on this page).
+
 ### Integrate the camera module and wire all connections 
 ![Camera](images/mdibl/mdibl_mesoSPIM_camera_8.jpg)
