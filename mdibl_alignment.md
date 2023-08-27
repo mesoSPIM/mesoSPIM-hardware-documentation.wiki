@@ -8,8 +8,26 @@ compared to the standard mesoSPIM software - make sure to have a closer look int
 ### Realignment of the excitation paths
 * the excitation paths should be realigned after raising them 
 * use a digital indicator to make the breadboards carrying the excitation paths parallel to the optical axis 
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_1.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_2.jpg)
 
-###  Finding the angle of the optical axis for the rotation stage 
+###  Adjusting the angle of the optical axis for the rotation stage 
+* before the foldmirror DM1 inside the turret can be adjusted, the correct angle 
+needs to be found
+* attach long cage rods to the cube and attach a 60 mm cage plate to the front, attach  
+long rods bridging both excitation paths as a reference
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_3.jpg)
+You can move the sample XYZ stage assembly out of the way
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_10.jpg)
+Move the focusing stage carefully as possible such that the cage plate almost touches the 
+rods connecting both excitation paths. Angular misalignment shows up as a gap with varying
+thickness
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_5.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_6.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_7.jpg)
+After finding a good rotation angle, you can check with the 12x objective 
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_8.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_9.jpg)
 
 
 * update the config file with the turret positions based on your measured angle in increments of 90 deg (e.g. when 
@@ -36,16 +54,10 @@ Aspects of daily operation (ETL parameters, cuvette tip/tilt and cuvette positio
 are described on a dedicated [page](mdibl_operation)
 
 ### Photos
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_1.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_2.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_3.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_4.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_5.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_6.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_7.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_8.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_9.jpg)
-![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_10.jpg)
+
 ![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_11.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_12.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_13.jpg)
+![Alignment](images/mdibl/mdibl_mesoSPIM_alignment_14.jpg)
 
 

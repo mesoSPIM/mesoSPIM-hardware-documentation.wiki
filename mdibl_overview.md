@@ -51,3 +51,6 @@ to a position where the objective turret can be safely rotated, then reference t
 
 ### Key steps in the installation
 * raising the excitation path
+
+### More Overviews
+![MDIBL mesoSPIM Overview](images/mdibl/mdibl_mesoSPIM_overview_2.jpg)
