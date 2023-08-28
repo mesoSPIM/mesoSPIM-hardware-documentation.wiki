@@ -6,3 +6,11 @@ are not included). The filterwheel is mounted onto the tube lens using a 3D-prin
 ![ZWO Filterwheel 1](images/mdibl/zwo_7x2inch_filterwheel_1.jpg)
 ![ZWO Filterwheel 2](images/mdibl/zwo_7x2inch_filterwheel_2.jpg)
 ![ZWO Filterwheel 3](images/mdibl/zwo_7x2inch_filterwheel_3.jpg)
+
+The clampable sleeve is mounted with thread insets that need to be melted into the 3D printed (PLA) part with 
+a soldering iron. 
+![ZWO Filterwheel 3](images/mdibl/zwo_7x2inch_filterwheel_4.jpg)
+
+Note: The filter wheel itself does not need to be removed to mount the sleeve, the filter wheel can also 
+be rotated manually (as long as at least one filter position is empty).
+![ZWO Filterwheel 3](images/mdibl/zwo_7x2inch_filterwheel_5.jpg)
