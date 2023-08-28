@@ -69,6 +69,7 @@
 * **Upgrades and custom variants**
   - [[MDIBL mesoSPIM: Kinetix and Lavision objectives|mdibl_overview]]
     * [[Daily operation|mdibl_operation]]
+    * [[Objective test|mdibl_lavision_test]]
     * [[Parts list|mdibl_partslist]]
     * [[Objective turret|mdibl_objective_turret]]
     * [[Filterwheel|mdibl_filterwheel]]
