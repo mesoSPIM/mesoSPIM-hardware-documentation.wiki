@@ -67,6 +67,7 @@
   - [[Polishing fibers|mesoSPIM_polishing_fibers]]
   - [[Image stripes caused by the galvo|mesoSPIM_galvo_stripes]]
 * **Upgrades and custom variants**
+  - [[ZMB V6 "Revolver"| upgrade_V6Revolver]]
   - [[MDIBL mesoSPIM: Kinetix and Lavision objectives|mdibl_overview]]
     * [[Daily operation|mdibl_operation]]
     * [[Objective test|mdibl_lavision_test]]
@@ -75,3 +76,4 @@
     * [[Filterwheel|mdibl_filterwheel]]
     * [[Camera|mdibl_camera]]
     * [[Alignment|mdibl_alignment]]
+
