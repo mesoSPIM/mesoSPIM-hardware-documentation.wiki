@@ -9,7 +9,7 @@ We selected 5 plan apo objectives from Mitutoyo, with magnifications 2, 5, 7.5, 
 ![image](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/assets/10835134/6fcec1dc-e9b5-4481-ba63-598f1cfff84a)
 
 # What's upgraded 
-Only the detection arm (oobjectives + filter wheel + camera) is upgraded. It is assembled into one train and placed instead of the old Olympus MVX-10 body. No changes in the height of optical axis, focusing stage, or other mesoSPIM modules required. 
+Only the detection arm components (objectives + filter wheel + camera) are upgraded. They are assembled into one piece and placed instead of the old Olympus MVX-10 body. No changes in the height of optical axis, focusing stage, or other mesoSPIM modules required. 
 
 # Systems we upgraded
 In July 2023 the old (V4) system at ZMB/UZH was [upgraded to V6 "Revolver" ](https://www.zmb.uzh.ch/en/Available-Systems/LightMicroscopes/LightSheetMicroscopy/Light-sheet-MesoSPIM-(Irchel).html), with five Mitutoyo plan apochromats, motorized turret, new compact filter wheel, and Hamamatsu Orca Lightning sCMOS camera (12 MP sensor, 29 mm diagonal). More magnification, better and larger images!
