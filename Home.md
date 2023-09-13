@@ -1,7 +1,7 @@
 Welcome to the mesoSPIM wiki! This wiki serves as documentation on
 how to set up, align and operate a mesoSPIM.
 
-## What is the mesoSPIM project?
+## What is the mesoSPIM "Mainframe"?
 The mesoSPIM (mesoscale selective plane illumination microscopy) project
 aims at creating open-hardware microscopy platforms for imaging in cleared tissue. Core features of the current generation mesoSPIM setups are:
 
@@ -14,16 +14,4 @@ aims at creating open-hardware microscopy platforms for imaging in cleared tissu
 * large travel range (45 x 45 x 100 mm) to allow imaging of very large samples
 
 Inspired by the [openSPIM](http://www.openspim.org/) and openSPIN projects,
-the documentation for building and extending your own mesoSPIM is available here.
-
-## Who is the mesoSPIM project for?
-* You are looking for a versatile imaging platform for cleared tissue that can be tailored to your needs.
-* Research groups and imaging facilities with experience in building and supporting custom microscopes.
-
-## What are ideal imaging applications for a mesoSPIM?
-* screening of large numbers of samples for clearing & labeling quality
-* visualization of sparse cell populations or other structures (blood vessels, plaques) in whole cleared organs
-
-## What are the mesoSPIM instruments less well suited for?
-* imaging live samples (this is the domain of classical light-sheet microscopes)
-* high-resolution (<1 µm pixelsize) scans with large number of tiles across whole mouse brains (this is better done using light-sheet instruments not based on a zoom macroscopes such as the Zeiss Z.1., the COLM)
+the documentation for building and extending your own mainframe mesoSPIM is available here.
