@@ -13,3 +13,6 @@ In July 2023 the old (V4) system at ZMB/UZH was [upgraded to V6 "Revolver" ](htt
 
 ![mesoSPIM-ZMB-2023](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/assets/10835134/5b4d35d3-57f5-4ccc-845a-cdf91cc29c45)
 
+# How to upgrade
+Check the necessary [parts list](https://github.com/mesoSPIM/benchtop-hardware/tree/main/v4-5-upgrade-2023) and reach [us out](mailto:vladimirov@hifo.uzh.ch) for instructions. We have videos of the full process, which we plan to release soon.
+
