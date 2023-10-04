@@ -48,6 +48,7 @@ screw heads
 The objective contains a spring-loaded aperture that will keep the aperture as closed as possible. 
 ### Method 1
 To lock the aperture in an open position, hold the lever with a flat screwdriver in aperture-open position, and use a hot glue gun to fill the gap with hot plastic. While the glue is still hot, push it into the gap and remove/level the excessive mass that sticks out.
+
 ![alt text](images/50mm_lens_modification/apertureFixation.png)
 
 ### Method 2
