@@ -57,10 +57,9 @@ To lock the aperture in an open position, bend the aperture lever against the ba
 ![alt text](images/50mm_lens_modification/6453_cropped_scaled.jpg)
 
 ## 5. Remove and shorten the front lens retaining ring
-The front lens is held in place by a plastic retaining ring that can be removed by lifting the black sticker covering with a flat screwdriver and using an adjustable spanner wrench tool.
+The front lens is held in place by a plastic retaining ring that can be removed by lifting the black sticker covering with a flat screwdriver and using an adjustable spanner wrench tool, such as the Thorlabs [SPW801](https://www.thorlabs.de/thorproduct.cfm?partnumber=SPW801).
 
 ![alt text](images/50mm_lens_modification/7121_cropped_scaled.jpg)
-The retaining ring can be removed with an adjustable spanner wrench such as the Thorlabs [SPW801](https://www.thorlabs.de/thorproduct.cfm?partnumber=SPW801).
 
 ⚠️ **After removing the retaining ring, do not place the camera lens upside-down** as the front lens will fall out.
 
@@ -71,6 +70,7 @@ Retaining rings prior to modification.
 
 ### Method 1
 The ring is shortened using heavy-duty scissors.
+
 ![alt text](images/50mm_lens_modification/cuttingRing.png)
 
 ### Method 2
@@ -78,6 +78,7 @@ The ring is shortened using a lathe.
 
 ![alt text](images/50mm_lens_modification/8033_cropped_scaled.jpg)
 Retaining ring after shortening to 9 mm on a lathe.
+
 ![alt text](images/50mm_lens_modification/8034_cropped_scaled.jpg)
 Retaining ring after shortening to 9 mm on a lathe.
 
