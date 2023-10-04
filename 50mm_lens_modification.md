@@ -8,6 +8,8 @@ The mesoSPIM uses two "hacked" 50 mm consumer DSLR lenses in the excitation path
 * small pliers
 * boxes for keeping screws
 * adjustable spanner wrench (e.g. Thorlabs [SPW801](https://www.thorlabs.de/thorproduct.cfm?partnumber=SPW801))
+* hot glue gun
+* heavy duty scissors
 * lathe (optional)
 
 # Step-by-step guide
@@ -43,8 +45,13 @@ screw heads
 ![alt text](images/50mm_lens_modification/6439_cropped_scaled.jpg)
 
 ## 4. Lock the aperture in the open position
-The objective contains a spring-loaded aperture that will keep the aperture
-as closed as possible. To lock the aperture in an open position, bend the aperture lever against the bajonet mount using a pair of pliers (might require some force). If there is enough friction between the aperture lever and the metal bajonet housing, the aperture will be kept open.
+The objective contains a spring-loaded aperture that will keep the aperture as closed as possible. 
+### Method 1
+To lock the aperture in an open position, hold the lever with a flat screwdriver in aperture-open position, and use a hot glue gun to fill the gap with hot plastic. While the glue is still hot, push it into the gap and remove/level the excessive mass that sticks out.
+![alt text](images/50mm_lens_modification/apertureFixation.png)
+
+### Method 2
+To lock the aperture in an open position, bend the aperture lever against the bajonet mount using a pair of pliers (might require some force). If there is enough friction between the aperture lever and the metal bajonet housing, the aperture will be kept open.
 
 ![alt text](images/50mm_lens_modification/6451_cropped_scaled.jpg)
 ![alt text](images/50mm_lens_modification/6453_cropped_scaled.jpg)
@@ -52,17 +59,23 @@ as closed as possible. To lock the aperture in an open position, bend the apertu
 ## 5. Remove and shorten the front lens retaining ring
 The front lens is held in place by a plastic retaining ring that can be removed by lifting the black sticker covering with a flat screwdriver and using an adjustable spanner wrench tool.
 
-**After removing the retaining ring, do not place the camera lens upside-down** as the front lens will fall out.
-
-The ring is then shortened using a lathe to **a thickness of 9 mm** on the side opposite the external thread up to the level where the ring gets wider / the black cover sticker used to be. This allows a scan mirror to be placed as close as possible to the front lens.
-
-If you don't have lathe, you can shorten the ring with heavy-duty scissors, the plastic is relatively soft.
-
 ![alt text](images/50mm_lens_modification/7121_cropped_scaled.jpg)
-The retaining ring can be removed with an adjustable spanner wrench
-such as the Thorlabs [SPW801](https://www.thorlabs.de/thorproduct.cfm?partnumber=SPW801).
+The retaining ring can be removed with an adjustable spanner wrench such as the Thorlabs [SPW801](https://www.thorlabs.de/thorproduct.cfm?partnumber=SPW801).
+
+⚠️ **After removing the retaining ring, do not place the camera lens upside-down** as the front lens will fall out.
+
+The retaining ring must be shortened **a thickness of 9 mm**  on the side opposite the external thread up to the level where the ring gets wider / the black cover sticker used to be. This allows a scan mirror to be placed as close as possible to the front lens.
+
 ![alt text](images/50mm_lens_modification/6454_cropped_scaled.jpg)
 Retaining rings prior to modification.
+
+### Method 1
+The ring is shortened using heavy-duty scissors.
+![alt text](images/50mm_lens_modification/cuttingRing.png)
+
+### Method 2
+The ring is shortened using a lathe.
+
 ![alt text](images/50mm_lens_modification/8033_cropped_scaled.jpg)
 Retaining ring after shortening to 9 mm on a lathe.
 ![alt text](images/50mm_lens_modification/8034_cropped_scaled.jpg)
