@@ -84,3 +84,5 @@ The ring is shortened using a lathe.
 ![alt text](images/50mm_lens_modification/8034_cropped_scaled.jpg)
 Retaining ring after shortening to 9 mm on a lathe.
 
+## Screw the ring back into the objective
+Screw the shortened plastic ring back into the objective with expandable wrench. The objective is ready to be mounted on mesoSPIM.
