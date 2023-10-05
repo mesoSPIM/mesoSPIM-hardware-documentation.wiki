@@ -16,6 +16,7 @@ The mesoSPIM uses two "hacked" 50 mm consumer DSLR lenses in the excitation path
 ## 1. Place lenses side-by-side
 ![50 mm lenses](images/50mm_lens_modification/6410_cropped_scaled.jpg)
 * remove covers
+* focus the lenses to the shortest distance (0.45 m on the dial), this brings the lens closer to the galvo when mounted.
 
 ## 2. Remove the lens hood
 * using a screwdriver, lift and remove the ring-sticker covering the
@@ -83,6 +84,3 @@ The ring is shortened using a lathe.
 ![alt text](images/50mm_lens_modification/8034_cropped_scaled.jpg)
 Retaining ring after shortening to 9 mm on a lathe.
 
-## 6. Focusing
-The manual focus mechanism of the lens can still be actuated by rotating a
-plastic ring on the level of the front lens.
