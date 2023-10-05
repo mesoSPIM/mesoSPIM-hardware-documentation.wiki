@@ -76,7 +76,7 @@ The ring is shortened using heavy-duty scissors.
 
 ### Method 2
 The ring is shortened using a lathe.
-![alt text](images/50mm_lens_modification/lathe-ring-cutting.jpg)
+![alt text](images/50mm_lens_modification/lathe-ring-cutting.jpeg)
 
 ![alt text](images/50mm_lens_modification/8033_cropped_scaled.jpg)
 
