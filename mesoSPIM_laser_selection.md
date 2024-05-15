@@ -1,6 +1,10 @@
  # Laser selection for a mesoSPIM
 
-The excitation path consists of a laser combiner unit coupled to two single-mode fibers, one for each excitation path. Two of the existing mesoSPIM instruments have Omicron SOLE-6 laser with 405, 488, 515, 561, 594 and 647 nm excitation lines and a 50:50 split between fibers. Three mesoSPIMs have two Toptica MLE laser combiners with 405, 488, 561, 640 nm lines, one for each excitation path. In general, it is recommended to use laser combiners with the highestavailable output powers, each line should have at least 30 mW on the sample to properly illuminate the full FOV (which can be up to 22 mm). The laser selection should take the following considerations into account:
+The excitation path consists of a laser combiner unit coupled to two single-mode fibers, one for each excitation path. Some of the existing mesoSPIM instruments have Omicron SOLE-6 laser with 405, 488, 515, 561, 594 and 647 nm excitation lines and a 50:50 split between fibers. Other mesoSPIMs have two Toptica MLE laser combiners with 405, 488, 561, 640 nm lines, one for each excitation path. Recently, Benchtop mesoSPIMs were fitted with Oxxis L4Cc combiners (405, 488, 561, 638 or more red-shifted range: 488, 561, 638, 785 nm), with dual-fiber switching module, which is more budget-friendly.
+
+In general, it is recommended to use laser combiners with the highest available output powers, each line should have at least 30 mW on the sample to properly illuminate the full FOV (which can be up to 22 mm). 
+
+The laser selection should take the following considerations into account:
 * Relatively high laser powers (50-100 mW out of the fiber) are required for imaging endogenous labels in samples cleared with methods with loss of fluorescent proteins (in our experience especially passive and active CLARITY).
 * In contrast, well-stained samples – for example, after amplification with secondary
 antibodies such as in iDISCO – generally leads to high signal levels and thus can be
