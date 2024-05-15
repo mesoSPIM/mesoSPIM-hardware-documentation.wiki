@@ -1,6 +1,6 @@
  # Laser selection for a mesoSPIM
 
-The excitation path consists of a laser combiner unit coupled to two single-mode fibers, one for each excitation path. Some of the existing mesoSPIM instruments have Omicron SOLE-6 laser with 405, 488, 515, 561, 594 and 647 nm excitation lines and a 50:50 split between fibers. Other mesoSPIMs have two Toptica MLE laser combiners with 405, 488, 561, 640 nm lines, one for each excitation path. Recently, Benchtop mesoSPIMs were fitted with Oxxis L4Cc combiners (405, 488, 561, 638 or more red-shifted range: 488, 561, 638, 785 nm), with dual-fiber switching module, which is more budget-friendly.
+The excitation path consists of a laser combiner unit coupled to two single-mode fibers, one for each excitation path. Some of the existing mesoSPIM instruments have Omicron SOLE-6 laser with 405, 488, 515, 561, 594 and 647 nm excitation lines and a 50:50 split between fibers. Other mesoSPIMs have two Toptica MLE laser combiners with 405, 488, 561, 640 nm lines, one for each excitation path. Recently, Benchtop mesoSPIMs were fitted with Oxxius L4Cc combiners (405, 488, 561, 638 or more red-shifted range: 488, 561, 638, 785 nm), with dual-fiber switching module, which is more budget-friendly.
 
 In general, it is recommended to use laser combiners with the highest available output powers, each line should have at least 30 mW on the sample to properly illuminate the full FOV (which can be up to 22 mm). 
 
