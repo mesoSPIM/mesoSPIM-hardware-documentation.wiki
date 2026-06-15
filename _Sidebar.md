@@ -68,7 +68,7 @@
   - [[Image stripes caused by the galvo|mesoSPIM_galvo_stripes]]
 * **Upgrades and custom variants**
   - [[ZMB V6 "Revolver": Five Mitutoyo plan apochromats 2x-20x| upgrade_V6Revolver]]
-  - [[MDIBL mesoSPIM: Kinetix and Lavision objectives|mdibl_overview]]
+  - [[MDIBL mesoSPIM "Ultra": Kinetix and Lavision objectives|mdibl_overview]]
     * [[Daily operation|mdibl_operation]]
     * [[Objective test|mdibl_lavision_test]]
     * [[Parts list|mdibl_partslist]]
@@ -76,4 +76,3 @@
     * [[Filterwheel|mdibl_filterwheel]]
     * [[Camera|mdibl_camera]]
     * [[Alignment|mdibl_alignment]]
-
