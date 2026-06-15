@@ -1,4 +1,4 @@
-# MDIBL camera and detection path
+# mesoSPIM Ultra detection path
 
 ### Description / Overview
 The camera path / module contains the Kinetix camera, a fold mirror, the tubelens, and the 2" filterwheel.

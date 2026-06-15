@@ -1,7 +1,7 @@
-# MDIBL mesoSPIM: Partslist
+# mesoSPIM Ultra: Partslist
 
 ### Description 
-These parts are intended in addition to the mesoSPIM V5 parts. If the setup should be built in this configuration right away,
+These parts are intended in addition to the mesoSPIM V5 parts to turn a V5 in a mesoSPIM Ultra. If the setup should be built in this configuration right away,
 the Hamamatsu Orca camera of the mesoSPIM V5 is not necessary. 
 
 ### Parts

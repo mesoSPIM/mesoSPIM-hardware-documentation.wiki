@@ -5,10 +5,12 @@ In mid-2023, the [MDIBL mesoSPIM](https://lmf.mdibl.org/?page_id=2643) run by th
 was upgraded with a special detection path:
 * An objective turret with a 1.1 x, 4x, and 12x [Miltenyl Biotec](https://www.miltenyibiotec.com/US-en/products/ultramicroscope-blaze.html) objectives. [Initial
 tests](mdibl_lavision_test) with an Hamamatsu Orca camera were promising which made us go ahead with the full modification of an existing mesoSPIM V5.
-This version is based on the Miltenyl Ultramicroscope and thus called *mesoSPIM Ultra*
+This version is based on the Miltenyl Ultramicroscope and thus called **mesoSPIM Ultra**
+* the function of the manual correction collars on the Miltenyl objectives was replaced by motorized cuvette stage (see below)
 * [ZWO 7 x 2" filter wheel](https://astronomy-imaging-camera.com/product/zwo-efw-5-x-2%e2%80%b3or-7-x-2%e2%80%b3/)
 * Olympus SWTLU-C tube lens [(sold by Edmund optics)](https://www.edmundoptics.com/p/olympus-wide-field-tube-lens-180mm-focal-length/34693/)
 * [Teledyne Photometrics Kinetix](https://www.photometrics.com/products/kinetix-family/kinetix) camera with 3200 x 3200 pixels
+* [A forked version of mesoSPIM-control](https://github.com/ffvoigt/mesoSPIM-control/tree/mdibl-master)
 
 ### Overview of the mesoSPIM Ultra
 ![MDIBL mesoSPIM Concept](images/mdibl/mdibl_mesoSPIM_design.jpg)

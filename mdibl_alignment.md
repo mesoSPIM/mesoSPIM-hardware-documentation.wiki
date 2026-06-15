@@ -1,8 +1,9 @@
-# Alignment of the MDIBL mesoSPIM
+# Alignment of the mesoSPIM Ultra
 
 ### Description
-This page describes the alignment procedure necessary when modifying a mesoSPIM V5 with the objective turret. Parts of this 
-procedure might also be necessary. The version of mesoSPIM-control running this hardware has a variety of differences 
+This page describes the alignment procedure necessary when modifying a mesoSPIM V5 with the objective turret to turn it into 
+a mesoSPIM Ultra. Parts of this 
+procedure might also be necessary. The [version of mesoSPIM-control](https://github.com/ffvoigt/mesoSPIM-control/tree/mdibl-master) running this hardware has a variety of differences 
 compared to the standard mesoSPIM software - make sure to have a closer look into the config file.
 
 ### Realignment of the excitation paths
@@ -36,7 +37,7 @@ After finding a good rotation angle, you can check with the 12x objective
 
 
 * update the config file with the turret positions based on your measured angle in increments of 90 deg (e.g. when 
-setting up the MDIBL mesoSPIM, the alignment position was at 2 degrees, and the objectives are at 92, 182, and 272 degrees)
+setting up a mesoSPIM Ultra, the alignment position was at 2 degrees, and the objectives are at 92, 182, and 272 degrees)
 
 ### Aligning the DM1 mirror inside the objective turret cube 
 * the mirror inside the rotating objective turret cube is Detection Mirror 1 (DM1)
@@ -90,6 +91,3 @@ mesoSPIM-control camera window
 ### General operation
 Aspects of daily operation (ETL parameters, cuvette tip/tilt and cuvette position adjustment / "motorized correction collar" )
 are described on a dedicated [page](mdibl_operation)
-
-
-

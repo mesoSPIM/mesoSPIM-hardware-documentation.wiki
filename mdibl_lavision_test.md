@@ -1,4 +1,4 @@
-# Test data acquired with the Lavision clearing objectives
+# Test data acquired with the Lavision / Miltenyl clearing objectives
 
 These are test data acquired from a Thy1-mouse brain imaged in DBE using the Olympus SWTLU-C tube lens and an Hamamatsu Orca Flash 4.0 V2 camera. Note that using the Kinetix
 camera, the FOV is a factor of 1.56 larger. Especially the 4x and 12x Objectives have 

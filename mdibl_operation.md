@@ -1,4 +1,4 @@
-# MDIBL mesoSPIM: Normal operation
+# mesoSPIM Ultra: Normal operation
 
 ## Common steps
 
@@ -41,4 +41,4 @@ avoid excessive bleaching of the sample.
 * using the button between the arrow keys, you can safe the cuvette position for the corresponding objective
 * :warning: This position will only be saved while mesoSPIM-Control is running, you need to copy this value into the 
 microscope configuration 
-* to find past values, check the log file tab or check the log file 
+* to find past values, check the log file tab or check the log file

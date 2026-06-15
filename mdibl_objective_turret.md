@@ -1,4 +1,4 @@
-# MDIBL objective turret
+# mesoSPIM Ultra objective turret
 
 ### Description
 The objective turret is based on a PI MICOS L-611 stage (an older stage was integrated, new model is probably the  L-611.90AD).
