@@ -22,3 +22,12 @@
 * 52 x 52 x 102 mm travel range
 * mechanical design avoids the [[stage wobble problem|mesoSPIM_V4_stage_wobble]] found in some mesoSPIM V4
 * [Drawings and parts lists](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5)
+
+## mesoSPIM ultra - Version with Lavision Ultramicroscope objectives
+![mesoSPIM ultra](images/cad/ultra/custom_parts/mesoSPIM-Ultra.JPG)
+* More detailed description: [[MDIBL mesoSPIM "Ultra": Kinetix and Lavision objectives|mdibl_overview]]
+* based on V5, excitation path identical to mesoSPIM Version 4 & 5
+* utilizes Miltenyl Objectives with 1.1, 4x, and 12x magnification
+* uses Teledyne Kinetix camera with 3200 x 3200 pixels
+* 102 x 102 x 102 mm travel range
+* [Drawings of custom parts](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/tree/master/mesoSPIM_V5/modifications-mesoSPIM-ultra)

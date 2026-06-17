@@ -5,11 +5,11 @@ These parts are intended in addition to the mesoSPIM V5 parts to turn a V5 in a 
 the Hamamatsu Orca camera of the mesoSPIM V5 is not necessary. 
 
 ### Parts
-The parts list is preliminary - total cost of non-custom parts is approx. $3.5k
+The parts list is preliminary.
 
 | Quantity    | Component | Comment |
 |:-------------|:-------------|:-------------|
-|1 |Custom Aluminium Parts| |
+|1 |Custom Parts| [[Custom parts|mdibl_custom_parts]] | 
 |1 |ZWO Filter wheel 7x2"| |
 |1 |LC6W | 60 mm Cube |Turret|
 |2 | BBE2-E02    2" Elliptical Mirror  | 1st & 2nd fold mirror (DM1 & DM2)|
