@@ -72,6 +72,7 @@
     * [[Daily operation|mdibl_operation]]
     * [[Objective test|mdibl_lavision_test]]
     * [[Parts list|mdibl_partslist]]
+    * [[Custom parts|mdibl_custom_parts]]
     * [[Objective turret|mdibl_objective_turret]]
     * [[Filterwheel|mdibl_filterwheel]]
     * [[Camera|mdibl_camera]]
